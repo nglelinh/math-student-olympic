@@ -1,0 +1,38 @@
+# Bài đã số hóa từ Математическое просвещение (loạt 3). Thứ tự ở đây là thứ tự bài trước / bài sau.
+articles:
+  - slug: mp12-olimpiada-2005
+    url: /tap-chi/matpros/mp12-olimpiada-2005/
+    title: "Olympic Toán sinh viên tháng 12 năm 2005 tại Khoa Toán – Cơ MGU"
+    title_ru: "Студенческая олимпиада по математике"
+    authors: "R. Avdeev, A. Moskvin"
+    issue: 12
+    year: 2008
+    pages: "223–227"
+    summary: "6 bài kèm lời giải: hyperbol, đa thức, đồ thị, hàm khả vi, góc giữa hai đoạn quay, tổng có trọng số."
+  - slug: mp14-mipt
+    url: /tap-chi/matpros/mp14-mipt/
+    title: "Olympic Toán sinh viên của Viện Vật lý và Kỹ thuật Moscow (MIPT)"
+    title_ru: "Студенческие математические олимпиады МФТИ"
+    authors: "M. V. Balashov, I. I. Bogdanov, R. N. Karasëv"
+    issue: 14
+    year: 2010
+    pages: "214–224"
+    summary: "Lịch sử kỳ thi từ năm 1974; đề năm 2009 (10 bài) và 5 bài của các năm 2002–2008, kèm lời giải."
+  - slug: mp14-mechmat-mgu
+    url: /tap-chi/matpros/mp14-mechmat-mgu/
+    title: "Olympic Toán sinh viên của Khoa Toán – Cơ, Đại học Tổng hợp Moscow (MGU)"
+    title_ru: "Студенческие олимпиады мехмата МГУ"
+    authors: "I. V. Arzhantsev, V. I. Bogachev, A. A. Zaslavsky, V. Yu. Protasov, A. M. Raigorodsky, A. B. Skopenkov"
+    issue: 14
+    year: 2010
+    pages: "225–234"
+    summary: "Đề năm 2001 vòng hai (9 bài), năm 2008 (5 bài) và năm 2009 (5 bài); lời giải và chỉ dẫn cho đề 2008 và 2009."
+  - slug: mp16-mechmat-mgu-2010-2011
+    url: /tap-chi/matpros/mp16-mechmat-mgu-2010-2011/
+    title: "Olympic Toán sinh viên Khoa Toán – Cơ MGU các năm 2010–2011"
+    title_ru: "Студенческие олимпиады мехмата МГУ 2010–2011 гг."
+    authors: "I. V. Arzhantsev, V. I. Bogachev, A. I. Garber, A. A. Zaslavsky, V. Yu. Protasov, A. B. Skopenkov"
+    issue: 16
+    year: 2012
+    pages: "214–227"
+    summary: "Vòng chung kết năm 2010 (5 bài), năm 2011 (5 bài) và trận đấu toán năm 2010 (8 bài), kèm lời giải và nhận xét."

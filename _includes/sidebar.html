@@ -37,6 +37,11 @@
         <span class="sidebar-nav-label">{{ sec.title }}</span>
       </a>
       {% endfor %}
+      {% if site.data.matpros.articles.size > 0 %}
+      <a class="sidebar-nav-item{% if page.url contains '/tap-chi/matpros/' %} active{% endif %}" href="{{ '/tap-chi/matpros/' | relative_url }}">
+        <span class="sidebar-nav-label">Математическое просвещение</span>
+      </a>
+      {% endif %}
       <a class="sidebar-nav-item{% if page.url == '/nguon/' %} active{% endif %}" href="{{ '/nguon/' | relative_url }}">
         <span class="sidebar-nav-label">{% if current_lang == 'en' %}Sources{% else %}Nguồn tài liệu tham khảo{% endif %}</span>
       </a>

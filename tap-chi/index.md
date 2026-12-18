@@ -7,4 +7,4 @@ lang: vi
 permalink: /tap-chi/
 ---
 
-Nội dung của mục này đang được chuẩn bị. Các nguồn dự kiến được liệt kê bên dưới.
+Đợt 1 của *Математическое просвещение* đã có trên trang: [4 bài về Olympic Toán sinh viên](/tap-chi/matpros/) từ các số 12, 14 và 16. Các nguồn khác của mục này đang được chuẩn bị.

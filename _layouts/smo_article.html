@@ -1,0 +1,66 @@
+---
+layout: default
+---
+
+{% comment %}
+  Article page for the journal section /tap-chi/matpros/.
+  Front matter: title, title_ru, authors, issue, year, pages, article_slug.
+  Previous/next links follow _data/matpros.yml -> articles.
+{% endcomment %}
+{% assign arts = site.data.matpros.articles %}
+{% assign prev_art = nil %}
+{% assign next_art = nil %}
+{% for art in arts %}
+  {% if art.slug == page.article_slug %}
+    {% assign i_prev = forloop.index0 | minus: 1 %}
+    {% assign i_next = forloop.index0 | plus: 1 %}
+    {% if i_prev >= 0 %}{% assign prev_art = arts[i_prev] %}{% endif %}
+    {% if i_next < arts.size %}{% assign next_art = arts[i_next] %}{% endif %}
+  {% endif %}
+{% endfor %}
+
+<nav class="thtt-breadcrumb">
+  <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> /
+  <a href="{{ '/tap-chi/' | relative_url }}">Tạp chí</a> /
+  <a href="{{ '/tap-chi/matpros/' | relative_url }}">Математическое просвещение</a> /
+  <span>Số {{ page.issue }}</span>
+</nav>
+
+<div class="thtt-article-bar">
+  <div>
+    <h1>{{ page.title }}</h1>
+    <div class="thtt-article-meta">
+      <em>Математическое просвещение</em>, loạt 3, số {{ page.issue }} ({{ page.year }}){% if page.pages %} &middot; Trang {{ page.pages }}{% endif %}{% if page.authors %} &middot; {{ page.authors }}{% endif %}
+      {% if page.title_ru %}<br><span lang="ru">{{ page.title_ru }}</span>{% endif %}
+    </div>
+  </div>
+</div>
+
+<article class="thtt-body mp-article">
+  {{ content }}
+</article>
+
+<nav class="thtt-nav-footer">
+  <div>
+    {% if prev_art %}
+      <a class="thtt-nav-btn" href="{{ prev_art.url | relative_url }}">&larr; {{ prev_art.title | truncate: 42 }}</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/tap-chi/matpros/' | relative_url }}">&larr; Danh sách bài</a>
+    {% endif %}
+  </div>
+  <div>
+    {% if next_art %}
+      <a class="thtt-nav-btn" href="{{ next_art.url | relative_url }}">{{ next_art.title | truncate: 42 }} &rarr;</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/tap-chi/matpros/' | relative_url }}">Về danh sách bài &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+
+<style>
+.mp-article details{border:1px solid #d0d7de;border-radius:6px;padding:.5rem .9rem;margin:.8rem 0}
+.mp-article details[open]{background:rgba(127,127,127,.04)}
+.mp-article details>summary{cursor:pointer;font-weight:600}
+.mp-article .mp-credit{margin-top:2rem;padding-top:.8rem;border-top:1px solid #d0d7de;font-size:.92em;color:#555}
+[data-theme="dark"] .mp-article .mp-credit{color:#b8c2cc}
+</style>

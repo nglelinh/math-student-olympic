@@ -19,14 +19,14 @@ layout: default
 {% if sec %}
 <div class="thtt-issue-grid">
   {% for it in sec.items %}
-  <div class="thtt-issue-card">
+  {% if it.url %}<a class="thtt-issue-card" href="{{ it.url | relative_url }}">{% else %}<div class="thtt-issue-card">{% endif %}
     <div class="thtt-issue-card-body">
       <span class="thtt-issue-badge">{{ it.status }}</span>
       <h3 class="thtt-issue-card-title">{{ it.title }}</h3>
       <p class="thtt-issue-card-meta">Nguồn: {{ it.source }}</p>
       <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ it.note }}</p>
     </div>
-  </div>
+  {% if it.url %}</a>{% else %}</div>{% endif %}
   {% endfor %}
 </div>
 {% endif %}
