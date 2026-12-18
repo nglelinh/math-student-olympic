@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300" role="img" aria-label="Regular polygons inscribed in and circumscribed about a circle of diameter 1">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grn{stroke:#2f855a;stroke-width:1.6;fill:none}
+.blu{stroke:#2b6cb0;stroke-width:1.6;fill:none}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+</style>
+<circle cx="160" cy="150" r="100" class="thin"/>
+<polygon points="160,50 73.4,100 73.4,200 160,250 246.6,200 246.6,100" fill="#ebf8ff" stroke="#1a365d" stroke-width="1.6"/>
+<polygon points="102.3,50 44.5,150 102.3,250 217.7,250 275.5,150 217.7,50" class="acc"/>
+<circle cx="160" cy="150" r="2.6" class="pt"/>
+<text x="150" y="164" class="lbl" text-anchor="middle">O</text>
+<line x1="160" y1="150" x2="73.4" y2="100" class="dash"/>
+<text x="47.4" y="104" class="lbl" text-anchor="middle">1/2</text>
+<text x="40" y="40" class="lbl" text-anchor="middle">Q</text>
+<text x="48" y="45" class="lbl sm" text-anchor="middle">n</text>
+<text x="144" y="42" class="lbl" text-anchor="middle">P</text>
+<text x="152" y="47" class="lbl sm" text-anchor="middle">n</text>
+</svg>

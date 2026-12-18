@@ -3,81 +3,101 @@ articles:
   - slug: mp07-spb-2001-2002
     url: /tap-chi/matpros/mp07-spb-2001-2002/
     title: "Cuộc thi giải bài dành cho sinh viên tại Saint Petersburg, 2001–2002"
+    title_en: "Student problem-solving contest in Saint Petersburg, 2001–2002"
     title_ru: "Студенческий конкурс решения задач в Санкт-Петербурге 2001–2002 гг."
     authors: "Hội Toán học Saint Petersburg"
+    authors_en: "Saint Petersburg Mathematical Society"
     issue: 7
     year: 2003
     pages: "177–181"
     summary: "Thể lệ cuộc thi và 10 bài nghiên cứu: ma trận, hàm, nút, tổ hợp."
+    summary_en: "Contest rules and 10 research problems: matrices, functions, knots, combinatorics."
   - slug: mp10-spb-2004-2005
     url: /tap-chi/matpros/mp10-spb-2004-2005/
     title: "Cuộc thi giải bài dành cho sinh viên, 2004–2005"
+    title_en: "Student problem-solving contest, 2004–2005"
     title_ru: "Студенческий конкурс решения задач 2004–2005 гг."
     authors: "Hội Toán học Saint Petersburg"
+    authors_en: "Saint Petersburg Mathematical Society"
     issue: 10
     year: 2006
     pages: "206–209"
     summary: "Thể lệ cuộc thi và 14 bài nghiên cứu về đại số, giải tích, hình học và tôpô."
+    summary_en: "Contest rules and 14 research problems in algebra, analysis, geometry and topology."
   - slug: mp11-geometry-topology
     url: /tap-chi/matpros/mp11-geometry-topology/
     title: "Olympic sinh viên về hình học và tôpô"
+    title_en: "Student olympiads in geometry and topology"
     title_ru: "Студенческие олимпиады по геометрии и топологии"
     authors: "A. A. Oshemkov, A. B. Skopenkov"
     issue: 11
     year: 2007
     pages: "131–140"
     summary: "Đề Olympic năm 2005 (5 bài) và năm 2006 (5 bài), kèm đáp số, chỉ dẫn và lời giải."
+    summary_en: "The 2005 olympiad (5 problems) and the 2006 olympiad (5 problems), with answers, hints and solutions."
   - slug: mp12-mechmat-seminar
     url: /tap-chi/matpros/mp12-mechmat-seminar/
     title: "Olympic sinh viên và hội thảo liên bộ môn tại Khoa Toán – Cơ, Đại học Tổng hợp Quốc gia Moscow"
+    title_en: "Student olympiads and the interdepartmental seminar at the Faculty of Mechanics and Mathematics of Moscow State University"
     title_ru: "Студенческие олимпиады и межкафедральный семинар на мехмате Московского государственного университета"
     authors: "V. I. Bogachev, A. M. Raigorodsky, A. B. Skopenkov, N. A. Tolmachev"
     issue: 12
     year: 2008
     pages: "205–222"
     summary: "Đề Olympic toàn khoa các năm 2001, 2006, 2007 kèm chỉ dẫn; các bài của hội thảo về vấn đề Borsuk, đồ thị và trò chơi, định lý Baire."
+    summary_en: "Faculty-wide olympiad problems of 2001, 2006 and 2007 with hints; seminar problems on Borsuk's problem, graphs and games, and Baire's theorem."
   - slug: mp12-olimpiada-2005
     url: /tap-chi/matpros/mp12-olimpiada-2005/
     title: "Olympic Toán sinh viên tháng 12 năm 2005 tại Khoa Toán – Cơ MGU"
+    title_en: "Student mathematics olympiad of December 2005 at the Faculty of Mechanics and Mathematics, Moscow State University"
     title_ru: "Студенческая олимпиада по математике"
     authors: "R. Avdeev, A. Moskvin"
     issue: 12
     year: 2008
     pages: "223–227"
     summary: "6 bài kèm lời giải: hyperbol, đa thức, đồ thị, hàm khả vi, góc giữa hai đoạn quay, tổng có trọng số."
+    summary_en: "6 problems with solutions: hyperbolas, polynomials, graphs, differentiable functions, the angle between two rotating segments, weighted sums."
   - slug: mp14-mipt
     url: /tap-chi/matpros/mp14-mipt/
     title: "Olympic Toán sinh viên của Viện Vật lý và Kỹ thuật Moscow (MIPT)"
+    title_en: "Student mathematics olympiads of the Moscow Institute of Physics and Technology (MIPT)"
     title_ru: "Студенческие математические олимпиады МФТИ"
     authors: "M. V. Balashov, I. I. Bogdanov, R. N. Karasëv"
     issue: 14
     year: 2010
     pages: "214–224"
     summary: "Lịch sử kỳ thi từ năm 1974; đề năm 2009 (10 bài) và 5 bài của các năm 2002–2008, kèm lời giải."
+    summary_en: "History of the competition since 1974; the 2009 problems (10 problems) and 5 problems from 2002–2008, with solutions."
   - slug: mp14-mechmat-mgu
     url: /tap-chi/matpros/mp14-mechmat-mgu/
     title: "Olympic Toán sinh viên của Khoa Toán – Cơ, Đại học Tổng hợp Moscow (MGU)"
+    title_en: "Student mathematics olympiads of the Faculty of Mechanics and Mathematics, Moscow State University (MGU)"
     title_ru: "Студенческие олимпиады мехмата МГУ"
     authors: "I. V. Arzhantsev, V. I. Bogachev, A. A. Zaslavsky, V. Yu. Protasov, A. M. Raigorodsky, A. B. Skopenkov"
     issue: 14
     year: 2010
     pages: "225–234"
     summary: "Đề năm 2001 vòng hai (9 bài), năm 2008 (5 bài) và năm 2009 (5 bài); lời giải và chỉ dẫn cho đề 2008 và 2009."
+    summary_en: "The second round of 2001 (9 problems), 2008 (5 problems) and 2009 (5 problems); solutions and hints for the 2008 and 2009 problems."
   - slug: mp14-internet-olympiad
     url: /tap-chi/matpros/mp14-internet-olympiad/
     title: "Olympic Toán qua Internet dành cho sinh viên"
+    title_en: "Internet mathematics olympiad for students"
     title_ru: "Математическая интернет-олимпиада для студентов"
     authors: "A. Domoshnitsky, V. O. Bugaenko, A. Ya. Kanel-Belov"
     issue: 14
     year: 2010
     pages: "235–238"
     summary: "Giới thiệu kỳ Olympic qua Internet năm 2009 và 12 bài của đề thi."
+    summary_en: "An introduction to the 2009 Internet olympiad and the 12 problems of the contest."
   - slug: mp16-mechmat-mgu-2010-2011
     url: /tap-chi/matpros/mp16-mechmat-mgu-2010-2011/
     title: "Olympic Toán sinh viên Khoa Toán – Cơ MGU các năm 2010–2011"
+    title_en: "Student olympiads of the Faculty of Mechanics and Mathematics, MGU, 2010–2011"
     title_ru: "Студенческие олимпиады мехмата МГУ 2010–2011 гг."
     authors: "I. V. Arzhantsev, V. I. Bogachev, A. I. Garber, A. A. Zaslavsky, V. Yu. Protasov, A. B. Skopenkov"
     issue: 16
     year: 2012
     pages: "214–227"
     summary: "Vòng chung kết năm 2010 (5 bài), năm 2011 (5 bài) và trận đấu toán năm 2010 (8 bài), kèm lời giải và nhận xét."
+    summary_en: "The 2010 final (5 problems), the 2011 final (5 problems) and the 2010 mathematical battle (8 problems), with solutions and remarks."

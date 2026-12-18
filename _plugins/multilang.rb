@@ -92,6 +92,10 @@ module Jekyll
       elsif current_url.start_with?("/contents/")
         # Nếu URL hiện tại không có ngôn ngữ, thêm ngôn ngữ khác
         other_url = current_url.gsub("/contents/", "/contents/#{other_lang}/")
+      elsif current_url.start_with?("/tap-chi/matpros/") || current_url.start_with?("/en/tap-chi/matpros/")
+        # Bilingual journal articles: /tap-chi/matpros/... <-> /en/tap-chi/matpros/...
+        # Use the counterpart only if it exists; otherwise LangFlags falls back to the home page.
+        other_url = current_lang == 'en' ? current_url.sub(%r{\A/en/}, "/") : "/en#{current_url}"
       else
         # Mặc định chuyển về chapter00 của ngôn ngữ khác
         other_url = "/contents/#{other_lang}/chapter00/"

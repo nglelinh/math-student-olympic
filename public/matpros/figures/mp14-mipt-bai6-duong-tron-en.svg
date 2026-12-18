@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250" role="img" aria-label="A domain D and a disc of radius R lying outside the domain">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grn{stroke:#2f855a;stroke-width:1.6;fill:none}
+.blu{stroke:#2b6cb0;stroke-width:1.6;fill:none}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+</style>
+<path d="M 60,150 C 60.8,133.3 58.3,106.7 70,90 C 81.7,73.3 106.7,57.5 130,50 C 153.3,42.5 186.7,40.0 210,45 C 233.3,50.0 257.5,64.2 270,80 C 282.5,95.8 286.7,120.0 285,140 C 283.3,160.0 275.8,185.8 260,200 C 244.2,214.2 215.0,222.5 190,225 C 165.0,227.5 130.8,220.8 110,215 C 89.2,209.2 73.3,200.8 65,190 C 56.7,179.2 59.2,166.7 60,150 Z" class="ln"/>
+<circle cx="168" cy="118" r="62" class="soft"/>
+<circle cx="176" cy="57" r="2.6" class="pt"/>
+<circle cx="168" cy="118" r="2.6" class="pt"/>
+<text x="158" y="123" class="lbl" text-anchor="middle">O</text>
+<line x1="168" y1="118" x2="176" y2="57" class="thin"/>
+<text x="184" y="88" class="lbl" text-anchor="middle">R</text>
+<text x="190" y="140" class="txt" text-anchor="middle">B</text>
+<text x="262" y="205" class="lbl" text-anchor="middle">∂D</text>
+<text x="40" y="60" class="txt" text-anchor="middle">D</text>
+</svg>
