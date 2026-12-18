@@ -54,9 +54,9 @@ Lưu ý: bài MP-11 "Студенческие олимпиады по геоме
 | XIII | 11.12.2018 | trang kỳ thi | trang kỳ thi | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2018/ (8 bài; bản lời giải chính thức ghi “Sắp có” cho bài 1, 3, 4, 5, 6, 7, bài 2 và 8 chỉ dẫn arXiv) |
 | XIV | 7.12.2019 | 2019/variant.pdf | 2019/reshenie.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2019/ (8 bài, kèm lời giải; đọc từ ảnh trang bằng OCR và đối chiếu lại) |
 | XV | 8.4.2023 | đề 2023 | lời giải 2023 (4 trang) | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/algebra-2023/ (8 bài) |
-| XVI | 22.3.2024 | zad2024.pdf | resh2324.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2024/ (8 bài, chỉ có đề; tệp lời giải resh2324.pdf chưa lấy được vì máy chủ bộ môn không trả lời) |
+| XVI | 22.3.2024 | zad2024.pdf | resh2324.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2024/ (8 bài; lời giải chính thức resh2324.pdf đã bổ sung ở đợt 4 cho bài 1, 2, 5, 6, 7, 8) |
 | XVII | 15.4.2025 | đề 2025 | lời giải 2025 (5 trang) | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/algebra-2025/ (8 bài) |
-| XVIII | 28.04.2026 | đề 2026 | "sẽ có trước 23 tháng 5" | Chỉ có đề |
+| XVIII | 28.04.2026 | đề 2026 (1 trang) | trang đề ghi "không muộn hơn 16 tháng 5" | **Đã số hóa đợt 4**: /de-thi/mechmat-mgu/algebra-2026/ (8 bài, chỉ có đề) |
 
 ## Đợt 1 (đã làm)
 
@@ -95,8 +95,9 @@ Ghi chú đối chiếu:
 ## Đề xuất đợt tiếp theo
 
 - Đợt 3 (đã làm): xem mục dưới.
-- Đợt 4: Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (17 đề đã tải, chỉ có đề).
-- Sau đó: các kỳ Đại số I–XI và các Olympic bộ môn khác trên trang math.msu.ru/studolimp.
+- Đợt 4 (đã làm): xem mục dưới.
+- Đợt 5: các kỳ Đại số I–XI (2016, 2015, ...; trang http://halgebra.math.msu.ru/Olympiad/<năm>/ thỉnh thoảng truy cập được từ sg1), sau đó Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (chỉ có đề; trang math.msu.ru/tffa/olympiads.html chưa truy cập được).
+- Sau đó: các Olympic bộ môn khác trên trang math.msu.ru/studolimp.
 
 ## Đợt 3 (đã làm)
 
@@ -117,3 +118,20 @@ Ghi chú đối chiếu:
 - Bài 6 năm 2018 gọi nhóm hữu hạn không nhúng được vào S_{|G|-1} là “растопыренная”; bản tiếng Việt dịch là “dang rộng”, bản tiếng Anh là “splayed”.
 - Bài 7 d) năm 2017 lấy nhóm con giao hoán tử 82 lần (đã đếm số dấu phẩy trên ảnh trang).
 - Ở bài 5 năm 2017, bản gốc ghi đáp số hình thức là 4031, đồng thời nói có thể chấp nhận đáp số 2016; bản dịch giữ cả hai.
+
+## Đợt 4 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| Đại số lần XVIII, 28/4/2026 | 8 | không có hình |
+| Đại số lần XVI, 22/3/2024 (bổ sung lời giải) | 8 | không có hình |
+
+Mỗi đề có bản tiếng Việt và bản tiếng Anh. Đề 2026 là PDF có chữ trích được trực tiếp.
+
+Ghi chú đối chiếu:
+
+- Tệp lời giải resh2324.pdf (“Решение некоторых задач”, 4 trang) tải được từ sg1 ngày 18/12/2026. Tệp có lời giải cho bài 1, 2, 5, 6, 7 và 8; với bài 3 và 4 tệp chỉ dẫn nguồn (https://doi.org/10.4153/CMB-1972-082-8 và https://mathoverflow.net/q/370782/24165).
+- Trong tệp lời giải 2024, bài 3 được phát biểu với ma trận cỡ 5 × 7, còn đề thi ghi cỡ 2023 × 2024; trang ghi chú điều này.
+- Lời giải bài 1 năm 2024 xét bài toán trên một trường F bất kỳ: đúng khi F có nhiều hơn hai phần tử, sai khi F = Z₂. Bản gốc ghi rằng tại kỳ thi đã nói bằng lời là bài xét trên số thực.
+- Đề 2026 ghi kết quả và lời giải sẽ xuất hiện không muộn hơn ngày 16 tháng 5.
+- Truy cập từ sg1 ngày 18/12/2026: trang kỳ Đại số 2006 (http://halgebra.math.msu.ru/Olympiad/2006/) tải được và có tệp solutions-06.pdf; các trang 2007–2016 lúc được lúc không (hay bị ngắt kết nối). Trang Giải tích math.msu.ru/tffa/olympiads.html không truy cập được.

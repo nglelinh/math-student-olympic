@@ -19,7 +19,7 @@ permalink: /en/de-thi/mechmat-mgu/algebra-2024/
 </div>
 
 <article class="thtt-body mp-article" markdown="1">
-The exam consists of 8 problems. The department announced that the results and solutions would appear no later than 14 April.
+The exam consists of 8 problems. The department announced that the results and solutions would appear no later than 14 April. The official solutions of problems 1, 2, 5, 6, 7 and 8 are given below (the file “Решение некоторых задач”).
 
 ## Problems
 
@@ -56,9 +56,159 @@ The exam consists of 8 problems. The department announced that the results and s
 </div>
 
 
-*Note.* This page contains only the problems. The solutions file resh2324.pdf is linked from the department's page for this olympiad, but that file could not be obtained for checking.
+## Solutions
 
-<p class="mp-credit">Source: «Шестнадцатая студенческая олимпиада по алгебре, мехмат МГУ», 22 марта 2024 года, problems, page of the Department of Higher Algebra: halgebra.math.msu.ru/Olympiad/. English translation.</p>
+<details markdown="1">
+<summary>Problem 1</summary>
+
+*Proposed by A. M. Maksaev.*
+
+**Answer.** The statement is true if and only if the field consists of more than two elements.
+
+(In fact it was implied that the problem is over the field of real numbers; this was said orally at the olympiad.)
+
+**Solution.** Let the matrix $$A$$ be degenerate, and let $$\varphi \colon \mathrm{M}_n(F) \to \mathrm{M}_n(F)$$ be a linear mapping that preserves the determinants of non-degenerate matrices.
+
+$$
+\lvert \varphi(A - xE)\rvert = \lvert A - xE \rvert, \quad \text{if } \lvert A - xE \rvert \text{ is nonzero}.
+$$
+
+Both the left-hand and the right-hand sides of this equality are polynomials in $$x$$ (the left-hand side because the mapping $$\varphi$$ is linear).
+
+If the field $$F$$ is infinite, then these polynomials are equal at infinitely many points. Therefore they are equal as polynomials, that is, their values are also equal at $$x$$ equal to zero, which is what was required.
+
+For a finite field this reasoning does not work; however, in this case it is enough to show that the operator $$\varphi$$ is non-degenerate (that is, bijective).
+
+Let $$\ker \varphi \ni A \neq 0$$. The matrix $$A$$ must be degenerate, since the operator $$\varphi$$ preserves the determinants of non-degenerate matrices.
+
+**Exercise 1.** Square matrices $$A$$ and $$B$$ have the same ranks and determinants if and only if $$A = SBT$$ for some matrices $$S$$ and $$T$$ such that $$\lvert ST \rvert = 1$$.
+
+This exercise shows that the matrix $$A$$ may be assumed diagonal:
+
+$$
+A = \operatorname{diag}(1, \ldots, 1, 0, \ldots, 0), \quad \text{where there are } k > 0 \text{ ones and } n - k \text{ zeros}
+$$
+
+(since for $$\lvert ST \rvert = 1$$ the operator $$X \mapsto \varphi(SXT)$$ also preserves the determinants of non-degenerate matrices, and its bijectivity is equivalent to the bijectivity of the operator $$\varphi$$). Now take the matrix
+
+$$
+C = \operatorname{diag}\Bigl(D, \underbrace{1, \ldots, 1}_{n - k \text{ ones}}\Bigr), \quad \text{where } D \text{ is a } k \times k \text{ matrix with characteristic polynomial } (-1)^k x^k + \delta.
+$$
+
+Here we use the fact that there exists a matrix with any prescribed characteristic polynomial (with the correct leading coefficient).
+
+**Exercise 2.** Write such a matrix $$D$$ explicitly.
+
+Now choose $$\delta \in F$$ so that $$\delta \neq 0 \neq (-1)^k + \delta$$ (this is possible if $$\lvert F \rvert > 2$$). Then the matrices $$C$$ and $$C - A$$ are non-degenerate, with different determinants: $$\lvert C \rvert = \delta \neq (-1)^k + \delta = \lvert C - A \rvert$$, but $$\varphi(C - A) = \varphi(C) - \varphi(A) = \varphi(C)$$, that is, the operator $$\varphi$$ does not preserve the determinants of all non-degenerate matrices. This contradiction completes the proof in the case $$\lvert F \rvert > 2$$.
+
+If $$F = \mathbb{Z}_2$$, the statement is false. Here is an example of such an exotic operator:
+
+$$
+\varphi \colon \begin{pmatrix} a & b \\ c & d \end{pmatrix} \mapsto \begin{pmatrix} b + d & b \\ b & d \end{pmatrix}.
+$$
+
+(The determinant of the right-hand matrix is $$b^2 + d^2 + bd = b + d + bd$$, which vanishes only for $$b = d = 0$$.)
+</details>
+
+<details markdown="1">
+<summary>Problem 2</summary>
+
+*Proposed by A. M. Maksaev.*
+
+**Solution.** Consider $$k = n^2$$ linearly independent matrices $$A_1, \ldots, A_k \in G$$ and the polynomial $$f(x_1, \ldots, x_k) = \det\bigl(\sum x_j A_j\bigr) \in \mathbb{C}[x_1, \ldots, x_k]$$. This polynomial is nonzero (since, by assumption, $$\bigl\{ \sum x_j A_j \mid x_j \in \mathbb{C} \bigr\} = \mathrm{M}_n(\mathbb{C})$$). It remains to establish the following fact:
+
+*a nonzero polynomial $$f \in \mathbb{C}[x_1, \ldots, x_k]$$ takes a nonzero value at some integer values of the variables.*
+
+The proof is by induction on $$k$$. Let $$f(x_1, \ldots, x_k) = f_0 + f_1 x_k + \ldots + f_m x_k^m$$. Since $$f \neq 0$$, one of the polynomials $$f_j \in \mathbb{C}[x_1, \ldots, x_{k-1}]$$ is nonzero. Then, by the induction hypothesis, $$f_j(a_1, \ldots, a_{k-1}) \neq 0$$ for some integers $$a_i$$. Hence the polynomial $$f(a_1, \ldots, a_{k-1}, x_k) \in \mathbb{C}[x_k]$$ is nonzero, and therefore it takes a nonzero value at some integer point $$a_k$$ (since, by Bézout's theorem, the number of roots of a nonzero polynomial in one variable is finite). Thus the tuple $$\bigl(a_1, \ldots, a_{k-1}, a_k\bigr) \in \mathbb{Z}^k$$ is the required one.
+</details>
+
+<details markdown="1">
+<summary>Problems 3 and 4</summary>
+
+The official solutions do not give solutions for these two problems and only point to sources.
+
+Problem 3 was borrowed from the article https://doi.org/10.4153/CMB-1972-082-8. The solution is there as well.
+
+Problem 4 was borrowed from https://mathoverflow.net/q/370782/24165. The solution is there as well.
+
+</details>
+
+<details markdown="1">
+<summary>Problem 5</summary>
+
+*Proposed by A. E. Guterman, A. A. Klyachko, O. V. Markova and M. A. Khrystik.*
+
+**Solution.** For all abelian groups and only for them.
+
+If a group algebra is generated by one element, then it is commutative, and therefore the group must be abelian. Conversely: if the group $$G$$ is finite and abelian, then its group algebra, as is known, is isomorphic to a direct sum of fields $$\mathbb{C}$$ (the isomorphism $$\mathbb{C}[G] \to \mathbb{C} \oplus \ldots \oplus \mathbb{C}$$ has the form $$g \mapsto \bigl(\varphi_1(g), \varphi_2(g), \ldots\bigr)$$, where $$\varphi_k \colon G \to \mathbb{C}^*$$ are the irreducible (one-dimensional) representations of the group $$G$$). The direct sum $$\mathbb{C} \oplus \ldots \oplus \mathbb{C}$$ is obviously generated (for example) by the element $$(1, 2, 3, \ldots)$$, since for any complex numbers $$b_1, \ldots, b_n$$ there is a polynomial $$f \in \mathbb{C}[x]$$ such that $$f(1) = b_1, \ldots, f(n) = b_n$$.
+
+More details on this topic can be found here:
+
+[GMKh22] A. Guterman, O. Markova, M. Khrystik, On the lengths of group algebras of finite abelian groups in the semi-simple case, Journal of Algebra and Its Applications, 21:07, 2250140 (https://doi.org/10.1142/S0219498822501407).
+</details>
+
+<details markdown="1">
+<summary>Problem 6</summary>
+
+**Solution.** If there are no elements of order three, then obviously there are no elements of order six either, so in this case there is nothing to prove.
+
+Now consider the action by conjugation of a subgroup $$H$$ of order three on the set of cyclic subgroups of order six. The length of each orbit is either three or one. A cyclic group of order six has exactly two elements of order six. Therefore, the number of elements of order six lying in cyclic subgroups of order six that are not normalized by the subgroup $$H$$ is divisible by six.
+
+It remains to see how many elements of order six lie in cyclic subgroups of order six that are normalized by the subgroup $$H$$. All these elements, in fact, commute with $$H$$, since a cyclic group of order six has no automorphisms of order three.
+
+Thus, an obvious induction on the order of the group reduces the problem to the following one:
+
+*in a finite group $$G$$ satisfying the identity $$x^6 = 1$$, all elements of order three commute with all elements of order six; one has to show that the number of elements of order six is congruent to zero or two modulo six.*
+
+One may obviously assume that
+
+- the group is generated by elements of order six;
+- consequently, all elements of order three are central;
+- hence, the Sylow 3-subgroup is central (since all its non-identity elements have order three);
+- the Sylow 2-subgroup is abelian (since it satisfies the identity $$x^2 = 1$$);
+- but the group $$G$$ is the product of the Sylow 2-subgroup and the Sylow 3-subgroup (since the intersection of these subgroups is trivial and the product of their orders equals $$\lvert G \rvert$$);
+- therefore, $$G \simeq \mathbb{Z}_3 \oplus \ldots \oplus \mathbb{Z}_3 \oplus \mathbb{Z}_2 \oplus \ldots \oplus \mathbb{Z}_2$$.
+
+And then
+
+$$\begin{gathered}\text{number of elements of order six} \\ = \text{number of elements of order three} \cdot \text{number of elements of order two} \end{gathered}$$
+
+$$
+= (3^n - 1) \cdot (2^m - 1) \equiv 2 \cdot (3 \text{ or } 1) \pmod 6.
+$$
+</details>
+
+<details markdown="1">
+<summary>Problem 7</summary>
+
+*Proposed by A. A. Klyachko.*
+
+**Solution.** For prime $$n$$ and only for them.
+
+If $$n$$ is prime, then $$\mathbb{Z}_n$$ is a field, so Bézout's theorem holds. If $$n = kl$$ is not prime, then the linear polynomial $$kx$$ has $$k > 1$$ roots.
+
+**Exercise.** For which $$n$$ does every polynomial $$f \in \mathbb{Z}_n[x]$$ with leading coefficient 1 have no more roots than the degree of the polynomial $$f$$?
+</details>
+
+<details markdown="1">
+<summary>Problem 8</summary>
+
+*Proposed by A. A. Klyachko.*
+
+**Solution.** Yes. Let the polynomial $$f$$ have degree $$n$$. Consider the following basis in the space $$\mathbb{Q}[x]$$:
+
+$$
+1, x, x^2, \ldots, x^{n-1}, f, xf, x^2 f, \ldots, x^{n-1} f, f^2, xf^2, \ldots
+$$
+
+(It is clear that this is a basis.)
+
+The operator $$S'$$ shifts every vector in this basis, sending each basis vector to the next one, and is similar to the operator $$S$$ of multiplication by $$x$$, since the operator $$S$$ acts by shifting coordinates in the standard basis $$1, x, x^2, \ldots$$. Consequently, the operator $$(S')^n$$ is similar to the operator $$S^n$$. It remains to note that $$S'(h) = fh$$ and $$S(h) = x^n h$$ for all $$h \in \mathbb{Q}[x]$$.
+</details>
+
+*Note.* The solutions are translated from the official solutions file resh2324.pdf (“Решение некоторых задач”, 4 pages). In that file, problem 3 is stated for matrices of size $$5 \times 7$$, while the problem sheet has size $$2023 \times 2024$$.
+
+<p class="mp-credit">Source: «Шестнадцатая студенческая олимпиада по алгебре, мехмат МГУ», 22 марта 2024 года, problems and solutions, page of the Department of Higher Algebra: halgebra.math.msu.ru/Olympiad/. English translation.</p>
 
 </article>
 
