@@ -24,6 +24,58 @@ exams:
     problems: 6
     summary: "6 bài: bất đẳng thức đẳng chu cho đa giác lồi, lăn khối lập phương, chiếu sáng khối lồi, bi-a, cầu vượt trên đường tự cắt, điểm bất động của hàm lặp. Kèm lời giải và 11 hình."
     summary_en: "6 problems: an isoperimetric inequality for convex polygons, rolling a cube, illuminating a convex body, billiards, bridges on a self-intersecting road, fixed points of an iterated function. With solutions and 11 figures."
+  - slug: dfgm-2015
+    url: /de-thi/mechmat-mgu/dfgm-2015/
+    series: dfgm
+    year: 2015
+    solutions: false
+    badge: "Hình học và Tôpô · 20/2/2015"
+    badge_en: "Geometry and Topology · 20 February 2015"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 20/2/2015"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 20 February 2015"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 20/2/2015"
+    problems: 6
+    summary: "6 bài: ba cung đường tròn lớn trên mặt cầu, điểm bất động của phép đồng phôi bậc hai của đường tròn, định thức của ánh xạ trên không gian ma trận, mặt chứa ba đường thẳng qua mỗi điểm, đa diện lồi là thiết diện của hình lập phương, nhúng mặt phẳng xạ ảnh vào không gian bốn chiều. Chỉ có đề."
+    summary_en: "6 problems: three arcs of great circles on the sphere, fixed points of an order-two homeomorphism of the circle, determinants of maps on matrix spaces, a surface containing three lines through each point, convex polytopes as sections of a cube, embedding the projective plane into four-dimensional space. Problems only."
+  - slug: dfgm-2016
+    url: /de-thi/mechmat-mgu/dfgm-2016/
+    series: dfgm
+    year: 2016
+    solutions: false
+    badge: "Hình học và Tôpô · 25/4/2016"
+    badge_en: "Geometry and Topology · 25 April 2016"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 25/4/2016"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 25 April 2016"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 25/4/2016"
+    problems: 5
+    summary: "5 bài: dán các cạnh của tam giác thành mặt khối đa diện lồi, tập con của đường thẳng không có ánh xạ liên tục không điểm bất động, cắt góc vuông thành nửa mặt phẳng, bi-a trên bàn hình 16 cạnh, lăn quả cầu theo các cạnh hình chữ nhật. Chỉ có đề."
+    summary_en: "5 problems: gluing the sides of a triangle into the surface of a convex polyhedron, subsets of the line without a fixed-point-free continuous self-map, cutting a right angle into a half-plane, billiards on a 16-gon table, rolling a ball along the sides of a rectangle. Problems only."
+  - slug: dfgm-2017
+    url: /de-thi/mechmat-mgu/dfgm-2017/
+    series: dfgm
+    year: 2017
+    solutions: false
+    badge: "Hình học và Tôpô · 19/4/2017"
+    badge_en: "Geometry and Topology · 19 April 2017"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 19/4/2017"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 19 April 2017"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 19/4/2017"
+    problems: 5
+    summary: "5 bài: hình tròn trên mặt nón, nhúng đồ thị với cạnh độ dài 1, cây bao trùm đối xứng tâm của khối đa diện, đường trắc địa đóng trên khối đa diện lồi, đường sắt nối các khu dân cư với một cây cầu. Chỉ có đề."
+    summary_en: "5 problems: a disc on the surface of a cone, embedding graphs with edges of length 1, a centrally symmetric spanning tree of a polyhedron, a closed geodesic on a convex polyhedron, railways connecting settlements with one bridge. Problems only."
+  - slug: dfgm-2019
+    url: /de-thi/mechmat-mgu/dfgm-2019/
+    series: dfgm
+    year: 2019
+    solutions: false
+    badge: "Hình học và Tôpô · 1/3/2019"
+    badge_en: "Geometry and Topology · 1 March 2019"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 1/3/2019"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 1 March 2019"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 1/3/2019"
+    problems: 5
+    summary: "5 bài: nhúng đồ thị K5 vào mặt cầu có hai quai, số chiều của một không gian ma trận, nhúng đồ thị với khoảng cách bằng độ dài đường đi, lăn khối mười hai mặt đều, hai mặt vô hạn có đồng phôi hay không. Chỉ có đề."
+    summary_en: "5 problems: embedding the graph K5 into a sphere with two handles, the dimension of a space of matrices, embedding graphs with distances equal to path lengths, rolling a dodecahedron, whether two infinite surfaces are homeomorphic. Problems only."
   - slug: algebra-2023
     url: /de-thi/mechmat-mgu/algebra-2023/
     series: algebra

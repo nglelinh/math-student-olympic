@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Fig. e. Block A. Fig. f. Block B">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.accd{stroke:#c53030;stroke-width:1.5;fill:none;stroke-dasharray:6,4}
+.grn{stroke:#2f855a;stroke-width:1.7;fill:none;stroke-linecap:round}
+.blu{stroke:#2b6cb0;stroke-width:1.7;fill:none;stroke-linecap:round}
+.org{stroke:#c05621;stroke-width:1.7;fill:none;stroke-linecap:round}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.grey{fill:#cbd5e0;stroke:#1a365d;stroke-width:1.5}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+.ptg{fill:#2f855a}
+.sub{font-size:11px}
+.wht{fill:#ffffff;stroke:#1a365d;stroke-width:1.4}
+</style>
+<path d="M 80 58 C 110 32, 190 32, 220 58" class="ln"/>
+<path d="M 80 122 C 110 148, 190 148, 220 122" class="ln"/>
+<ellipse cx="80" cy="90" rx="11" ry="32" class="ln"/>
+<ellipse cx="220" cy="90" rx="11" ry="32" class="ln"/>
+<ellipse cx="150" cy="94" rx="24" ry="8" class="ln"/>
+<text x="150.0" y="175.0" class="txt" text-anchor="middle">(e) Block A</text>
+<path d="M 480 60 C 440 30, 360 35, 340 90 C 360 145, 440 150, 480 120" class="ln"/>
+<ellipse cx="480" cy="90" rx="10" ry="30" class="ln"/>
+<ellipse cx="415" cy="94" rx="22" ry="8" class="ln"/>
+<text x="415.0" y="175.0" class="txt" text-anchor="middle">(f) Block B</text>
+</svg>

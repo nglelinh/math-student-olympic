@@ -24,14 +24,14 @@ Khảo sát ngày 18/12/2026. Thư mục `docs/` không được đưa lên site
 
 | Năm | Ngày | Tệp trên trang bộ môn | Lời giải | Trạng thái |
 |---|---|---|---|---|
-| 2006 | 13.04.2006 | olimpiada-v2006.pdf | không có trên trang | Đề tiếp theo (không có lời giải chính thức) |
+| 2006 | 13.04.2006 | olimpiada-v2006.pdf | không có trên trang | **Trùng với đề 13/4/2006 trong /tap-chi/matpros/mp11-geometry-topology/** (cùng ngày, cùng 5 bài), đã liên kết chéo từ /de-thi/mechmat-mgu/, không làm lại |
 | 2011 | 04.2011 | olimp-2011-04.pdf (đề và lời giải, 4 trang) | có, ngay trong tệp | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/dfgm-2011/ (5 bài) |
 | 2012 | 27.11.2012 | zadachi-o2012.pdf, solutions-o2012.pdf (7 trang, 11 hình) | có | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/dfgm-2012/ (6 bài) |
-| 2015 | 20.02.2015 | olimpiada-v2015.pdf | không có trên trang | Đề tiếp theo (không có lời giải chính thức) |
-| 2016 | 25.04.2016 | olimpiada-v2016.pdf | không có trên trang | Đề tiếp theo (không có lời giải chính thức) |
-| 2017 | 19.04.2017 | olimpiada-v2017.pdf | không có trên trang | Đề tiếp theo (không có lời giải chính thức) |
+| 2015 | 20.02.2015 | olimpiada-v2015.pdf | không có trên trang | **Đã số hóa đợt 2**: /de-thi/mechmat-mgu/dfgm-2015/ (6 bài, chỉ có đề) |
+| 2016 | 25.04.2016 | olimpiada-v2016.pdf | không có trên trang | **Đã số hóa đợt 2**: /de-thi/mechmat-mgu/dfgm-2016/ (5 bài, chỉ có đề) |
+| 2017 | 19.04.2017 | olimpiada-v2017.pdf | không có trên trang | **Đã số hóa đợt 2**: /de-thi/mechmat-mgu/dfgm-2017/ (5 bài, chỉ có đề) |
 | 2018 | — | chỉ có poster | — | Không có đề |
-| 2019 | 01.03.2019 | olimpiada-v2019.pdf | "sẽ đăng sau" | Đề tiếp theo (không có lời giải chính thức) |
+| 2019 | 01.03.2019 | olimpiada-v2019.pdf | "sẽ đăng sau" | **Đã số hóa đợt 2**: /de-thi/mechmat-mgu/dfgm-2019/ (5 bài, chỉ có đề) |
 
 Lưu ý: bài MP-11 "Студенческие олимпиады по геометрии и топологии" (/tap-chi/matpros/mp11-geometry-topology/) đăng đề Olympic Hình học và Tôpô các năm 2005 và 2006 kèm đáp số và chỉ dẫn.
 
@@ -76,8 +76,24 @@ Ghi chú đối chiếu:
 - Lời giải bài 8b năm 2025 viết "biểu diễn bốn chiều của nhóm Z₃"; theo ngữ cảnh và năm ma trận được liệt kê thì đó là nhóm Z₅, trang dịch ghi chú điều này.
 - Câu cuối lời giải bài 1 năm 2012 trong bản gốc nói về hàm `x ctg x` với `x > π`; bản dịch giữ nguyên câu của bản gốc.
 
+## Đợt 2 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| DFGM Hình học và Tôpô 2015 | 6 | 3 hình bổ sung (bản gốc không có hình) |
+| DFGM Hình học và Tôpô 2016 | 5 | 1 hình vẽ lại theo hình bàn bi-a trong bản gốc, 2 hình bổ sung |
+| DFGM Hình học và Tôpô 2017 | 5 | 3 hình bổ sung |
+| DFGM Hình học và Tôpô 2019 | 5 | 4 tệp SVG vẽ lại 6 hình a–f trong bản gốc (c, d chung một tệp; e, f chung một tệp), 1 hình bổ sung |
+| DFGM Hình học và Tôpô 2006 | 5 | trùng với mp11-geometry-topology, chỉ liên kết chéo |
+
+Mỗi đề có bản tiếng Việt và bản tiếng Anh, mỗi hình SVG có bản -en. Trang bộ môn (kiểm tra lại ngày 18/12/2026) chỉ đăng đề của các kỳ 2015, 2016, 2017, 2019 và danh sách người đoạt giải; không có tệp lời giải. Mỗi trang ghi rõ: "Bộ môn chỉ công bố đề bài, chưa đăng lời giải chính thức."
+
+Ghi chú đối chiếu:
+
+- Bài 2 năm 2016 trong bản gốc viết "f(x) khác x với mọi x thuộc R" dù ánh xạ đi từ A vào A; bản dịch giữ nguyên như bản gốc.
+
 ## Đề xuất đợt tiếp theo
 
-- Đợt 2: Đại số lần XVI (2024), sau khi có tệp lời giải; Đại số 2017–2019 sau khi OCR; các đề DFGM 2006, 2015, 2016, 2017, 2019 (chỉ có đề, cần ghi rõ là không có lời giải chính thức).
-- Đợt 3: Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (17 đề đã tải, chỉ có đề).
+- Đợt 3: Đại số lần XVI (2024), sau khi có tệp lời giải; Đại số 2017–2019 sau khi OCR.
+- Đợt 4: Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (17 đề đã tải, chỉ có đề).
 - Sau đó: các kỳ Đại số I–XI và các Olympic bộ môn khác trên trang math.msu.ru/studolimp.
