@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+<section class="thtt-hero">
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}
+</section>
+
+{{ content }}
+
+<div class="thtt-issue-grid">
+  {% for s in site.data.smo_sections.sections %}
+  <a class="thtt-issue-card" href="{{ s.url | relative_url }}">
+    <div class="thtt-issue-card-body">
+      <span class="thtt-issue-badge">{{ s.label }}</span>
+      <h3 class="thtt-issue-card-title">{{ s.title }}</h3>
+      <p class="thtt-issue-card-meta">{{ s.items.size }} nguồn</p>
+      <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ s.summary }}</p>
+    </div>
+  </a>
+  {% endfor %}
+  <a class="thtt-issue-card" href="{{ '/nguon/' | relative_url }}">
+    <div class="thtt-issue-card-body">
+      <span class="thtt-issue-badge">Nguồn</span>
+      <h3 class="thtt-issue-card-title">Nguồn tài liệu tham khảo</h3>
+      <p style="font-size:0.9rem;color:#555;margin-top:6px;">Danh sách các nguồn dự kiến số hóa.</p>
+    </div>
+  </a>
+</div>

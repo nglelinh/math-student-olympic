@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+<nav class="thtt-breadcrumb">
+  <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <strong>{{ page.title }}</strong>
+</nav>
+
+<header class="thtt-issue-header">
+  <div>
+    <h1 style="margin: 6px 0 10px;">{{ page.title }}</h1>
+    {% if page.summary %}<p>{{ page.summary }}</p>{% endif %}
+  </div>
+</header>
+
+{{ content }}
+
+{% assign sec = site.data.smo_sections.sections | where: "slug", page.section_slug | first %}
+{% if sec %}
+<div class="thtt-issue-grid">
+  {% for it in sec.items %}
+  <div class="thtt-issue-card">
+    <div class="thtt-issue-card-body">
+      <span class="thtt-issue-badge">{{ it.status }}</span>
+      <h3 class="thtt-issue-card-title">{{ it.title }}</h3>
+      <p class="thtt-issue-card-meta">Nguồn: {{ it.source }}</p>
+      <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ it.note }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
