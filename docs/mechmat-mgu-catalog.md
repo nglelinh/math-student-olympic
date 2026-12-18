@@ -50,11 +50,11 @@ Lưu ý: bài MP-11 "Студенческие олимпиады по геоме
 | IX | 03.12.2014 | trang kỳ thi | — | Chưa khảo sát tệp |
 | X | 11.12.2015 | trang kỳ thi | — | Chưa khảo sát tệp |
 | XI | 7.12.2016 | trang kỳ thi | — | Chưa khảo sát tệp |
-| XII | 8.12.2017 | 2017/variant.pdf | 2017/reshenie.pdf | Đã tải; PDF dùng phông Type 3 không có bảng Unicode, chữ trích ra bị mã hóa, cần OCR |
-| XIII | 11.12.2018 | trang kỳ thi | trang kỳ thi | Đã tải lời giải; cũng là PDF phông Type 3, cần OCR |
-| XIV | 7.12.2019 | 2019/variant.pdf | 2019/reshenie.pdf | Đã tải; PDF phông Type 3, cần OCR |
+| XII | 8.12.2017 | 2017/variant.pdf | 2017/reshenie.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2017/ (8 bài, kèm lời giải; đọc từ ảnh trang bằng OCR và đối chiếu lại) |
+| XIII | 11.12.2018 | trang kỳ thi | trang kỳ thi | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2018/ (8 bài; bản lời giải chính thức ghi “Sắp có” cho bài 1, 3, 4, 5, 6, 7, bài 2 và 8 chỉ dẫn arXiv) |
+| XIV | 7.12.2019 | 2019/variant.pdf | 2019/reshenie.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2019/ (8 bài, kèm lời giải; đọc từ ảnh trang bằng OCR và đối chiếu lại) |
 | XV | 8.4.2023 | đề 2023 | lời giải 2023 (4 trang) | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/algebra-2023/ (8 bài) |
-| XVI | 22.3.2024 | zad2024.pdf | resh2324.pdf | Có đề; chưa có tệp lời giải trên đĩa |
+| XVI | 22.3.2024 | zad2024.pdf | resh2324.pdf | **Đã số hóa đợt 3**: /de-thi/mechmat-mgu/algebra-2024/ (8 bài, chỉ có đề; tệp lời giải resh2324.pdf chưa lấy được vì máy chủ bộ môn không trả lời) |
 | XVII | 15.4.2025 | đề 2025 | lời giải 2025 (5 trang) | **Đã số hóa đợt 1**: /de-thi/mechmat-mgu/algebra-2025/ (8 bài) |
 | XVIII | 28.04.2026 | đề 2026 | "sẽ có trước 23 tháng 5" | Chỉ có đề |
 
@@ -94,6 +94,26 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- Đợt 3: Đại số lần XVI (2024), sau khi có tệp lời giải; Đại số 2017–2019 sau khi OCR.
+- Đợt 3 (đã làm): xem mục dưới.
 - Đợt 4: Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (17 đề đã tải, chỉ có đề).
 - Sau đó: các kỳ Đại số I–XI và các Olympic bộ môn khác trên trang math.msu.ru/studolimp.
+
+## Đợt 3 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| Đại số lần XII, 8/12/2017 | 8 | 1 hình bổ sung (ma trận nút 5 × 5, bài 3) |
+| Đại số lần XIII, 11/12/2018 | 8 | 1 hình bổ sung (ma trận nút 5 × 5, bài 1) |
+| Đại số lần XIV, 7/12/2019 | 8 | 1 hình vẽ lại theo ma trận trong lời giải bài 1a |
+| Đại số lần XVI, 22/3/2024 | 8 | không có hình |
+
+Mỗi đề có bản tiếng Việt và bản tiếng Anh, mỗi hình SVG có bản -en. Các PDF đề và lời giải năm 2017–2019 dùng phông Type 3 nên được đọc từ ảnh trang.
+
+Ghi chú đối chiếu:
+
+- Bản lời giải chính thức năm 2018 ghi “Решение. Скоро появится.” (Lời giải. Sắp có.) cho bài 1, 3, 4, 5, 6 và 7; bài 2 dẫn https://arxiv.org/abs/1809.01012 và bài 8 dẫn bổ đề 3.6 trong https://arxiv.org/abs/1510.02758. Trang ghi rõ điều này và không tự viết lời giải thay.
+- Năm 2024 bộ môn có dẫn tệp lời giải resh2324.pdf nhưng chưa lấy được tệp, nên trang chỉ có đề.
+- Bài 7 năm 2024 dùng từ “безушное” (không có tai) cho vành mà mọi đa thức khác không có số nghiệm không vượt quá bậc; bản dịch giữ nghĩa đen này.
+- Bài 6 năm 2018 gọi nhóm hữu hạn không nhúng được vào S_{|G|-1} là “растопыренная”; bản tiếng Việt dịch là “dang rộng”, bản tiếng Anh là “splayed”.
+- Bài 7 d) năm 2017 lấy nhóm con giao hoán tử 82 lần (đã đếm số dấu phẩy trên ảnh trang).
+- Ở bài 5 năm 2017, bản gốc ghi đáp số hình thức là 4031, đồng thời nói có thể chấp nhận đáp số 2016; bản dịch giữ cả hai.

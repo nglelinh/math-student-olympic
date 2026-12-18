@@ -76,6 +76,42 @@ exams:
     problems: 5
     summary: "5 bài: nhúng đồ thị K5 vào mặt cầu có hai quai, số chiều của một không gian ma trận, nhúng đồ thị với khoảng cách bằng độ dài đường đi, lăn khối mười hai mặt đều, hai mặt vô hạn có đồng phôi hay không. Chỉ có đề."
     summary_en: "5 problems: embedding the graph K5 into a sphere with two handles, the dimension of a space of matrices, embedding graphs with distances equal to path lengths, rolling a dodecahedron, whether two infinite surfaces are homeomorphic. Problems only."
+  - slug: algebra-2017
+    url: /de-thi/mechmat-mgu/algebra-2017/
+    series: algebra
+    year: 2017
+    badge: "Đại số · Lần thứ XII · 8/12/2017"
+    badge_en: "Algebra · 12th · 8 December 2017"
+    title: "Olympic Đại số sinh viên lần thứ XII trên Mechmat MGU, 8/12/2017"
+    title_en: "12th Student Algebra Olympiad at Mechmat MGU, 8 December 2017"
+    title_ru: "Двенадцатая студенческая олимпиада по алгебре на мехмате МГУ, 8 декабря 2017 года"
+    problems: 8
+    summary: "8 bài: phân tích ma trận thành tích tam giác trên và tam giác dưới, số ước của không trong một vành, ổ khóa mã dạng ma trận nút, tổng lũy thừa chia hết cho bình phương của số nguyên tố, nghiệm của phương trình ma trận, phép nâng lên lũy thừa là tự đẳng cấu, chuỗi nhóm con giao hoán tử, phần tử cấp 2017 liên hợp. Kèm lời giải."
+    summary_en: "8 problems: factoring a matrix into an upper and a lower triangular matrix, the number of zero divisors in a ring, a combination lock in the form of a button matrix, a sum of powers divisible by the square of a prime, solutions of a matrix equation, raising to a power as an automorphism, the derived series, conjugate elements of order 2017. With solutions."
+  - slug: algebra-2018
+    url: /de-thi/mechmat-mgu/algebra-2018/
+    series: algebra
+    year: 2018
+    badge: "Đại số · Lần thứ XIII · 11/12/2018"
+    badge_en: "Algebra · 13th · 11 December 2018"
+    title: "Olympic Đại số sinh viên lần thứ XIII trên Mechmat MGU, 11/12/2018"
+    title_en: "13th Student Algebra Olympiad at Mechmat MGU, 11 December 2018"
+    title_ru: "Тринадцатая студенческая олимпиада по алгебре на мехмате МГУ, 11 декабря 2018 года"
+    problems: 8
+    summary: "8 bài: ma trận nút với các nút kề, tổng hạng trong hai kỳ olympic, đa thức trăm biến trên xuyến, ma trận vô hạn về bên phải, ma trận suy biến đều, nhóm dang rộng theo định lý Cayley, số phần tử cấp một trăm, đồng cấu vành toàn ánh có hạt nhân hữu hạn. Lời giải chính thức chỉ dẫn nguồn cho bài 2 và bài 8."
+    summary_en: "8 problems: a button matrix with adjacent buttons, sums of places in two olympiads, a hundred-term polynomial on the torus, a matrix infinite to the right, uniformly singular matrices, splayed groups with respect to Cayley's theorem, the number of elements of order one hundred, surjective ring homomorphisms with finite kernel. The official solutions only point to sources for problems 2 and 8."
+  - slug: algebra-2019
+    url: /de-thi/mechmat-mgu/algebra-2019/
+    series: algebra
+    year: 2019
+    badge: "Đại số · Lần thứ XIV · 7/12/2019"
+    badge_en: "Algebra · 14th · 7 December 2019"
+    title: "Olympic Đại số sinh viên lần thứ XIV trên Mechmat MGU, 7/12/2019"
+    title_en: "14th Student Algebra Olympiad at Mechmat MGU, 7 December 2019"
+    title_ru: "Четырнадцатая студенческая олимпиада по алгебре на мехмате МГУ, 7 декабря 2019 года"
+    problems: 8
+    summary: "8 bài: phần tử quan trọng của ma trận, căn bậc hai của hoán vị, giá trị của đa thức hai biến, cơ sở theo nghĩa của Dvorechkin, số lớp liên hợp, phần tử không liên hợp với bình phương của nó, ma trận đồng dạng với ma trận trực giao, tổng của hai ma trận khả nghịch. Kèm lời giải."
+    summary_en: "8 problems: important entries of a matrix, square roots of permutations, values of a polynomial in two variables, bases in Dvorechkin's sense, the number of conjugacy classes, an element not conjugate to its square, matrices similar to an orthogonal matrix, sums of two nonsingular matrices. With solutions."
   - slug: algebra-2023
     url: /de-thi/mechmat-mgu/algebra-2023/
     series: algebra
@@ -88,6 +124,19 @@ exams:
     problems: 8
     summary: "8 bài: tích các phép chuyển vị, định thức của bảng sudoku, ma trận và định thức, đưa đồng thời hai ma trận về dạng tam giác, nhóm con liên hợp, lớp liên hợp, vành có năm phần tử khả nghịch, lũy thừa của đa thức. Kèm lời giải."
     summary_en: "8 problems: products of transpositions, the determinant of a sudoku, matrices and determinants, simultaneous triangularization of two matrices, conjugate subgroups, conjugacy classes, a ring with five invertible elements, powers of polynomials. With solutions."
+  - slug: algebra-2024
+    url: /de-thi/mechmat-mgu/algebra-2024/
+    series: algebra
+    year: 2024
+    solutions: false
+    badge: "Đại số · Lần thứ XVI · 22/3/2024"
+    badge_en: "Algebra · 16th · 22 March 2024"
+    title: "Olympic Đại số sinh viên lần thứ XVI, Mechmat MGU, 22/3/2024"
+    title_en: "16th Student Algebra Olympiad, Mechmat MGU, 22 March 2024"
+    title_ru: "Шестнадцатая студенческая олимпиада по алгебре, Мехмат МГУ, 22 марта 2024 года"
+    problems: 8
+    summary: "8 bài: toán tử giữ nguyên định thức, nhóm con cộng tính của các ma trận, hạng của tổng hai ma trận có hàng và cột trực giao, đa thức đặc trưng của ma trận cấp hữu hạn, đại số nhóm sinh bởi một phần tử, số phần tử cấp 6, vành mà số nghiệm của đa thức không vượt quá bậc, toán tử nhân với đa thức. Chỉ có đề."
+    summary_en: "8 problems: an operator preserving determinants, an additive subgroup of matrices, the rank of the sum of two matrices with orthogonal rows and columns, the characteristic polynomial of a matrix of finite order, group algebras generated by one element, the number of elements of order 6, rings in which the number of roots of a polynomial does not exceed its degree, operators of multiplication by a polynomial. Problems only."
   - slug: algebra-2025
     url: /de-thi/mechmat-mgu/algebra-2025/
     series: algebra
