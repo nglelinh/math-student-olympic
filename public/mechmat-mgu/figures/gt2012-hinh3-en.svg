@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 320" width="390" height="320" role="img" aria-label="Fig. 3. Shifting a pair of vertices so as to increase the area">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.accd{stroke:#c53030;stroke-width:1.5;fill:none;stroke-dasharray:6,4}
+.grn{stroke:#2f855a;stroke-width:1.7;fill:none;stroke-linecap:round}
+.blu{stroke:#2b6cb0;stroke-width:1.7;fill:none;stroke-linecap:round}
+.org{stroke:#c05621;stroke-width:1.7;fill:none;stroke-linecap:round}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.grey{fill:#cbd5e0;stroke:#1a365d;stroke-width:1.5}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+.ptg{fill:#2f855a}
+</style>
+<polyline points="20.0,250.0 40.0,290.0 120.0,170.0 215.0,95.0 300.0,150.0 350.0,230.0 370.0,290.0" class="ln"/>
+<polyline points="40.0,290.0 95.0,105.0 250.0,70.0 300.0,150.0" class="dash"/>
+<circle cx="40.0" cy="290.0" r="3" class="pt"/>
+<circle cx="120.0" cy="170.0" r="3" class="pt"/>
+<circle cx="215.0" cy="95.0" r="3" class="pt"/>
+<circle cx="300.0" cy="150.0" r="3" class="pt"/>
+<circle cx="95.0" cy="105.0" r="3" class="ptr"/>
+<circle cx="250.0" cy="70.0" r="3" class="ptr"/>
+<text x="36.0" y="310.0" class="lbl" text-anchor="middle">Aᵢ₋₁</text>
+<text x="100.0" y="174.0" class="lbl" text-anchor="middle">Aᵢ</text>
+<text x="219.0" y="83.0" class="lbl" text-anchor="middle">Aᵢ₊₁</text>
+<text x="324.0" y="154.0" class="lbl" text-anchor="middle">Aᵢ₊₂</text>
+<text x="368.0" y="246.0" class="lbl" text-anchor="middle"></text>
+<text x="77.0" y="101.0" class="lbl" text-anchor="middle">Aᵢ′</text>
+<text x="272.0" y="66.0" class="lbl" text-anchor="middle">Aᵢ₊₁′</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380" role="img" aria-label="A convex set A and three concurrent lines, each bisecting the area of A">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.accd{stroke:#c53030;stroke-width:1.5;fill:none;stroke-dasharray:6,4}
+.grn{stroke:#2f855a;stroke-width:1.7;fill:none;stroke-linecap:round}
+.blu{stroke:#2b6cb0;stroke-width:1.7;fill:none;stroke-linecap:round}
+.org{stroke:#c05621;stroke-width:1.7;fill:none;stroke-linecap:round}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.grey{fill:#cbd5e0;stroke:#1a365d;stroke-width:1.5}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+.ptg{fill:#2f855a}
+</style>
+<polygon points="373.3,190.0 374.0,196.4 373.6,202.7 372.1,209.0 369.6,215.1 366.1,220.9 361.8,226.5 356.7,231.6 351.0,236.4 344.8,240.8 338.1,244.7 331.2,248.2 324.2,251.3 317.1,254.1 310.0,256.6 303.1,258.8 296.3,260.8 289.7,262.8 283.4,264.7 277.3,266.6 271.3,268.5 265.5,270.6 259.8,272.7 254.1,275.0 248.4,277.4 242.6,279.9 236.6,282.4 230.3,285.0 223.9,287.5 217.1,289.8 210.0,292.0 202.6,293.9 195.0,295.4 187.2,296.5 179.2,297.1 171.1,297.2 163.1,296.6 155.2,295.5 147.6,293.7 140.2,291.2 133.3,288.2 127.0,284.5 121.2,280.4 116.0,275.8 111.6,270.8 107.9,265.5 104.9,259.9 102.6,254.3 100.9,248.6 99.8,242.9 99.1,237.3 98.9,231.9 98.9,226.6 99.1,221.5 99.3,216.6 99.5,211.9 99.6,207.3 99.5,202.9 99.1,198.6 98.3,194.3 97.3,190.0 95.9,185.6 94.3,181.0 92.5,176.2 90.5,171.2 88.4,165.9 86.5,160.3 84.7,154.5 83.3,148.3 82.3,141.9 81.9,135.3 82.1,128.6 83.2,121.9 85.1,115.2 87.9,108.7 91.6,102.5 96.3,96.7 101.9,91.3 108.3,86.6 115.5,82.5 123.4,79.1 131.8,76.5 140.6,74.8 149.7,73.9 158.9,73.9 168.2,74.6 177.2,76.1 186.1,78.3 194.5,81.1 202.5,84.3 210.0,88.0 217.0,91.9 223.4,96.1 229.2,100.2 234.6,104.4 239.6,108.4 244.2,112.1 248.6,115.6 252.9,118.8 257.1,121.7 261.4,124.2 265.8,126.5 270.5,128.4 275.6,130.1 281.0,131.7 286.8,133.2 293.0,134.8 299.6,136.4 306.5,138.2 313.6,140.3 320.9,142.7 328.2,145.5 335.4,148.7 342.4,152.4 349.0,156.6 355.0,161.3 360.4,166.4 365.1,171.8 368.8,177.7 371.6,183.7" class="soft"/>
+<line x1="30.1" y1="125.6" x2="405.9" y2="262.4" class="acc"/>
+<line x1="183.3" y1="-3.0" x2="252.7" y2="391.0" class="acc"/>
+<line x1="371.2" y1="65.4" x2="64.8" y2="322.6" class="acc"/>
+<circle cx="218.0" cy="194.0" r="3" class="ptr"/>
+<text x="90.0" y="80.0" class="lbl" text-anchor="middle">A</text>
+</svg>

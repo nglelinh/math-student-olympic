@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-label="Hình 2. Trường hợp các đỉnh suy biến">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.accd{stroke:#c53030;stroke-width:1.5;fill:none;stroke-dasharray:6,4}
+.grn{stroke:#2f855a;stroke-width:1.7;fill:none;stroke-linecap:round}
+.blu{stroke:#2b6cb0;stroke-width:1.7;fill:none;stroke-linecap:round}
+.org{stroke:#c05621;stroke-width:1.7;fill:none;stroke-linecap:round}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.grey{fill:#cbd5e0;stroke:#1a365d;stroke-width:1.5}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+.ptg{fill:#2f855a}
+</style>
+<polygon points="120.0,50.0 215.1,119.1 178.8,230.9 61.2,230.9 24.9,119.1" class="ln"/>
+<circle cx="61.2" cy="230.9" r="3" class="pt"/>
+<circle cx="178.8" cy="230.9" r="3" class="pt"/>
+<circle cx="215.1" cy="119.1" r="3" class="pt"/>
+<circle cx="120.0" cy="50.0" r="3" class="pt"/>
+<circle cx="24.9" cy="119.1" r="3" class="pt"/>
+<text x="53.2" y="250.9" class="lbl" text-anchor="middle">O = A₁</text>
+<text x="186.8" y="250.9" class="lbl" text-anchor="middle">A₂ = A₃</text>
+<text x="199.1" y="125.1" class="lbl" text-anchor="middle">A₄</text>
+<text x="120.0" y="40.0" class="lbl" text-anchor="middle">A₅</text>
+<text x="6.9" y="123.1" class="lbl" text-anchor="middle">A₆</text>
+<circle cx="37.6" cy="158.2" r="3" class="pt"/>
+<circle cx="50.3" cy="197.4" r="3" class="pt"/>
+<text x="53.6" y="162.2" class="lbl" text-anchor="middle">A₇</text>
+<text x="66.3" y="201.4" class="lbl" text-anchor="middle">A₈</text>
+<polygon points="360.0,50.0 455.1,119.1 418.8,230.9 301.2,230.9 264.9,119.1" class="ln"/>
+<circle cx="360.0" cy="50.0" r="3" class="pt"/>
+<circle cx="455.1" cy="119.1" r="3" class="pt"/>
+<circle cx="418.8" cy="230.9" r="3" class="pt"/>
+<circle cx="301.2" cy="230.9" r="3" class="pt"/>
+<circle cx="264.9" cy="119.1" r="3" class="pt"/>
+<text x="293.2" y="250.9" class="lbl" text-anchor="middle">O = A₁</text>
+<text x="428.8" y="250.9" class="lbl" text-anchor="middle">A₂</text>
+<text x="473.1" y="123.1" class="lbl" text-anchor="middle">A₄</text>
+<text x="360.0" y="40.0" class="lbl" text-anchor="middle">A₅</text>
+<text x="246.9" y="123.1" class="lbl" text-anchor="middle">A₆</text>
+<circle cx="435.1" cy="180.6" r="3" class="pt"/>
+<text x="453.1" y="186.6" class="lbl" text-anchor="middle">A₃</text>
+<circle cx="277.6" cy="158.2" r="3" class="pt"/>
+<circle cx="290.3" cy="197.4" r="3" class="pt"/>
+<text x="293.6" y="162.2" class="lbl" text-anchor="middle">A₇</text>
+<text x="306.3" y="201.4" class="lbl" text-anchor="middle">A₈</text>
+<line x1="228.0" y1="140.0" x2="253.0" y2="140.0" class="ln"/>
+<polygon points="256.0,140.0 246.8,143.9 246.8,136.1" fill="#1a365d"/>
+<polyline points="504.9,119.1 541.2,230.9 658.8,230.9 695.1,119.1 610.0,12.0 504.9,119.1" class="ln"/>
+<line x1="695.1" y1="119.1" x2="600.0" y2="50.0" class="dash"/>
+<line x1="600.0" y1="50.0" x2="504.9" y2="119.1" class="dash"/>
+<circle cx="600.0" cy="50.0" r="3" class="pt"/>
+<circle cx="695.1" cy="119.1" r="3" class="pt"/>
+<circle cx="658.8" cy="230.9" r="3" class="pt"/>
+<circle cx="541.2" cy="230.9" r="3" class="pt"/>
+<circle cx="504.9" cy="119.1" r="3" class="pt"/>
+<circle cx="610.0" cy="12.0" r="3" class="ptr"/>
+<text x="533.2" y="250.9" class="lbl" text-anchor="middle">O = A₁</text>
+<text x="668.8" y="250.9" class="lbl" text-anchor="middle">A₂</text>
+<text x="713.1" y="123.1" class="lbl" text-anchor="middle">A₄</text>
+<text x="620.0" y="52.0" class="lbl" text-anchor="middle">A₅</text>
+<text x="486.9" y="123.1" class="lbl" text-anchor="middle">A₆</text>
+<text x="614.0" y="4.0" class="lbl" text-anchor="middle">A₅′</text>
+<circle cx="675.1" cy="180.6" r="3" class="pt"/>
+<text x="693.1" y="186.6" class="lbl" text-anchor="middle">A₃</text>
+<circle cx="517.6" cy="158.2" r="3" class="pt"/>
+<circle cx="530.3" cy="197.4" r="3" class="pt"/>
+<text x="499.6" y="162.2" class="lbl" text-anchor="middle">A₇</text>
+<text x="512.3" y="201.4" class="lbl" text-anchor="middle">A₈</text>
+<line x1="468.0" y1="140.0" x2="493.0" y2="140.0" class="ln"/>
+<polygon points="496.0,140.0 486.8,143.9 486.8,136.1" fill="#1a365d"/>
+</svg>

@@ -1,0 +1,50 @@
+# Đề thi Mechmat MGU đã số hóa trong mục /de-thi/mechmat-mgu/. Thứ tự ở đây là thứ tự đề trước / đề sau.
+exams:
+  - slug: dfgm-2011
+    url: /de-thi/mechmat-mgu/dfgm-2011/
+    series: dfgm
+    year: 2011
+    badge: "Hình học và Tôpô · 2011"
+    badge_en: "Geometry and Topology · 2011"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 2011"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 2011"
+    title_ru: "Олимпиада кафедры дифференциальной геометрии и приложений, 2011"
+    problems: 5
+    summary: "5 bài: thiết diện của hợp các đoạn nối hình lập phương với bát diện trong không gian bốn chiều, góc bốn mặt, quỹ tích trên mặt cầu, hai đường trên mặt xuyến, ba đường chia đôi diện tích. Kèm lời giải."
+    summary_en: "5 problems: sections of the union of segments joining a cube and an octahedron in four-dimensional space, a tetrahedral angle, a locus on the sphere, two roads on a torus, three area-bisecting lines. With solutions."
+  - slug: dfgm-2012
+    url: /de-thi/mechmat-mgu/dfgm-2012/
+    series: dfgm
+    year: 2012
+    badge: "Hình học và Tôpô · 27/11/2012"
+    badge_en: "Geometry and Topology · 27 November 2012"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 27/11/2012"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 27 November 2012"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 27 ноября 2012"
+    problems: 6
+    summary: "6 bài: bất đẳng thức đẳng chu cho đa giác lồi, lăn khối lập phương, chiếu sáng khối lồi, bi-a, cầu vượt trên đường tự cắt, điểm bất động của hàm lặp. Kèm lời giải và 11 hình."
+    summary_en: "6 problems: an isoperimetric inequality for convex polygons, rolling a cube, illuminating a convex body, billiards, bridges on a self-intersecting road, fixed points of an iterated function. With solutions and 11 figures."
+  - slug: algebra-2023
+    url: /de-thi/mechmat-mgu/algebra-2023/
+    series: algebra
+    year: 2023
+    badge: "Đại số · Lần thứ XV · 8/4/2023"
+    badge_en: "Algebra · 15th · 8 April 2023"
+    title: "Olympic Đại số sinh viên lần thứ XV trên Mechmat MGU, 8/4/2023"
+    title_en: "15th Student Algebra Olympiad at Mechmat MGU, 8 April 2023"
+    title_ru: "Пятнадцатая студенческая олимпиада по алгебре на мехмате МГУ, 8 апреля 2023 года"
+    problems: 8
+    summary: "8 bài: tích các phép chuyển vị, định thức của bảng sudoku, ma trận và định thức, đưa đồng thời hai ma trận về dạng tam giác, nhóm con liên hợp, lớp liên hợp, vành có năm phần tử khả nghịch, lũy thừa của đa thức. Kèm lời giải."
+    summary_en: "8 problems: products of transpositions, the determinant of a sudoku, matrices and determinants, simultaneous triangularization of two matrices, conjugate subgroups, conjugacy classes, a ring with five invertible elements, powers of polynomials. With solutions."
+  - slug: algebra-2025
+    url: /de-thi/mechmat-mgu/algebra-2025/
+    series: algebra
+    year: 2025
+    badge: "Đại số · Lần thứ XVII · 15/4/2025"
+    badge_en: "Algebra · 17th · 15 April 2025"
+    title: "Olympic Đại số sinh viên lần thứ XVII trên Mechmat MGU, 15/4/2025"
+    title_en: "17th Student Algebra Olympiad at Mechmat MGU, 15 April 2025"
+    title_ru: "Семнадцатая студенческая олимпиада по алгебре, Мехмат МГУ, 15 апреля 2025 года"
+    problems: 8
+    summary: "8 bài: không gian con các ma trận không suy biến, vết của lũy thừa ma trận, tích các số gồm toàn chữ số 7, nghiệm đơn, trường các bình phương, tự đẳng cấu cấp hai, nhóm không giải được, biểu diễn trên trường hai phần tử. Kèm lời giải."
+    summary_en: "8 problems: subspaces of non-degenerate matrices, traces of matrix powers, a product of numbers made of the digit 7, simple roots, the field of squares, automorphisms of order two, non-solvable groups, representations over the field of two elements. With solutions."
