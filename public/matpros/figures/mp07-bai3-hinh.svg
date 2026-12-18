@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 250" width="220" height="250" role="img" aria-label="Ma trận P và hình minh họa các đường thẳng chéo nhau">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grn{stroke:#2f855a;stroke-width:1.6;fill:none}
+.blu{stroke:#2b6cb0;stroke-width:1.6;fill:none}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+</style>
+<path d="M 52,18 C 40,30 40,92 52,104" class="ln"/>
+<path d="M 168,18 C 180,30 180,92 168,104" class="ln"/>
+<text x="72" y="40" class="txt" text-anchor="middle">0</text>
+<text x="110" y="40" class="txt" text-anchor="middle">1</text>
+<text x="148" y="40" class="txt" text-anchor="middle">0</text>
+<text x="72" y="69" class="txt" text-anchor="middle">1</text>
+<text x="110" y="69" class="txt" text-anchor="middle">0</text>
+<text x="148" y="69" class="txt" text-anchor="middle">1</text>
+<text x="72" y="98" class="txt" text-anchor="middle">0</text>
+<text x="110" y="98" class="txt" text-anchor="middle">1</text>
+<text x="148" y="98" class="txt" text-anchor="middle">0</text>
+<line x1="30" y1="128" x2="55" y2="128" class="ln"/>
+<line x1="69" y1="128" x2="117" y2="128" class="ln"/>
+<line x1="117" y1="128" x2="151" y2="128" class="ln"/>
+<line x1="165" y1="128" x2="190" y2="128" class="ln"/>
+<line x1="30" y1="172" x2="69" y2="172" class="ln"/>
+<line x1="69" y1="172" x2="103" y2="172" class="ln"/>
+<line x1="117" y1="172" x2="165" y2="172" class="ln"/>
+<line x1="165" y1="172" x2="190" y2="172" class="ln"/>
+<line x1="30" y1="216" x2="55" y2="216" class="ln"/>
+<line x1="69" y1="216" x2="117" y2="216" class="ln"/>
+<line x1="117" y1="216" x2="151" y2="216" class="ln"/>
+<line x1="165" y1="216" x2="190" y2="216" class="ln"/>
+<line x1="62" y1="110" x2="62" y2="135" class="ln"/>
+<line x1="62" y1="135" x2="62" y2="165" class="ln"/>
+<line x1="62" y1="179" x2="62" y2="223" class="ln"/>
+<line x1="62" y1="223" x2="62" y2="236" class="ln"/>
+<line x1="110" y1="110" x2="110" y2="121" class="ln"/>
+<line x1="110" y1="135" x2="110" y2="179" class="ln"/>
+<line x1="110" y1="179" x2="110" y2="209" class="ln"/>
+<line x1="110" y1="223" x2="110" y2="236" class="ln"/>
+<line x1="158" y1="110" x2="158" y2="135" class="ln"/>
+<line x1="158" y1="135" x2="158" y2="165" class="ln"/>
+<line x1="158" y1="179" x2="158" y2="223" class="ln"/>
+<line x1="158" y1="223" x2="158" y2="236" class="ln"/>
+</svg>

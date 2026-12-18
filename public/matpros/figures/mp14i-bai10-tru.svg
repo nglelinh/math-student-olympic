@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 350" width="410" height="350" role="img" aria-label="Hai hình trụ bán kính 1 có trục vuông góc">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grn{stroke:#2f855a;stroke-width:1.6;fill:none}
+.blu{stroke:#2b6cb0;stroke-width:1.6;fill:none}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+</style>
+<ellipse cx="200" cy="60" rx="70" ry="22" class="thin"/>
+<line x1="130" y1="60" x2="130" y2="300" class="ln"/>
+<line x1="270" y1="60" x2="270" y2="300" class="ln"/>
+<path d="M 130,300 A 70,22 0 0 0 270,300" class="ln"/>
+<path d="M 130,300 A 70,22 0 0 1 270,300" class="dash"/>
+<ellipse cx="60" cy="180" rx="22" ry="70" class="thin"/>
+<line x1="60" y1="110" x2="350" y2="110" class="ln"/>
+<line x1="60" y1="250" x2="350" y2="250" class="ln"/>
+<path d="M 350,110 A 22,70 0 0 1 350,250" class="ln"/>
+<path d="M 350,110 A 22,70 0 0 0 350,250" class="dash"/>
+<line x1="200" y1="30" x2="200" y2="330" class="dash"/>
+<line x1="30" y1="180" x2="380" y2="180" class="dash"/>
+<text x="212" y="40" class="lbl" text-anchor="middle">z</text>
+<text x="372" y="172" class="lbl" text-anchor="middle">x</text>
+</svg>

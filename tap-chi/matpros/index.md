@@ -11,7 +11,7 @@ permalink: /tap-chi/matpros/
 
 *Математическое просвещение* (Khai sáng Toán học) là tuyển tập định kỳ do Trung tâm Giáo dục Toán học Liên tục Moscow (MCCME) phát hành. Loạt thứ ba ra từ năm 1997 và có chuyên mục "Конкурсы и олимпиады" (Các cuộc thi và Olympic), trong đó có các bài đăng đề và lời giải Olympic Toán sinh viên của Khoa Toán – Cơ MGU, của MIPT và của các kỳ thi sinh viên khác. Các bài dưới đây được dịch sang tiếng Việt, gõ lại đề, công thức và lời giải.
 
-## Đợt 1: các bài về Olympic Toán sinh viên
+## Các bài về Olympic Toán sinh viên đã số hóa (9 bài)
 
 <div class="thtt-issue-grid">
 {% for a in site.data.matpros.articles %}
@@ -27,4 +27,4 @@ permalink: /tap-chi/matpros/
 {% endfor %}
 </div>
 
-Các bài khác về Olympic Toán sinh viên trong loạt này (số 7, 10, 11, 12 và 14) sẽ được số hóa ở các đợt sau.
+Các bài được xếp theo số tạp chí. Mỗi trang bài cần đăng nhập.

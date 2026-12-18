@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" width="360" height="380" role="img" aria-label="Lục giác đều chia thành ba phần">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#4a5568;stroke-width:1.1;fill:none}
+.dash{stroke:#4a5568;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.acc{stroke:#c53030;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.grn{stroke:#2f855a;stroke-width:1.6;fill:none}
+.blu{stroke:#2b6cb0;stroke-width:1.6;fill:none}
+.soft{fill:#ebf8ff;stroke:#2b6cb0;stroke-width:1.4}
+.warm{fill:#fff5f5;stroke:#c53030;stroke-width:1.4}
+.mint{fill:#f0fff4;stroke:#2f855a;stroke-width:1.4}
+.sh{fill:#e2e8f0;stroke:none}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:15px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:14px;fill:#1a202c}
+.sm{font-size:11px}
+.pt{fill:#1a365d}
+.ptr{fill:#c53030}
+</style>
+<polygon points="279.7,160 224.8,65 115.2,65 60.3,160 115.2,255 224.8,255" fill="#f7fafc" stroke="#1a365d" stroke-width="1.6"/>
+<polygon points="170,160 170,65 115.2,65 60.3,160 87.7,207.5" fill="#ebf8ff" stroke="none"/>
+<polygon points="170,160 87.7,207.5 115.2,255 224.8,255 252.3,207.5" fill="#fff5f5" stroke="none"/>
+<polygon points="170,160 252.3,207.5 279.7,160 224.8,65 170,65" fill="#f0fff4" stroke="none"/>
+<polygon points="279.7,160 224.8,65 115.2,65 60.3,160 115.2,255 224.8,255" class="ln"/>
+<line x1="170" y1="160" x2="170" y2="65" class="acc"/>
+<line x1="170" y1="160" x2="87.7" y2="207.5" class="acc"/>
+<line x1="170" y1="160" x2="252.3" y2="207.5" class="acc"/>
+<circle cx="170" cy="160" r="2.6" class="pt"/>
+<text x="170" y="277" class="txt" text-anchor="middle">khoảng cách giữa hai cạnh song song bằng 1</text>
+</svg>

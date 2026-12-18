@@ -35,6 +35,11 @@ có hai phần tử bằng nhau trên đường chéo chính.
 **Bài 2001-3.** Cho $$P_n$$ và $$Q_n$$ là các đa giác đều $$n$$ cạnh, trong đó $$P_n$$ nội tiếp đường tròn đường kính 1, còn $$Q_n$$ ngoại tiếp đường tròn đó. Gọi $$p_n$$ và $$q_n$$ là chu vi của chúng. Số $$\pi$$ nằm ở phần ba nào của khoảng $$(p_n, q_n)$$?
 </div>
 
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp14-mechmat-2001-3-da-giac.svg' | relative_url }}" alt="Bài 2001-3 — đa giác đều nội tiếp và ngoại tiếp">
+  <figcaption>Hình bổ sung: đa giác đều $P_n$ nội tiếp và đa giác đều $Q_n$ ngoại tiếp đường tròn đường kính 1 (bản gốc không có hình).</figcaption>
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Bài 2001-4.** Với các số nguyên $$p$$ và $$\lambda$$ bất kỳ, ký hiệu $$J(\lambda, p)$$ là số nghiệm nguyên $$(x_1, \ldots, x_6)$$ của phương trình $$x_1^3 + x_2^3 + x_3^3 = x_4^3 + x_5^3 + x_6^3 + \lambda$$ thỏa mãn $$1 \leqslant x_1, \ldots, x_6 \leqslant p$$. Chứng minh rằng $$J(\lambda, p) \leqslant J(0, p)$$ với mọi $$p$$.
 </div>
@@ -108,6 +113,11 @@ trong đó $$\#A$$ là số phần tử của tập $$A$$.[^4]
 <div class="textbook-statement" markdown="1">
 **Bài 2009-3.** Cho $$n$$ lẻ.[^6] Trên các cạnh của một $$n$$-giác tùy ý ("thứ nhất"), lấy làm đáy, dựng về phía ngoài các tam giác cân có góc ở đỉnh bằng $$2\pi/n$$. Các đỉnh của chúng tạo thành $$n$$-giác thứ hai. Trên các cạnh của nó, lấy làm đáy, dựng về phía ngoài các tam giác cân có góc ở đỉnh bằng $$4\pi/n$$. Các đỉnh của chúng tạo thành $$n$$-giác thứ ba. Tương tự, từ $$n$$-giác thứ $$k$$, bằng góc $$2\pi k/n$$, dựng $$n$$-giác thứ $$(k+1)$$; các tam giác cân được dựng ra phía ngoài $$n$$-giác thứ $$k$$ khi $$2\pi k/n < \pi$$ và vào phía trong khi $$2\pi k/n > \pi$$. Chứng minh rằng $$n$$-giác thứ $$(n-1)$$ là đa giác đều.
 </div>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp14-mechmat-2009-3-ngu-giac.svg' | relative_url }}" alt="Bài 2009-3 — ngũ giác và các tam giác cân dựng trên cạnh">
+  <figcaption>Hình bổ sung: một ngũ giác và các tam giác cân dựng trên các cạnh của nó (bản gốc không có hình).</figcaption>
+</figure>
 
 <div class="textbook-statement" markdown="1">
 **Bài 2009-4.** Chứng minh rằng mọi ánh xạ tuyến tính từ không gian các ma trận $$n \times n$$ với hệ số phức vào chính nó mà bảo toàn định thức đều là ánh xạ khả nghịch.

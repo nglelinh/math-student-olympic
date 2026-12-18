@@ -87,6 +87,11 @@ $$
 $$
 </div>
 
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp14-mipt-bai6-duong-tron.svg' | relative_url }}" alt="Bài 6 — miền D và hình tròn tiếp xúc với biên">
+  <figcaption>Hình bổ sung: miền $D$ với biên trơn và hình tròn bán kính $R$ nằm ngoài miền, tiếp xúc với biên tại điểm $x$ (bản gốc không có hình).</figcaption>
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Bài 7 (các năm trên).** Chứng minh rằng một ma trận phức khác không $$A$$ cỡ $$2 \times 2$$ là bình phương ($$A = B^2$$) khi và chỉ khi $$A^2 \neq 0$$.
 </div>
@@ -106,6 +111,11 @@ $$
 <div class="textbook-statement" markdown="1">
 **Bài 10 (các năm trên).** Cho đường cong phẳng trơn $$\ell$$ bao quanh một miền lồi $$\Omega$$ có diện tích $$10\pi$$. Một đoạn thẳng độ dài 1 có hai đầu mút trên đường cong $$\ell$$ được kéo trượt dọc theo $$\ell$$ sao cho hai đầu mút đi qua mọi điểm của $$\ell$$, còn trung điểm của nó vẽ nên một đường cong trơn $$\gamma$$ bao quanh một miền lồi $$G \subset \Omega$$. Tìm diện tích của $$G$$.
 </div>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp14-mipt-bai10-day-cung.svg' | relative_url }}" alt="Bài 10 — dây cung trượt dọc đường cong">
+  <figcaption>Hình bổ sung: dây cung độ dài 1 trượt dọc đường cong $\ell$, trung điểm của nó vẽ nên đường cong $\gamma$ (bản gốc không có hình).</figcaption>
+</figure>
 
 ## Đề của các năm khác
 

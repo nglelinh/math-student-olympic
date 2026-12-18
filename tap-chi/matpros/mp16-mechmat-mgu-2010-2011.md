@@ -43,6 +43,11 @@ tồn tại ánh xạ tuyến tính $$T \colon \mathbb{R}^m \to \mathbb{R}^l$$ s
 **Bài 2010-4.** Cho hình chóp $$SABC$$. Xét các mặt cầu $$X$$ nội tiếp góc tam diện đỉnh $$S$$. Tìm quỹ tích giao điểm của ba mặt phẳng tiếp xúc với $$X$$, lần lượt đi qua các đường thẳng $$AB$$, $$BC$$ và $$CA$$, và không chứa các mặt của hình chóp. ($$S, A, B, C$$ cố định, còn $$X$$ thay đổi.)
 </div>
 
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp16-2010-4-chop.svg' | relative_url }}" alt="Bài 2010-4 — hình chóp SABC và mặt cầu nội tiếp góc tam diện">
+  <figcaption>Hình bổ sung: hình chóp $SABC$ và một mặt cầu nội tiếp góc tam diện đỉnh $S$ (bản gốc không có hình).</figcaption>
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Bài 2010-5.** Với những giá trị nào của
 
@@ -83,6 +88,11 @@ nếu ít nhất một trong hai tích phân là hữu hạn.
 **Bài 2011-4.** Cho $$M, N$$ và $$A$$ là các điểm trong khác nhau của một hình cầu trong không gian ba chiều, giới hạn bởi mặt cầu $$\Sigma$$. Các đường thẳng $$AM$$ và $$AN$$ vuông góc với đường kính của mặt cầu $$\Sigma$$ đi qua $$A$$. Hai mặt cầu khác nhau $$\Sigma_1$$ và $$\Sigma_2$$ tiếp xúc với mặt cầu $$\Sigma$$ và đi qua $$M, N, A$$. Chứng minh rằng bán kính của mặt cầu $$\Sigma$$ bằng tổng bán kính của các mặt cầu $$\Sigma_1$$ và $$\Sigma_2$$.
 </div>
 
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp16-2011-4-mat-cau.svg' | relative_url }}" alt="Bài 2011-4 — mặt cầu và các mặt cầu đi qua ba điểm">
+  <figcaption>Hình bổ sung: thiết diện qua mặt phẳng chứa ba điểm $A$, $M$, $N$; đường tròn lớn của mặt cầu $\Sigma$ và các đường tròn của hai mặt cầu đi qua $A$, $M$, $N$ (bản gốc không có hình).</figcaption>
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Bài 2011-5.** Cho $$A$$ là ma trận $$n \times n$$ với các phần tử thực. Ma trận $$H = (A + A^T)/2$$ xác định dương. Chứng minh rằng $$\det H \leqslant \det A$$.
 </div>
@@ -100,6 +110,11 @@ nếu ít nhất một trong hai tích phân là hữu hạn.
 <div class="textbook-statement" markdown="1">
 **Bài MB-3.** Một elip có các tiêu điểm $$F_1$$ và $$F_2$$ tiếp xúc trong tại hai điểm với đường tròn tâm $$O$$ bán kính $$r$$. Chứng minh rằng tâm sai của elip bằng $$OF_1/r$$.
 </div>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp16-mb3-elip.svg' | relative_url }}" alt="Bài MB-3 — elip tiếp xúc trong với đường tròn">
+  <figcaption>Hình bổ sung: elip có hai tiêu điểm $F_1$, $F_2$ tiếp xúc trong với đường tròn tâm $O$ (bản gốc không có hình).</figcaption>
+</figure>
 
 <div class="textbook-statement" markdown="1">
 **Bài MB-4.** Cho $$x_i, y_i$$ là các số thực, với $$i \in \mathbb{Z}/(2r+1)\mathbb{Z}$$, $$r \geqslant 1$$. Giả sử
@@ -124,6 +139,11 @@ $$
 <div class="textbook-statement" markdown="1">
 **Bài MB-6.** Trên mặt phẳng cho một đa giác lồi bị chặn và một tam giác. Mỗi đường thẳng chứa một cạnh của tam giác chia đôi diện tích của đa giác. Chứng minh rằng diện tích của tam giác không vượt quá một phần tư diện tích của đa giác.
 </div>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp16-mb6-da-giac-tam-giac.svg' | relative_url }}" alt="Bài MB-6 — đa giác lồi và tam giác">
+  <figcaption>Hình bổ sung: đa giác lồi và tam giác có các cạnh kéo dài chia đôi diện tích đa giác (bản gốc không có hình).</figcaption>
+</figure>
 
 <div class="textbook-statement" markdown="1">
 **Bài MB-7.** Chứng minh rằng nếu $$n$$ nguyên tố cùng nhau với $$\varphi(n)$$ thì mọi nhóm có $$n$$ phần tử đều là nhóm cyclic. Ở đây $$\varphi(n)$$ là số các số từ 1 đến $$n$$ nguyên tố cùng nhau với $$n$$.
@@ -319,6 +339,11 @@ $$
 
 <details markdown="1">
 <summary>Bài MB-4</summary>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp16-hinh1.svg' | relative_url }}" alt="Hình 1 — minh họa hình học của bài toán">
+  <figcaption>Hình 1: minh họa hình học của bài toán MB-4.</figcaption>
+</figure>
 
 Viết lại điều kiện của bài toán dưới dạng vectơ. Hệ tọa độ là hệ Descartes và ta coi mọi vectơ đều đặt từ gốc tọa độ. Đặt $$a_p := (x_p, y_p)$$, khi đó $$\Delta_{p,q} = x_p y_q - x_q y_p$$ là diện tích có hướng của hình bình hành dựng trên các vectơ $$a_p$$ và $$a_q$$. Biết rằng $$\displaystyle\sum_{i=1}^{2r+1} a_i = 0$$ và các hướng của các vectơ đi ngược chiều kim đồng hồ, hơn nữa nếu kẻ đường thẳng qua vectơ khác không $$a_i$$ thì các vectơ $$a_{i+1}, \ldots, a_{i+r}$$ nằm về một phía của nó, còn các vectơ $$a_{i-1}, \ldots, a_{i-r}$$ nằm về phía kia (đây chính là điều kiện $$\Delta_{i,j}$$ không âm khi $$j = i + 1, \ldots, i + r$$). Lưu ý rằng trong mỗi vế của bất đẳng thức đã cho là tổng của một số diện tích không âm $$\Delta_{p,q}$$, và hàm diện tích có hướng $$S(u, v)$$ của một cặp vectơ là song tuyến tính và phản đối xứng.
 

@@ -25,6 +25,11 @@ Nêu những kết quả tốt nhất trong số các thí sinh. Sinh viên năm
 **Bài 1.** Chứng minh rằng góc giữa hai hyperbol vuông cân đồng tâm bằng hai lần góc giữa các đường tiệm cận của chúng. *(A. Akopyan)*
 </div>
 
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp12-2005-bai1-hyperbol.svg' | relative_url }}" alt="Bài 1 — hai hyperbol vuông cân đồng tâm">
+  <figcaption>Hình bổ sung: hai hyperbol vuông cân đồng tâm và các đường tiệm cận của chúng (bản gốc không có hình).</figcaption>
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Bài 2.** Chứng minh rằng không tồn tại đa thức $$f(x_1, x_2, x_3, x_4) \in \mathbb{C}[x_1, x_2, x_3, x_4]$$ sao cho tập nghiệm của hệ
 
@@ -64,6 +69,11 @@ c) $$\displaystyle\lim_{x \to 0} \frac{f(x)}{f'(x)} = \infty$$.
 <div class="textbook-statement" markdown="1">
 **Bài 5.** Hai mặt phẳng trong không gian cắt nhau theo góc $$\dfrac{3\pi}{4}$$. Cho $$O$$ là một điểm thuộc giao tuyến. Đoạn $$OA$$ quay đều trong mặt phẳng thứ nhất quanh điểm $$O$$. Tìm tất cả các góc $$\alpha \in \left(0, \dfrac{\pi}{2}\right)$$ sao cho tồn tại một phép quay liên tục (nhưng không nhất thiết đều) của đoạn $$OC$$ trong mặt phẳng thứ hai quanh điểm $$O$$, sao cho tại mọi thời điểm $$\angle AOC = \alpha$$. *(A. T. Fomenko)*
 </div>
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/matpros/figures/mp12-2005-bai5-hai-mat-phang.svg' | relative_url }}" alt="Bài 5 — hai mặt phẳng cắt nhau và các đoạn OA, OC">
+  <figcaption>Hình bổ sung: hai mặt phẳng cắt nhau theo một đường thẳng, đoạn $OA$ quay trong mặt phẳng thứ nhất và đoạn $OC$ quay trong mặt phẳng thứ hai (bản gốc không có hình).</figcaption>
+</figure>
 
 <div class="textbook-statement" markdown="1">
 **Bài 6.** a) Chứng minh rằng với mọi tập $$A$$ gồm $$n$$ số thực khác nhau, tìm được số $$u$$ sao cho số các số biểu diễn được dưới dạng $$a_1 + u a_2$$, $$a_1, a_2 \in A$$, lớn hơn $$n^2 - n$$ nhưng nhỏ hơn hẳn $$n^2$$.

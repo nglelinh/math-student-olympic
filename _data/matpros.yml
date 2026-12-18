@@ -1,5 +1,41 @@
 # Bài đã số hóa từ Математическое просвещение (loạt 3). Thứ tự ở đây là thứ tự bài trước / bài sau.
 articles:
+  - slug: mp07-spb-2001-2002
+    url: /tap-chi/matpros/mp07-spb-2001-2002/
+    title: "Cuộc thi giải bài dành cho sinh viên tại Saint Petersburg, 2001–2002"
+    title_ru: "Студенческий конкурс решения задач в Санкт-Петербурге 2001–2002 гг."
+    authors: "Hội Toán học Saint Petersburg"
+    issue: 7
+    year: 2003
+    pages: "177–181"
+    summary: "Thể lệ cuộc thi và 10 bài nghiên cứu: ma trận, hàm, nút, tổ hợp."
+  - slug: mp10-spb-2004-2005
+    url: /tap-chi/matpros/mp10-spb-2004-2005/
+    title: "Cuộc thi giải bài dành cho sinh viên, 2004–2005"
+    title_ru: "Студенческий конкурс решения задач 2004–2005 гг."
+    authors: "Hội Toán học Saint Petersburg"
+    issue: 10
+    year: 2006
+    pages: "206–209"
+    summary: "Thể lệ cuộc thi và 14 bài nghiên cứu về đại số, giải tích, hình học và tôpô."
+  - slug: mp11-geometry-topology
+    url: /tap-chi/matpros/mp11-geometry-topology/
+    title: "Olympic sinh viên về hình học và tôpô"
+    title_ru: "Студенческие олимпиады по геометрии и топологии"
+    authors: "A. A. Oshemkov, A. B. Skopenkov"
+    issue: 11
+    year: 2007
+    pages: "131–140"
+    summary: "Đề Olympic năm 2005 (5 bài) và năm 2006 (5 bài), kèm đáp số, chỉ dẫn và lời giải."
+  - slug: mp12-mechmat-seminar
+    url: /tap-chi/matpros/mp12-mechmat-seminar/
+    title: "Olympic sinh viên và hội thảo liên bộ môn tại Khoa Toán – Cơ, Đại học Tổng hợp Quốc gia Moscow"
+    title_ru: "Студенческие олимпиады и межкафедральный семинар на мехмате Московского государственного университета"
+    authors: "V. I. Bogachev, A. M. Raigorodsky, A. B. Skopenkov, N. A. Tolmachev"
+    issue: 12
+    year: 2008
+    pages: "205–222"
+    summary: "Đề Olympic toàn khoa các năm 2001, 2006, 2007 kèm chỉ dẫn; các bài của hội thảo về vấn đề Borsuk, đồ thị và trò chơi, định lý Baire."
   - slug: mp12-olimpiada-2005
     url: /tap-chi/matpros/mp12-olimpiada-2005/
     title: "Olympic Toán sinh viên tháng 12 năm 2005 tại Khoa Toán – Cơ MGU"
@@ -27,6 +63,15 @@ articles:
     year: 2010
     pages: "225–234"
     summary: "Đề năm 2001 vòng hai (9 bài), năm 2008 (5 bài) và năm 2009 (5 bài); lời giải và chỉ dẫn cho đề 2008 và 2009."
+  - slug: mp14-internet-olympiad
+    url: /tap-chi/matpros/mp14-internet-olympiad/
+    title: "Olympic Toán qua Internet dành cho sinh viên"
+    title_ru: "Математическая интернет-олимпиада для студентов"
+    authors: "A. Domoshnitsky, V. O. Bugaenko, A. Ya. Kanel-Belov"
+    issue: 14
+    year: 2010
+    pages: "235–238"
+    summary: "Giới thiệu kỳ Olympic qua Internet năm 2009 và 12 bài của đề thi."
   - slug: mp16-mechmat-mgu-2010-2011
     url: /tap-chi/matpros/mp16-mechmat-mgu-2010-2011/
     title: "Olympic Toán sinh viên Khoa Toán – Cơ MGU các năm 2010–2011"
