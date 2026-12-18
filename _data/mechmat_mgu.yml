@@ -76,6 +76,18 @@ exams:
     problems: 5
     summary: "5 bài: nhúng đồ thị K5 vào mặt cầu có hai quai, số chiều của một không gian ma trận, nhúng đồ thị với khoảng cách bằng độ dài đường đi, lăn khối mười hai mặt đều, hai mặt vô hạn có đồng phôi hay không. Chỉ có đề."
     summary_en: "5 problems: embedding the graph K5 into a sphere with two handles, the dimension of a space of matrices, embedding graphs with distances equal to path lengths, rolling a dodecahedron, whether two infinite surfaces are homeomorphic. Problems only."
+  - slug: algebra-2006
+    url: /de-thi/mechmat-mgu/algebra-2006/
+    series: algebra
+    year: 2006
+    badge: "Đại số · Lần thứ I · 8/12/2006"
+    badge_en: "Algebra · 1st · 8 December 2006"
+    title: "Olympic Đại số sinh viên lần thứ I, Mechmat MGU, 8/12/2006"
+    title_en: "1st Student Algebra Olympiad, Mechmat MGU, 8 December 2006"
+    title_ru: "Первая студенческая олимпиада по алгебре, Мехмат МГУ, 8 декабря 2006 года"
+    problems: 8
+    summary: "8 bài: cấp chẵn và cấp lẻ của hoán vị, đếm hệ phương trình tuyến tính trên trường năm phần tử, ánh xạ tuyến tính giữ nguyên định thức, ma trận khả nghịch trên thực tế, đa thức thuần nhất là tổng các lũy thừa của dạng tuyến tính, trường đóng đại số trên thực tế, điểm bất động trong tác động bắc cầu, nhóm có đúng bốn nhóm con Sylow. Kèm lời giải."
+    summary_en: "8 problems: even and odd orders of permutations, counting linear systems over the field of five elements, a linear mapping preserving the determinant, practically invertible matrices, a homogeneous polynomial as a sum of powers of linear forms, practically algebraically closed fields, fixed points in a transitive action, groups with exactly four Sylow subgroups. With solutions."
   - slug: algebra-2017
     url: /de-thi/mechmat-mgu/algebra-2017/
     series: algebra

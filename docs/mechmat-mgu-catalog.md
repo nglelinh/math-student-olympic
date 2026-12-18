@@ -39,7 +39,7 @@ Lưu ý: bài MP-11 "Студенческие олимпиады по геоме
 
 | Lần | Ngày | Đề | Lời giải | Trạng thái |
 |---|---|---|---|---|
-| I | 08.12.2006 | trang kỳ thi | — | Chưa khảo sát tệp |
+| I | 08.12.2006 | trang kỳ thi, solutions-06.pdf (đề và lời giải, 5 trang) | có, trong solutions-06.pdf | **Đã số hóa đợt 5**: /de-thi/mechmat-mgu/algebra-2006/ (8 bài, kèm lời giải) |
 | II | 26.11.2007 | trang kỳ thi | — | Chưa khảo sát tệp |
 | III | 14.11.2008 | trang kỳ thi | — | Chưa khảo sát tệp |
 | IV | 02.12.2009 | trang kỳ thi | — | Chưa khảo sát tệp |
@@ -96,7 +96,7 @@ Ghi chú đối chiếu:
 
 - Đợt 3 (đã làm): xem mục dưới.
 - Đợt 4 (đã làm): xem mục dưới.
-- Đợt 5: các kỳ Đại số I–XI (2016, 2015, ...; trang http://halgebra.math.msu.ru/Olympiad/<năm>/ thỉnh thoảng truy cập được từ sg1), sau đó Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (chỉ có đề; trang math.msu.ru/tffa/olympiads.html chưa truy cập được).
+- Đợt 5 (đã làm một phần: Đại số 2006): xem mục dưới. Còn lại các kỳ Đại số II–XI (2016, 2015, ...; trang http://halgebra.math.msu.ru/Olympiad/<năm>/ thỉnh thoảng truy cập được từ sg1), sau đó Olympic Giải tích của Bộ môn Lý thuyết hàm và giải tích hàm 2007–2024 (chỉ có đề; trang math.msu.ru/tffa/olympiads.html chưa truy cập được).
 - Sau đó: các Olympic bộ môn khác trên trang math.msu.ru/studolimp.
 
 ## Đợt 3 (đã làm)
@@ -135,3 +135,17 @@ Ghi chú đối chiếu:
 - Lời giải bài 1 năm 2024 xét bài toán trên một trường F bất kỳ: đúng khi F có nhiều hơn hai phần tử, sai khi F = Z₂. Bản gốc ghi rằng tại kỳ thi đã nói bằng lời là bài xét trên số thực.
 - Đề 2026 ghi kết quả và lời giải sẽ xuất hiện không muộn hơn ngày 16 tháng 5.
 - Truy cập từ sg1 ngày 18/12/2026: trang kỳ Đại số 2006 (http://halgebra.math.msu.ru/Olympiad/2006/) tải được và có tệp solutions-06.pdf; các trang 2007–2016 lúc được lúc không (hay bị ngắt kết nối). Trang Giải tích math.msu.ru/tffa/olympiads.html không truy cập được.
+
+## Đợt 5 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| Đại số lần I, 8/12/2006 | 8 | không có hình |
+
+Mỗi đề có bản tiếng Việt và bản tiếng Anh.
+
+Ghi chú đối chiếu:
+
+- Tệp solutions-06.pdf (“Решения задач первой олимпиады”) tải được từ sg1 ngày 18/12/2026; tệp có cả đề bài và lời giải của 8 bài, chữ trích được trực tiếp. Các trang kỳ Đại số 2007–2016 trong lần thử này đều bị quá thời gian chờ từ sg1, và Wayback Machine không có bản lưu các trang này.
+- Ở bài 2, số hệ được in là 5 mũ 30.
+- Không đưa danh sách người đoạt giải trên trang kỳ thi 2006 vào trang dịch.
