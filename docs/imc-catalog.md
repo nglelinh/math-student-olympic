@@ -12,6 +12,8 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
 | 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 11**: /de-thi/imc/imc-2024-ngay-2/ (5 bài, kèm lời giải) |
 | 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 13**: /de-thi/imc/imc-2023-ngay-2/ (5 bài, kèm lời giải) |
+| 2022 | IMC_2022_Day_1_Questions.pdf, IMC_2022_Day_2_Questions.pdf | IMC_2022_Day_1_Solutions.pdf, IMC_2022_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 14**: /de-thi/imc/imc-2022-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 15**: /de-thi/imc/imc-2022-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
+| 2021 | IMC_2021_Day_1_Questions.pdf, IMC_2021_Day_2_Questions.pdf | IMC_2021_Day_1_Solutions.pdf (5 trang), IMC_2021_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 16**: /de-thi/imc/imc-2021-ngay-1/ (4 bài, kèm lời giải) |
 
 ## Đợt 6 (đã làm)
 
@@ -167,6 +169,22 @@ Ghi chú đối chiếu:
 - Ở lời giải 3 của bài 8, bản gốc viết xác suất của (ii) là \(1 - (x^k + (1-x)^{n-k})\), trong đó số mũ \(n-k\) có vẻ phải là \(k\); các bước tính tiếp theo dùng số mũ \(k\). Bản số hóa giữ nguyên như bản gốc.
 - Bài 6 và bài 7 mỗi bài có hai lời giải; bài 8 có ba lời giải; bài 7 có một nhận xét. Tất cả được giữ lại.
 
+## Đợt 16 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2021, ngày 1, 3/8/2021 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 1 năm 2021 có 4 bài, đánh số từ 1 đến 4. Đề có tiêu đề “IMC 2021 Online”.
+- File đề bài và file lời giải đều không có hình.
+- Ở nhận xét của bài 1, bản gốc trình bày 9 phương trình thành một bảng 3 × 3; bản số hóa xếp thành ba nhóm, mỗi nhóm một cột của bảng.
+- Ở lời giải 1 của bài 4, bản gốc viết $$\delta_i < 1/n$$; theo định nghĩa $$\delta_i = \min\{1/n, g(x_i, 1/n)\}$$ thì chỉ có $$\delta_i \leqslant 1/n$$. Bản số hóa giữ nguyên như bản gốc.
+- Ở nhận xét của bài 3, bản gốc có câu “It could be erased after marking is finished.” và viết “can be splitted”; bản tiếng Anh giữ nguyên.
+- Ở lời giải 2 của bài 4, bản gốc viết “some of the sets is dense”; bản tiếng Anh giữ nguyên.
+- Bài 1 có ba lời giải và một nhận xét; bài 2 có hai lời giải; bài 3 có một nhận xét; bài 4 có ba lời giải. Tất cả được giữ lại.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2021, ngày 1 (kèm lời giải), sau đó IMC 2021 ngày 2.
+- IMC 2021, ngày 2 (kèm lời giải), sau đó IMC 2020 ngày 1.

@@ -110,3 +110,14 @@ exams:
     problems: 4
     summary: "4 bài: đếm tam giác đơn sắc trong một đa giác đều 43 đỉnh được tô hai màu, hoán vị của 1, …, p − 1 với tổng tích hai số liên tiếp đồng dư 2 theo môđun p, các ma trận lũy đẳng phản giao hoán từng đôi một, kỳ vọng số đỉnh của giao hai bao lồi của các điểm đỏ và xanh trên đường tròn. Kèm lời giải."
     summary_en: "4 problems: counting monochromatic triangles in a two-coloured regular 43-gon, a permutation of 1, …, p − 1 whose sum of products of consecutive terms is congruent to 2 modulo p, pairwise anticommuting idempotent matrices, the expected number of vertices of the intersection of the convex hulls of red and blue points on a circle. With solutions."
+  - slug: imc-2021-ngay-1
+    url: /de-thi/imc/imc-2021-ngay-1/
+    year: 2021
+    day: 1
+    badge: "IMC 2021 · Ngày 1 · 3/8/2021"
+    badge_en: "IMC 2021 · Day 1 · 3 August 2021"
+    title: "IMC 2021, ngày thi thứ nhất (3/8/2021)"
+    title_en: "IMC 2021, Day 1 (3 August 2021)"
+    problems: 4
+    summary: "4 bài: nghiệm duy nhất của phương trình ma trận X + AX + XA² = A khi A³ = 0, xác suất min(Y) > max(X) của hai tập con ngẫu nhiên không phụ thuộc tham số a, cận trên đúng của các số d tốt đối với việc chia đoạn [0, d], hàm thỏa mãn một điều kiện liên tục địa phương là giới hạn từng điểm của các hàm liên tục. Kèm lời giải."
+    summary_en: "4 problems: the unique solution of the matrix equation X + AX + XA² = A when A³ = 0, the probability min(Y) > max(X) for two random subsets does not depend on the parameter a, the least upper bound of the good numbers d for partitioning [0, d], a function satisfying a local continuity condition is a pointwise limit of continuous functions. With solutions."
