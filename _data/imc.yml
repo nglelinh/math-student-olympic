@@ -33,3 +33,14 @@ exams:
     problems: 5
     summary: "5 bài: hợp các tiếp tuyến của đồ thị một đa thức, bất đẳng thức tích phân cho đạo hàm cấp hai, xác suất hai ma trận hạng 1 đối xứng giao hoán, phương trình phần nguyên với căn bậc a, cấp của ánh xạ và của hoán vị. Kèm lời giải."
     summary_en: "5 problems: the union of tangent lines to the graph of a polynomial, an integral inequality for the second derivative, the probability that two symmetric rank-1 matrices commute, a floor equation with an a-th root, orders of maps and of permutations. With solutions."
+  - slug: imc-2025-ngay-2
+    url: /de-thi/imc/imc-2025-ngay-2/
+    year: 2025
+    day: 2
+    badge: "IMC 2025 · Ngày 2 · 31/7/2025"
+    badge_en: "IMC 2025 · Day 2 · 31 July 2025"
+    title: "IMC 2025, ngày thi thứ hai (31/7/2025)"
+    title_en: "IMC 2025, Day 2 (31 July 2025)"
+    problems: 5
+    summary: "5 bài: định lý giá trị trung bình Cauchy với f(ξ) − ξf′(ξ), các tập số nguyên dương đóng với phép nhân đôi và trung bình cộng, giá trị riêng của ma trận bất biến khi quay 90°, kỳ vọng của giá trị lớn nhất trong một quá trình chọn ngẫu nhiên, đếm các cặp (a, b) sao cho (a² + a)(b² + b) chính phương. Kèm lời giải."
+    summary_en: "5 problems: Cauchy's mean value theorem with f(ξ) − ξf′(ξ), sets of positive integers closed under doubling and averaging, eigenvalues of a matrix unchanged by a 90° rotation, the expected maximum in a random selection process, counting pairs (a, b) such that (a² + a)(b² + b) is a square. With solutions."

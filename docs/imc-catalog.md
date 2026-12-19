@@ -9,7 +9,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | Năm | Đề | Lời giải | Trạng thái |
 |---|---|---|---|
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
-| 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
+| 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
 | 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | Chưa làm; các tệp đã tải về được |
 
 ## Đợt 6 (đã làm)
@@ -57,4 +57,19 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- IMC 2025, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2024 ngày 1 và ngày 2.
+## Đợt 9 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2025, ngày 2, 31/7/2025 | 5 (bài 6–10) | không có hình |
+
+Ghi chú đối chiếu:
+
+- Ở bài 8, ma trận trong ví dụ được viết bằng `pmatrix`; bản gốc không có hình nào.
+- Ở bài 7, kết luận trong bản gốc viết \(M = \{nd \mid m \leqslant n \in \mathbb{N}\}\); bản số hóa giữ nguyên cách viết này.
+- Bài 9 có ba lời giải trong bản gốc (Lời giải 3 là phác thảo); cả ba được giữ lại.
+- Ở bài 10, bản gốc viết \((a + a)(b^2 + b)\) khi phát biểu điều kiện chính phương lần thứ hai; ở đây viết \((a^2 + a)(b^2 + b)\) cho khớp với đề bài.
+
+## Đề xuất đợt tiếp theo
+
+- IMC 2024, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2024 ngày 2.
