@@ -101,3 +101,47 @@ articles:
     pages: "214–227"
     summary: "Vòng chung kết năm 2010 (5 bài), năm 2011 (5 bài) và trận đấu toán năm 2010 (8 bài), kèm lời giải và nhận xét."
     summary_en: "The 2010 final (5 problems), the 2011 final (5 problems) and the 2010 mathematical battle (8 problems), with solutions and remarks."
+  - slug: mp23-codes-and-olympiads
+    url: /tap-chi/matpros/mp23-codes-and-olympiads/
+    title: "Mã sửa lỗi và các kỳ Olympic"
+    title_en: "Codes and Olympiads"
+    title_ru: "Коды и олимпиады"
+    authors: "S. B. Gashkov"
+    issue: 23
+    year: 2019
+    pages: "145–173"
+    summary: "34 bài toán Olympic và 8 mục về lý thuyết mã hóa: cận Hamming–Rao, Gilbert, Plotkin, ma trận Hadamard, mã Hamming, mã Reed–Solomon, cận Singleton, định lý Zarankiewicz và mã hóa tiền tố."
+    summary_en: "34 olympiad problems and 8 sections on coding theory: Hamming–Rao, Gilbert, and Plotkin bounds, Hadamard matrices, Hamming codes, Reed–Solomon codes, Singleton bound, Zarankiewicz's theorem, and prefix coding."
+  - slug: mp24-spb-topology-olympiad
+    url: /tap-chi/matpros/mp24-spb-topology-olympiad/
+    title: "Về Olympic tôpô qua thư Saint Petersburg"
+    title_en: "On the Saint Petersburg Correspondence Olympiad in Topology"
+    title_ru: "О Санкт-Петербургской заочной олимпиаде по топологии"
+    authors: "N. S. Kalinin"
+    issue: 24
+    year: 2019
+    pages: "151–158"
+    summary: "Giới thiệu, thể lệ, 9 bài năm 2017 và 7 bài năm 2018 kèm gợi ý cho Olympic tôpô qua thư Saint Petersburg."
+    summary_en: "Organization, rules, 9 problems from 2017 and 7 problems from 2018 with hints for the Saint Petersburg Correspondence Olympiad in Topology."
+  - slug: mp34-research-rounds
+    url: /tap-chi/matpros/mp34-research-rounds/
+    title: "Các vòng nghiên cứu của Olympic Toán toàn Liên Xô"
+    title_en: "Research rounds of the All-Union Mathematical Olympiad"
+    title_ru: "Исследовательские туры Всесоюзной математической олимпиады"
+    authors: "A. O. Allemand, A. Ya. Kanel-Belov, A. A. Onoprienko, A. L. Semenov"
+    issue: 34
+    year: 2025
+    pages: "128–145"
+    summary: "Lịch sử các vòng nghiên cứu của VMO (1971, 1975–1977) và toàn bộ 18 bài toán nhiều ý (lớp 8–10), kèm 3 hình minh họa và 36 tài liệu tham khảo."
+    summary_en: "History of the VMO research rounds (1971, 1975–1977) and all 18 multi-part problems (grades 8–10), with 3 figures and 36 references."
+  - slug: mp34-bugaenko-commentary
+    url: /tap-chi/matpros/mp34-bugaenko-commentary/
+    title: "Nhận xét về bài viết «Các vòng nghiên cứu của Olympic Toán toàn Liên Xô»"
+    title_en: "Commentary on the article \"Research rounds of the All-Union Mathematical Olympiad\""
+    title_ru: "Комментарий к статье «Исследовательские туры Всесоюзной математической олимпиады»"
+    authors: "V. O. Bugaenko"
+    issue: 34
+    year: 2025
+    pages: "146–147"
+    summary: "Hồi ức của V. O. Bugaenko về bài toán đa thức giao hoán năm 1977, sự hợp tác với I. N. Bernstein (bút danh I. Yantarov) và bài báo năm 1997 trên Matpros."
+    summary_en: "V. O. Bugaenko's recollection of the 1977 commuting polynomials problem, collaboration with I. N. Bernstein (pseudonym I. Yantarov), and the 1997 Matpros paper."
