@@ -107,7 +107,7 @@ holds.
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 6.** *(A. L. Volberg).* Let $$\overline{D} = \{z : |z| \le 1\}$$, and let $$(p_1, p_2)$$ and $$(q_1, q_2)$$ be two pairs of polynomials such that the polynomials in each pair have no common zeros in $$\overline{D}$$.
+**Problem 6.** *(A. L. Volberg).* Let $$\overline{D} = \{z : \vert z\vert \le 1\}$$, and let $$(p_1, p_2)$$ and $$(q_1, q_2)$$ be two pairs of polynomials such that the polynomials in each pair have no common zeros in $$\overline{D}$$.
 
 1) Prove that there exist polynomials $$x_1, x_2$$ such that $$p_1 x_1 + p_2 x_2$$ and $$q_1 x_1 + q_2 x_2$$ have no zeros in $$\overline{D}$$.
 
@@ -256,7 +256,7 @@ Set $$\delta_1 = \frac{1}{4}$$. Define $$\Gamma_2$$ as the three-segment polygon
 **Problem 16.** *(A. V. Osipov).* Let $$u \in C^2([0, 1])$$ satisfy $$u(0) = u(1) = 0$$. Then
 
 $$
-\int_0^1 \left|\frac{u''(t)}{u(t)}\right| dt > 4
+\int_0^1 \left\vert\frac{u''(t)}{u(t)}\right\vert dt > 4
 $$
 
 (if the integral diverges, the inequality is considered satisfied). Show that this bound is sharp, i.e., the right-hand side cannot be replaced by $$4 + \varepsilon$$.
@@ -325,7 +325,7 @@ where $$r = r(x) = \frac{1}{2} \operatorname{dist}(x, \Gamma)$$, $$\sigma$$ is L
 
 2) Check whether $$A^n u$$ converges if convexity of $$G$$ is dropped. If not, try to achieve convergence by redefining the averaging (for example, by varying $$r(x)$$).
 
-3)\* Give a direct verification that when $$f = \tilde{u}|_\Gamma$$ is fixed ($$\tilde{u} \in \operatorname{Lip}_\alpha(\overline{G})$$, $$0 < \alpha < 1$$), the unique stable fixed point $$u$$ of $$A$$ is the solution of the Dirichlet problem.
+3)\* Give a direct verification that when $$f = \tilde{u}\vert_\Gamma$$ is fixed ($$\tilde{u} \in \operatorname{Lip}_\alpha(\overline{G})$$, $$0 < \alpha < 1$$), the unique stable fixed point $$u$$ of $$A$$ is the solution of the Dirichlet problem.
 
 *Literature:* V. I. Smirnov, *A Course of Higher Mathematics*, Vol. 2, M.: Nauka.
 </div>
@@ -373,14 +373,14 @@ $$
 
 1) for a given $$n$$, in Euclidean space there exists a system of $$n$$ lines $$l_1, \dots, l_n$$ such that:
 
-- a) $$l_i, l_j$$ are orthogonal whenever $$|i - j| \ge 2$$;
+- a) $$l_i, l_j$$ are orthogonal whenever $$\vert i - j\vert \ge 2$$;
 - b) the angle between $$l_i$$ and $$l_{i+1}$$ equals $$\alpha$$, $$i = 1, \dots, n - 1$$;
 
 2) for every positive integer $$n$$, there exists a system of lines satisfying a) and b);
 
 3)\* for every positive integer $$n$$, there exists a system of subspaces $$L_1, \dots, L_n$$ of a given dimension (for example, two) such that the orthogonal projections $$P_1, \dots, P_n$$ ($$P_i$$ projecting onto $$L_i$$) satisfy:
 
-- a) $$P_i P_j = P_j P_i$$, $$|i - j| \ge 2$$, $$P_i \ne P_j$$, $$i \ne j$$;
+- a) $$P_i P_j = P_j P_i$$, $$\vert i - j\vert \ge 2$$, $$P_i \ne P_j$$, $$i \ne j$$;
 - b) $$P_i P_{i+1} P_i - P_{i+1} P_i P_{i+1} = \cos^2 \alpha\,(P_i - P_{i+1})$$.
 
 *Remark.* Problem 3) reduces to Problem 2) when $$\dim L_i = 1$$, $$i = 1, \dots, n$$.

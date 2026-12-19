@@ -47,7 +47,7 @@ b) Is the same statement true in every separable Banach space?
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 5.** Let a locally integrable function $$F$$ on $$\mathbb{R}^d$$ be positively homogeneous (i.e., $$F(\lambda x) = |\lambda| F(x)$$) and subharmonic (its average over any ball is at least its value at the center of the ball). Must $$F$$ be nonnegative almost everywhere if:
+**Problem 5.** Let a locally integrable function $$F$$ on $$\mathbb{R}^d$$ be positively homogeneous (i.e., $$F(\lambda x) = \vert\lambda\vert F(x)$$) and subharmonic (its average over any ball is at least its value at the center of the ball). Must $$F$$ be nonnegative almost everywhere if:
 
 a) $$d = 2$$;
 

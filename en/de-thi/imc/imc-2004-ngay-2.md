@@ -56,7 +56,7 @@ Prove that $$\int_a^b \sqrt{1 + f(t)}\,dt \ge \int_a^b \sqrt{1 + g(t)}\,dt$$. *[
 **Problem 5.** Prove that
 
 $$
-\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + |\ln y| - 1} \le 1. \qquad [20\text{ points}]
+\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + \vert\ln y\vert - 1} \le 1. \qquad [20\text{ points}]
 $$
 </div>
 
@@ -106,7 +106,7 @@ i.e., the length of the graph of $$F$$ is $$\ge$$ the length of the graph of $$G
 **Solution.** Considering them as vectors, choose $$p$$ to be the unit vector which points into the opposite direction as $$\sum_{i=1}^n p_i$$. Then, by the triangle inequality,
 
 $$
-\sum_{i=1}^n |p - p_i| \ge \left|np - \sum_{i=1}^n p_i\right| = n + \left|\sum_{i=1}^n p_i\right| \ge n.
+\sum_{i=1}^n \vert p - p_i\vert \ge \left\vert np - \sum_{i=1}^n p_i\right\vert = n + \left\vert\sum_{i=1}^n p_i\right\vert \ge n.
 $$
 </details>
 
@@ -139,35 +139,35 @@ In the general case, matrix $$M$$ is a limit of matrices $$M_1, M_2, \ldots$$ su
 **Solution 1.** First we use the inequality
 
 $$
-x^{-1} - 1 \ge |\ln x|, \qquad x \in (0, 1],
+x^{-1} - 1 \ge \vert\ln x\vert, \qquad x \in (0, 1],
 $$
 
 which follows from
 
 $$
-(x^{-1} - 1)\big|_{x=1} = |\ln x|\big|_{x=1} = 0,
+(x^{-1} - 1)\big\vert_{x=1} = \vert\ln x\vert\big\vert_{x=1} = 0,
 $$
 
 $$
-(x^{-1} - 1)' = -\frac{1}{x^2} \le -\frac{1}{x} = |\ln x|', \qquad x \in (0, 1].
+(x^{-1} - 1)' = -\frac{1}{x^2} \le -\frac{1}{x} = \vert\ln x\vert', \qquad x \in (0, 1].
 $$
 
 Therefore
 
 $$
-\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + |\ln y| - 1} \le \int_0^1 \int_0^1 \frac{dx\,dy}{|\ln x| + |\ln y|} = \int_0^1 \int_0^1 \frac{dx\,dy}{|\ln(x \cdot y)|}.
+\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + \vert\ln y\vert - 1} \le \int_0^1 \int_0^1 \frac{dx\,dy}{\vert\ln x\vert + \vert\ln y\vert} = \int_0^1 \int_0^1 \frac{dx\,dy}{\vert\ln(x \cdot y)\vert}.
 $$
 
 Substituting $$y = u/x$$, we obtain
 
 $$
-\int_0^1 \int_0^1 \frac{dx\,dy}{|\ln(x \cdot y)|} = \int_0^1 \left(\int_u^1 \frac{dx}{x}\right) \frac{du}{|\ln u|} = \int_0^1 |\ln u| \cdot \frac{du}{|\ln u|} = 1.
+\int_0^1 \int_0^1 \frac{dx\,dy}{\vert\ln(x \cdot y)\vert} = \int_0^1 \left(\int_u^1 \frac{dx}{x}\right) \frac{du}{\vert\ln u\vert} = \int_0^1 \vert\ln u\vert \cdot \frac{du}{\vert\ln u\vert} = 1.
 $$
 
 **Solution 2.** Substituting $$s = x^{-1} - 1$$ and $$u = s - \ln y$$,
 
 $$
-\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + |\ln y| - 1} = \int_0^\infty \int_s^\infty \frac{e^{s-u}}{(s + 1)^2 u}\,du\,ds = \int_0^\infty \left(\int_0^u \frac{e^s}{(s + 1)^2}\,ds\right) \frac{e^{-u}}{u}\,du.
+\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + \vert\ln y\vert - 1} = \int_0^\infty \int_s^\infty \frac{e^{s-u}}{(s + 1)^2 u}\,du\,ds = \int_0^\infty \left(\int_0^u \frac{e^s}{(s + 1)^2}\,ds\right) \frac{e^{-u}}{u}\,du.
 $$
 
 Since the function $$\frac{e^s}{(s + 1)^2}$$ is convex,
@@ -179,7 +179,7 @@ $$
 so
 
 $$
-\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + |\ln y| - 1} \le \int_0^\infty \frac{u}{2}\left(\frac{e^u}{(u + 1)^2} + 1\right) \frac{e^{-u}}{u}\,du = \frac{1}{2}\left(\int_0^\infty \frac{du}{(u + 1)^2} + \int_0^\infty e^{-u}\,du\right) = 1.
+\int_0^1 \int_0^1 \frac{dx\,dy}{x^{-1} + \vert\ln y\vert - 1} \le \int_0^\infty \frac{u}{2}\left(\frac{e^u}{(u + 1)^2} + 1\right) \frac{e^{-u}}{u}\,du = \frac{1}{2}\left(\int_0^\infty \frac{du}{(u + 1)^2} + \int_0^\infty e^{-u}\,du\right) = 1.
 $$
 </details>
 

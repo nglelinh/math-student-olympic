@@ -50,7 +50,7 @@ $$
 **Problem 10.** Let $$n$$ be a positive integer, and let $$p(x)$$ be a polynomial of degree $$n$$ with integer coefficients. Prove that
 
 $$
-\max_{0 \le x \le 1} |p(x)| > \frac{1}{e^n}.
+\max_{0 \le x \le 1} \vert p(x)\vert > \frac{1}{e^n}.
 $$
 </div>
 
@@ -280,7 +280,7 @@ $$
 Let
 
 $$
-M = \max_{0 \le x \le 1} |p(x)|.
+M = \max_{0 \le x \le 1} \vert p(x)\vert.
 $$
 
 For every positive integer $$k$$, let

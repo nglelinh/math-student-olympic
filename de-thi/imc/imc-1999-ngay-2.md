@@ -55,7 +55,7 @@ $$
 f(r) = \sum_{s \in A} \exp\left(\frac{2\pi i}{n} sr\right).
 $$
 
-Chứng minh rằng tồn tại $$r \ne 0$$ sao cho $$|f(r)| \ge \frac{|A|}{2}$$. *(20 điểm)*
+Chứng minh rằng tồn tại $$r \ne 0$$ sao cho $$\vert f(r)\vert \ge \frac{\vert A\vert}{2}$$. *(20 điểm)*
 </div>
 
 ## Lời giải
@@ -195,7 +195,7 @@ $$
 \left(\exp\frac{2\pi i a_1 t}{n}, \ldots, \exp\frac{2\pi i a_k t}{n}\right) \in \mathbb{C}^k, \qquad t = 0, 1, \ldots, n - 1.
 $$
 
-Mỗi tọa độ nằm trên đường tròn đơn vị $$|z| = 1$$. Chia đường tròn thành $$6$$ cung bằng nhau; khi đó tập các bộ $$k$$ số phức được phân hoạch thành $$6^k$$ lớp. Do điều kiện $$k \le \frac{1}{100}\ln n$$, ta có $$n > 6^k$$, nên theo nguyên lý Dirichlet tồn tại $$t_1 < t_2$$ sao cho hai bộ tương ứng nằm cùng một lớp.
+Mỗi tọa độ nằm trên đường tròn đơn vị $$\vert z\vert = 1$$. Chia đường tròn thành $$6$$ cung bằng nhau; khi đó tập các bộ $$k$$ số phức được phân hoạch thành $$6^k$$ lớp. Do điều kiện $$k \le \frac{1}{100}\ln n$$, ta có $$n > 6^k$$, nên theo nguyên lý Dirichlet tồn tại $$t_1 < t_2$$ sao cho hai bộ tương ứng nằm cùng một lớp.
 
 Đặt $$r = t_2 - t_1 \ne 0$$. Khi đó với mọi $$j = 1, \ldots, k$$,
 
@@ -206,7 +206,7 @@ $$
 Do đó
 
 $$
-|f(r)| \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{|A|}{2}.
+\vert f(r)\vert \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{\vert A\vert}{2}.
 $$
 </details>
 

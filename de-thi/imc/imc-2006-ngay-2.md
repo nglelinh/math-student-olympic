@@ -45,7 +45,7 @@ permalink: /de-thi/imc/imc-2006-ngay-2/
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 4.** Cho $$v_0$$ là vectơ không trong $$\mathbb{R}^n$$ và cho $$v_1, v_2, \ldots, v_{n+1} \in \mathbb{R}^n$$ sao cho chuẩn Euclid $$|v_i - v_j|$$ là số hữu tỉ với mọi $$0 \le i, j \le n + 1$$. Chứng minh rằng $$v_1, \ldots, v_{n+1}$$ phụ thuộc tuyến tính trên trường số hữu tỉ.
+**Bài 4.** Cho $$v_0$$ là vectơ không trong $$\mathbb{R}^n$$ và cho $$v_1, v_2, \ldots, v_{n+1} \in \mathbb{R}^n$$ sao cho chuẩn Euclid $$\vert v_i - v_j\vert$$ là số hữu tỉ với mọi $$0 \le i, j \le n + 1$$. Chứng minh rằng $$v_1, \ldots, v_{n+1}$$ phụ thuộc tuyến tính trên trường số hữu tỉ.
 
 *(20 điểm)*
 </div>
@@ -95,10 +95,10 @@ Bây giờ giả sử khẳng định đúng với $$n = k$$ và xét trường 
 
 **Lời giải.** Các hàm $$f(x) = x + c$$ và $$f(x) = -x + c$$ với hằng số $$c$$ hiển nhiên thỏa mãn điều kiện bài toán. Ta chứng minh rằng đây là tất cả các hàm thỏa mãn tính chất đó.
 
-Cho $$f$$ là một hàm như vậy. Rõ ràng $$f$$ thỏa mãn $$|f(x) - f(y)| \le |x - y|$$ với mọi $$x, y$$; do đó $$f$$ liên tục. Với mọi $$x < y$$, chọn $$a, b \in [x, y]$$ sao cho $$f(a)$$ là giá trị lớn nhất và $$f(b)$$ là giá trị nhỏ nhất của $$f$$ trên $$[x, y]$$. Khi đó $$f([x, y]) = [f(b), f(a)]$$, suy ra
+Cho $$f$$ là một hàm như vậy. Rõ ràng $$f$$ thỏa mãn $$\vert f(x) - f(y)\vert \le \vert x - y\vert$$ với mọi $$x, y$$; do đó $$f$$ liên tục. Với mọi $$x < y$$, chọn $$a, b \in [x, y]$$ sao cho $$f(a)$$ là giá trị lớn nhất và $$f(b)$$ là giá trị nhỏ nhất của $$f$$ trên $$[x, y]$$. Khi đó $$f([x, y]) = [f(b), f(a)]$$, suy ra
 
 $$
-y - x = f(a) - f(b) \le |a - b| \le y - x.
+y - x = f(a) - f(b) \le \vert a - b\vert \le y - x.
 $$
 
 Điều này kéo theo $$\{a, b\} = \{x, y\}$$, và do đó $$f$$ là một hàm đơn điệu. Giả sử $$f$$ đồng biến. Khi đó $$f(x) - f(y) = x - y$$ suy ra $$f(x) - x = f(y) - y$$, tức là $$f(x) = x + c$$ với một hằng số $$c$$ nào đó. Tương tự, trường hợp $$f$$ nghịch biến cho ta $$f(x) = -x + c$$ với một hằng số $$c$$ nào đó.
@@ -148,7 +148,7 @@ $$
 Ta sẽ chứng minh $$\lambda_j$$ hữu tỉ với mọi $$j$$. Từ đẳng thức
 
 $$
--2 \langle v_i, v_j \rangle = |v_i - v_j|^2 - |v_i|^2 - |v_j|^2
+-2 \langle v_i, v_j \rangle = \vert v_i - v_j\vert^2 - \vert v_i\vert^2 - \vert v_j\vert^2
 $$
 
 ta suy ra $$\langle v_i, v_j \rangle$$ là số hữu tỉ với mọi $$i, j$$. Định nghĩa ma trận hữu tỉ $$A$$ cỡ $$n \times n$$ bởi $$A_{ij} = \langle v_i, v_j \rangle$$, vectơ $$w \in \mathbb{Q}^n$$ bởi $$w_i = \langle v_i, v_{n+1} \rangle$$, và $$\lambda = (\lambda_i)_i \in \mathbb{R}^n$$. Khi đó hệ

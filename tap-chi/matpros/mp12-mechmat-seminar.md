@@ -77,7 +77,7 @@ không nhỏ hơn $$2n$$.
 **Bài 2001-4.** Chứng minh rằng với mọi hàm thực $$f$$ liên tục trên $$[0, 1]$$, tồn tại một số $$a$$ sao cho
 
 $$
-\int_0^1 \frac{dx}{|f(x) - a|} = \infty .
+\int_0^1 \frac{dx}{\vert f(x) - a\vert} = \infty .
 $$
 
 *(S. Konyagin)*
@@ -133,7 +133,7 @@ có tích phân hữu hạn trên $$[0, +\infty)$$.
 **Bài 2006-6.** Cho hàm $$f$$ khả vi vô hạn lần trên $$\mathbb{R}^2$$. Cho $$U$$ là một hình tròn mở sao cho
 
 $$
-\iint_{U \times U} \frac{|f(x) - f(y)|}{|x - y|^3}\, dx\, dy < \infty, \qquad \text{trong đó} \quad \frac{|f(x) - f(y)|}{|x - y|^3} := 0 \ \text{khi} \ x = y.
+\iint_{U \times U} \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3}\, dx\, dy < \infty, \qquad \text{trong đó} \quad \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3} := 0 \ \text{khi} \ x = y.
 $$
 
 Chứng minh rằng hàm $$f$$ là hằng trên $$U$$.
@@ -159,7 +159,7 @@ Chứng minh rằng hàm $$f$$ là hằng trên $$U$$.
 **Bài 2007-3.** Chứng minh rằng với mọi ma trận thực $$A = (a_{ij})$$ cấp $$n$$, bất đẳng thức sau đúng:
 
 $$
-|\det(I + A)| \leqslant \exp\left(\operatorname{trace} A + \frac{1}{2}\sum_{i,j=1}^{n} a_{ij}^2\right).
+\vert\det(I + A)\vert \leqslant \exp\left(\operatorname{trace} A + \frac{1}{2}\sum_{i,j=1}^{n} a_{ij}^2\right).
 $$
 
 *(bất đẳng thức Carleman)*
@@ -187,7 +187,7 @@ Các tác giả cảm ơn A. Moskvin, R. Avdeev và S. Konyagin đã cung cấp 
 Đưa vào hàm $$g(T) := \int_0^T f(t)\, dt$$. Khi đó từ giả thiết suy ra $$0 \leqslant g(t) \leqslant t$$ với mọi $$t > 0$$. Với $$M > 0$$
 
 $$
-\int_0^M \frac{f(t)\, dt}{1 + t^2} = \int_0^M \frac{g'(t)\, dt}{1 + t^2} = \int_0^M \frac{dg(t)}{1 + t^2} = \left.\frac{g(t)}{1 + t^2}\right|_0^M + \int_0^M \frac{2tg(t)\, dt}{(1 + t^2)^2} .
+\int_0^M \frac{f(t)\, dt}{1 + t^2} = \int_0^M \frac{g'(t)\, dt}{1 + t^2} = \int_0^M \frac{dg(t)}{1 + t^2} = \left.\frac{g(t)}{1 + t^2}\right\vert_0^M + \int_0^M \frac{2tg(t)\, dt}{(1 + t^2)^2} .
 $$
 
 Ta đánh giá tích phân này. Số hạng thứ nhất trong biểu thức cuối tiến về 0 khi $$M \to \infty$$. Hàm dưới dấu tích phân của số hạng thứ hai dương và bị chặn bởi một hàm khả tích trên $$[0, +\infty)$$:
@@ -274,7 +274,7 @@ $$
 trong đó $$\varrho$$ là một hàm trơn không âm có giá nằm trong $$U$$ và có tích phân bằng 1. Còn lại chỉ cần nhận xét rằng với $$\varepsilon > 0$$ cố định và $$\delta < \varepsilon$$, các tích phân của $$\vert x - y\vert ^{-3}\vert f_\delta(x) - f_\delta(y)\vert $$ trên $$(1 - \varepsilon)U \times (1 - \varepsilon)U$$ là hữu hạn (khi đó các hàm $$f_\delta$$ là hằng trong $$(1 - \varepsilon)U$$, nên giới hạn $$f$$ của chúng bằng một hằng nào đó hầu khắp nơi). Điều này rõ ràng từ đánh giá
 
 $$
-\iint_{(1-\varepsilon)U \times (1-\varepsilon)U} \frac{|f_\delta(x) - f_\delta(y)|}{|x - y|^3}\, dx\, dy \leqslant \iint_{U \times U} \frac{|f(x) - f(y)|}{|x - y|^3}\, dx\, dy,
+\iint_{(1-\varepsilon)U \times (1-\varepsilon)U} \frac{\vert f_\delta(x) - f_\delta(y)\vert}{\vert x - y\vert^3}\, dx\, dy \leqslant \iint_{U \times U} \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3}\, dx\, dy,
 $$
 
 nhận được trực tiếp từ định nghĩa của $$f_\delta$$, lưu ý rằng $$x + \delta u,\, y + \delta u \in U$$ khi $$x, y \in (1 - \varepsilon)U$$, $$u \in U$$, $$\delta < \varepsilon$$.
@@ -610,7 +610,7 @@ $$
 *Chỉ dẫn.* Tập các điểm liên tục của hàm $$f$$ là
 
 $$
-\bigcap_{n=1}^{\infty} \bigcup_{k=1}^{\infty} \left\{x : |f(y_1) - f(y_2)| < \frac{1}{n} \ \text{khi} \ x - \frac{1}{k} < y_1 < y_2 < x + \frac{1}{k}\right\}.
+\bigcap_{n=1}^{\infty} \bigcup_{k=1}^{\infty} \left\{x : \vert f(y_1) - f(y_2)\vert < \frac{1}{n} \ \text{khi} \ x - \frac{1}{k} < y_1 < y_2 < x + \frac{1}{k}\right\}.
 $$
 
 (b) Đạo hàm của mọi hàm khả vi có điểm liên tục.

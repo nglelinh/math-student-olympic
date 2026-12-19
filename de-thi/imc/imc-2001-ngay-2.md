@@ -126,7 +126,7 @@ và việc cả $$\lim 2^n b_n$$ lẫn $$\lim 2^n a_n$$ đều dương hữu h�
 **Lời giải.** Mặt cầu đơn vị trong $$\mathbb{R}^n$$ là
 
 $$
-S_{n-1} = \left\{ (x_1, \ldots, x_n) \in \mathbb{R}^n \;\middle|\; \sum_{k=1}^n x_k^2 = 1 \right\}.
+S_{n-1} = \left\{ (x_1, \ldots, x_n) \in \mathbb{R}^n \;\middle\vert\; \sum_{k=1}^n x_k^2 = 1 \right\}.
 $$
 
 Bình phương khoảng cách giữa $$X = (x_1, \ldots, x_n)$$ và $$Y = (y_1, \ldots, y_n)$$ là

@@ -284,7 +284,7 @@ Thay $$t = 0$$ và $$f(0) = 0$$:
 Giả sử $$A\left(\dfrac{y_1^2}{2p}, y_1\right)$$, $$B\left(\dfrac{y_2^2}{2p}, y_2\right)$$, $$C\left(\dfrac{y_3^2}{2p}, y_3\right)$$. Diện tích tam giác $$ABC$$ là
 
 $$
-S = S_{ABC} = \frac{1}{2}\left|\det\begin{pmatrix} 1 & y_1 & y_1^2/(2p) \\ 1 & y_2 & y_2^2/(2p) \\ 1 & y_3 & y_3^2/(2p) \end{pmatrix}\right| = \frac{\lvert (y_1 - y_2)(y_2 - y_3)(y_3 - y_1) \rvert}{4p}.
+S = S_{ABC} = \frac{1}{2}\left\vert\det\begin{pmatrix} 1 & y_1 & y_1^2/(2p) \\ 1 & y_2 & y_2^2/(2p) \\ 1 & y_3 & y_3^2/(2p) \end{pmatrix}\right\vert = \frac{\lvert (y_1 - y_2)(y_2 - y_3)(y_3 - y_1) \rvert}{4p}.
 $$
 
 Phương trình tiếp tuyến tại điểm thứ $$i$$ là $$px - y_i y + \dfrac{y_i^2}{2} = 0$$. Theo công thức tính diện tích tam giác tạo bởi ba đường thẳng $$a_i x + b_i y + c_i = 0$$:

@@ -185,13 +185,13 @@ Ta chứng minh biểu diễn này bất khả quy. Vì $$\operatorname{char} \m
 Bây giờ ta chứng minh rằng điều kiện $$\lvert G\rvert $$ chia hết cho 5 là cần thiết để tồn tại biểu diễn bất khả quy $$\rho : G \to \mathrm{GL}_4(\mathbb{F}_2)$$. Ta có
 
 $$
-|\mathrm{GL}_4(\mathbb{F}_2)| = (2^4 - 1)(2^4 - 2)(2^4 - 4)(2^4 - 8) = 15 \cdot 14 \cdot 12 \cdot 8 = 2^6 \cdot 3^2 \cdot 5 \cdot 7.
+\vert\mathrm{GL}_4(\mathbb{F}_2)\vert = (2^4 - 1)(2^4 - 2)(2^4 - 4)(2^4 - 8) = 15 \cdot 14 \cdot 12 \cdot 8 = 2^6 \cdot 3^2 \cdot 5 \cdot 7.
 $$
 
 Vì $$G$$ giao hoán, ảnh của nó qua $$\rho$$ cũng giao hoán. Do đó, nếu toán tử $$\varphi$$ nằm trong ảnh của $$\rho$$, thì tập hợp các vectơ bất động đối với $$\varphi$$ là một không gian con bất biến (đối với toàn bộ ảnh của $$\rho$$). Chú ý rằng
 
 $$
-|\mathrm{GL}_3(\mathbb{F}_2)| = (2^3 - 1)(2^3 - 2)(2^3 - 4) = 2^3 \cdot 3 \cdot 7.
+\vert\mathrm{GL}_3(\mathbb{F}_2)\vert = (2^3 - 1)(2^3 - 2)(2^3 - 4) = 2^3 \cdot 3 \cdot 7.
 $$
 
 Do đó $$\mathrm{GL}_3(\mathbb{F}_2)$$ có phần tử cấp 7. Vì nhóm cyclic cấp 7 trong $$\mathrm{GL}_4(\mathbb{F}_2)$$ là nhóm con Sylow, mọi phần tử cấp 7 của $$\mathrm{GL}_4(\mathbb{F}_2)$$ đều liên hợp với một phần tử của $$\mathrm{GL}_3(\mathbb{F}_2)$$, tức là có một vectơ bất động. Theo điều đã nói ở trên, điều này mâu thuẫn với tính bất khả quy của $$\rho$$. Do đó trong ảnh của $$\rho$$ không có phần tử cấp 7.

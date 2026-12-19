@@ -23,7 +23,7 @@ The Day 2 paper consists of 5 problems, numbered from 6 to 10. The problems and 
 ## Problems
 
 <div class="textbook-statement" markdown="1">
-**Problem 6.** Let $$k$$ be a positive integer. Find the smallest positive integer $$n$$ for which there exist $$k$$ nonzero vectors $$v_1, \ldots, v_k$$ in $$\mathbb{R}^n$$ such that for every pair $$i, j$$ of indices with $$|i - j| > 1$$ the vectors $$v_i$$ and $$v_j$$ are orthogonal.
+**Problem 6.** Let $$k$$ be a positive integer. Find the smallest positive integer $$n$$ for which there exist $$k$$ nonzero vectors $$v_1, \ldots, v_k$$ in $$\mathbb{R}^n$$ such that for every pair $$i, j$$ of indices with $$\vert i - j\vert > 1$$ the vectors $$v_i$$ and $$v_j$$ are orthogonal.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -36,7 +36,7 @@ $$
 Prove that the following series is convergent:
 
 $$
-\sum_{n=0}^{\infty} |a_{n+1} - a_n|. \tag{1}
+\sum_{n=0}^{\infty} \vert a_{n+1} - a_n\vert. \tag{1}
 $$
 </div>
 
@@ -77,7 +77,7 @@ $$
 v_1 = v_2 = e_1, \quad v_3 = v_4 = e_2, \quad \ldots, \quad v_{2n-1} = v_{2n} = e_n.
 $$
 
-For every pair $$(i, j)$$ of indices with $$1 \leqslant i, j \leqslant 2n$$ and $$|i - j| > 1$$ the vectors $$v_i$$ and $$v_j$$ are distinct basis vectors, so they are orthogonal. Evidently the subsequence $$v_1, v_2, \ldots, v_k$$ also satisfies the same property.
+For every pair $$(i, j)$$ of indices with $$1 \leqslant i, j \leqslant 2n$$ and $$\vert i - j\vert > 1$$ the vectors $$v_i$$ and $$v_j$$ are distinct basis vectors, so they are orthogonal. Evidently the subsequence $$v_1, v_2, \ldots, v_k$$ also satisfies the same property.
 
 Hence, such a sequence of vectors exists if and only if $$2n \geqslant k$$; that is, for a fixed $$k$$, the smallest suitable $$n$$ is $$\left\lceil \dfrac{k}{2} \right\rceil$$.
 </details>
@@ -87,7 +87,7 @@ Hence, such a sequence of vectors exists if and only if $$2n \geqslant k$$; that
 
 *Proposed by Orif Ibrogimov, National University of Uzbekistan.*
 
-**Solution.** We will estimate the ratio between the terms $$|a_{n+2} - a_{n+1}|$$ and $$|a_{n+1} - a_n|$$.
+**Solution.** We will estimate the ratio between the terms $$\vert a_{n+2} - a_{n+1}\vert$$ and $$\vert a_{n+1} - a_n\vert$$.
 
 Before doing that, we localize the numbers $$a_n$$; we prove that
 
@@ -97,10 +97,10 @@ $$
 
 The lower bound simply follows from the recurrence: $$a_n = \sqrt[3]{a_{n-1}^2 - 8} \geqslant \sqrt[3]{-8} = -2$$. The proof of the upper bound can be done by induction: we have $$a_1 = -2 < -\sqrt[3]{4}$$, and whenever $$-2 \leqslant a_n < 0$$, it follows that $$a_{n+1} = \sqrt[3]{a_n^2 - 8} \leqslant \sqrt[3]{2^2 - 8} = -\sqrt[3]{4}$$.
 
-Now compare $$|a_{n+2} - a_{n+1}|$$ with $$|a_{n+1} - a_n|$$. By applying $$x^3 - y^3 = (x - y)(x^2 + xy + y^2)$$, $$x^2 - y^2 = (x - y)(x + y)$$ and the recurrence,
+Now compare $$\vert a_{n+2} - a_{n+1}\vert$$ with $$\vert a_{n+1} - a_n\vert$$. By applying $$x^3 - y^3 = (x - y)(x^2 + xy + y^2)$$, $$x^2 - y^2 = (x - y)(x + y)$$ and the recurrence,
 
 $$
-(a_{n+2}^2 + a_{n+2} a_{n+1} + a_{n+1}^2) \cdot |a_{n+2} - a_{n+1}| = |a_{n+2}^3 - a_{n+1}^3| = |(a_{n+1}^2 - 8) - (a_n^2 - 8)| = |a_{n+1} + a_n| \cdot |a_{n+1} - a_n|.
+(a_{n+2}^2 + a_{n+2} a_{n+1} + a_{n+1}^2) \cdot \vert a_{n+2} - a_{n+1}\vert = \vert a_{n+2}^3 - a_{n+1}^3\vert = \vert(a_{n+1}^2 - 8) - (a_n^2 - 8)\vert = \vert a_{n+1} + a_n\vert \cdot \vert a_{n+1} - a_n\vert.
 $$
 
 On the left-hand side we have
@@ -112,22 +112,22 @@ $$
 on the right-hand side
 
 $$
-|a_{n+1} + a_n| \leqslant 4.
+\vert a_{n+1} + a_n\vert \leqslant 4.
 $$
 
 Hence,
 
 $$
-|a_{n+2} - a_{n+1}| \leqslant \frac{4}{3 \cdot 4^{2/3}} |a_{n+1} - a_n| = \frac{\sqrt[3]{4}}{3} |a_{n+1} - a_n|.
+\vert a_{n+2} - a_{n+1}\vert \leqslant \frac{4}{3 \cdot 4^{2/3}} \vert a_{n+1} - a_n\vert = \frac{\sqrt[3]{4}}{3} \vert a_{n+1} - a_n\vert.
 $$
 
 By a trivial induction it follows that
 
 $$
-|a_{n+1} - a_n| < \left(\frac{\sqrt[3]{4}}{3}\right)^{n-1} |a_2 - a_1|.
+\vert a_{n+1} - a_n\vert < \left(\frac{\sqrt[3]{4}}{3}\right)^{n-1} \vert a_2 - a_1\vert.
 $$
 
-Hence the series $$\sum_{n=0}^{\infty} |a_{n+1} - a_n|$$ can be majorized by a geometric series with quotient $$\dfrac{\sqrt[3]{4}}{3} < 1$$; that proves that the series converges.
+Hence the series $$\sum_{n=0}^{\infty} \vert a_{n+1} - a_n\vert$$ can be majorized by a geometric series with quotient $$\dfrac{\sqrt[3]{4}}{3} < 1$$; that proves that the series converges.
 </details>
 
 <details markdown="1">

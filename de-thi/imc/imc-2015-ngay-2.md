@@ -50,7 +50,7 @@ $$
 **Bài 10.** Cho $$n$$ là một số nguyên dương và $$p(x)$$ là một đa thức bậc $$n$$ với hệ số nguyên. Chứng minh rằng
 
 $$
-\max_{0 \le x \le 1} |p(x)| > \frac{1}{e^n}.
+\max_{0 \le x \le 1} \vert p(x)\vert > \frac{1}{e^n}.
 $$
 </div>
 
@@ -282,7 +282,7 @@ $$
 Đặt
 
 $$
-M = \max_{0 \le x \le 1} |p(x)|.
+M = \max_{0 \le x \le 1} \vert p(x)\vert.
 $$
 
 Với mỗi số nguyên dương $$k$$, đặt

@@ -25,7 +25,7 @@ Dưới đây là các bài của Olympic về hình học và tôpô, cùng v�
 **Bài 2005-1.** Trên mặt phẳng cố định các điểm $$O, A_1, \ldots, A_s$$ và các số $$m_1, \ldots, m_s$$. *Mômen quán tính đối với đường thẳng $$l$$* của hệ $$A_1, \ldots, A_s$$, $$m_1, \ldots, m_s$$ là số
 
 $$
-I(l) = m_1 |A_1 l|^2 + \cdots + m_s |A_s l|^2,
+I(l) = m_1 \vert A_1 l\vert^2 + \cdots + m_s \vert A_s l\vert^2,
 $$
 
 trong đó $$\vert A_i l\vert $$ là khoảng cách từ điểm $$A_i$$ đến đường thẳng $$l$$. Ta xét các đường thẳng $$l$$ trên mặt phẳng đi qua điểm $$O$$. Gọi $$I_+$$ và $$I_-$$ lần lượt là giá trị lớn nhất và nhỏ nhất của mômen quán tính $$I(l)$$ (có thể $$I_+ = I_-$$). Lấy một đường thẳng $$l_+$$ sao cho $$I(l_+) = I_+$$. Chứng minh rằng
@@ -100,7 +100,7 @@ Nhắc lại [9, §22, 23] rằng nếu $$P$$ là điểm chung của hai đư�
 **Bài 2006-4.** (a) Cho $$\gamma(t)$$ là đường cong phẳng khả vi vô hạn lần và $$\alpha(t)$$ là đường thẳng tiếp xúc với nó tại điểm $$P = \gamma(0) = \alpha(0)$$. Giả sử độ dài các vectơ vận tốc của đường cong $$\gamma(t)$$ và của đường thẳng $$\alpha(t)$$ bằng 1 tại mọi thời điểm (tức là các đường cong $$\gamma(t)$$ và đường thẳng $$\alpha(t)$$ đi được quãng đường dài $$\tau$$ trong khoảng thời gian bất kỳ có độ dài $$\tau$$). Chứng minh rằng độ lớn $$\vert \gamma''(0)\vert $$ của gia tốc của đường cong $$\gamma(t)$$ tại điểm $$P$$ bằng
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)),
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)),
 $$
 
 trong đó $$\rho$$ là khoảng cách.
@@ -108,7 +108,7 @@ trong đó $$\rho$$ là khoảng cách.
 (b) Xét mô hình nửa mặt phẳng trên của hình học Lobachevsky [1, I.10.1], [7, §3], [6, §3]. Cho $$\gamma(t)$$ là đường cong có phương trình $$y = 1$$ (đường thẳng Euclid nằm ngang) và $$\alpha(t)$$ là đường thẳng tiếp xúc với $$\gamma(t)$$ (theo nghĩa hình học Lobachevsky) tại điểm $$\gamma(0) = \alpha(0) = (0, 1)$$. Giả sử cả đường cong $$\gamma(t)$$ lẫn đường thẳng $$\alpha(t)$$ đều đi được quãng đường dài $$\tau$$ (theo nghĩa hình học Lobachevsky) trong khoảng thời gian bất kỳ có độ dài $$\tau$$. Hãy tính đại lượng
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)),
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)),
 $$
 
 trong đó $$\rho$$ là khoảng cách trên mặt phẳng Lobachevsky.
@@ -244,13 +244,13 @@ $$
 Để ý rằng $$\alpha(0) = \gamma(0)$$ và $$\alpha'(0) = \gamma'(0)$$, ta được
 
 $$
-\rho(\gamma(t), \alpha(t)) = |\gamma(t) - \alpha(t)| = \left|\frac{t^2}{2}\gamma''(0) + o(t^2)\right| = \frac{t^2}{2}|\gamma''(0)| + o(t^2).
+\rho(\gamma(t), \alpha(t)) = \vert\gamma(t) - \alpha(t)\vert = \left\vert\frac{t^2}{2}\gamma''(0) + o(t^2)\right\vert = \frac{t^2}{2}\vert\gamma''(0)\vert + o(t^2).
 $$
 
 Từ đó suy ra đẳng thức cần chứng minh
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)) = |\gamma''(0)|.
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)) = \vert\gamma''(0)\vert.
 $$
 
 Đáp số của ý (b): 1.
@@ -266,7 +266,7 @@ Các đường thẳng của mặt phẳng Lobachevsky trong mô hình đang xé
 Nếu coi các điểm của mặt phẳng Lobachevsky là các số phức có phần ảo dương, thì công thức tính khoảng cách giữa các điểm $$z_1$$ và $$z_2$$ có thể viết dưới dạng sau [6, bài 3.31]:
 
 $$
-\rho(z_1, z_2) = \ln \frac{|z_2 - \bar z_1| + |z_2 - z_1|}{|z_2 - \bar z_1| - |z_2 - z_1|}.
+\rho(z_1, z_2) = \ln \frac{\vert z_2 - \bar z_1\vert + \vert z_2 - z_1\vert}{\vert z_2 - \bar z_1\vert - \vert z_2 - z_1\vert}.
 $$
 
 Chuyển sang lời giải ý (b). Trong tọa độ $$(x, y)$$, đường cong $$\gamma(t)$$ có dạng $$\gamma(t) = (t, 1)$$. Thật vậy, ảnh của đường cong được tham số hóa này đúng như cần, và tham số của nó bằng độ dài cung. Đường thẳng tiếp xúc (theo nghĩa Lobachevsky) $$\alpha(t)$$ (với đường cong $$\gamma(t)$$) trong mô hình đang xét là nửa đường tròn $$x^2 + y^2 = 1$$, $$y > 0$$. Tính độ dài cung của nửa đường tròn này trong metric Lobachevsky, ta tìm được tham số hóa của nó:
@@ -278,13 +278,13 @@ $$
 Dùng công thức tính khoảng cách giữa các điểm đã nêu ở trên, có thể viết rõ $$\rho(\gamma(t), \alpha(t))$$ theo $$t$$. Vì ta không cần bản thân hàm này mà chỉ cần đạo hàm bậc hai của nó tại điểm không, nên có thể đơn giản hóa việc tính toán bằng cách khai triển $$\alpha(t)$$ thành chuỗi theo $$t$$ và bỏ các số hạng bậc cao hơn 2. Ta được $$\alpha(t) = \left(t, 1 - \dfrac{t^2}{2}\right) + o(t^2)$$. Từ đó
 
 $$
-\rho(\gamma(t), \alpha(t)) = \left|\ln\left(1 - \frac{t^2}{2}\right)\right| + o(t^2) = \frac{t^2}{2} + o(t^2).
+\rho(\gamma(t), \alpha(t)) = \left\vert\ln\left(1 - \frac{t^2}{2}\right)\right\vert + o(t^2) = \frac{t^2}{2} + o(t^2).
 $$
 
 Cuối cùng ta được đáp số:
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)) = 1.
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)) = 1.
 $$
 
 **Nhận xét.** Độ cong của đường cong trong không gian Euclid thường được định nghĩa là độ lớn của vectơ gia tốc khi chuyển động dọc theo đường cong này với vận tốc có độ lớn bằng 1. Vậy làm thế nào để định nghĩa độ cong của đường cong trong không gian «phi Euclid» (tức là không gian có metric Riemann phi Euclid)? Ở đây cũng có thể định nghĩa nó là độ dài của vectơ gia tốc của điểm chuyển động dọc theo đường cong này với vận tốc có độ lớn bằng 1. Nhưng để làm điều đó, cần định nghĩa lại chính phép lấy đạo hàm trong không gian này. Hóa ra không thể định nghĩa vectơ gia tốc như vectơ có các tọa độ bằng đạo hàm bậc hai của các tọa độ của điểm theo thời gian. Định nghĩa phép lấy đạo hàm «đúng», «hiệp biến», xem trong [10], [1, I, §§ 28, 29], [12].

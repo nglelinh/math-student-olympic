@@ -47,7 +47,7 @@ b) Khẳng định tương tự có đúng trong mọi không gian Banach khả 
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 5.** Giả sử hàm khả tích địa phương $$F$$ trên không gian $$\mathbb{R}^d$$ là thuần nhất dương (tức là $$F(\lambda x) = |\lambda| F(x)$$) và dưới điều hòa (trung bình trên mỗi hình cầu không nhỏ hơn giá trị tại tâm hình cầu). Có nhất thiết hàm $$F$$ không âm hầu khắp nơi hay không, nếu:
+**Bài 5.** Giả sử hàm khả tích địa phương $$F$$ trên không gian $$\mathbb{R}^d$$ là thuần nhất dương (tức là $$F(\lambda x) = \vert\lambda\vert F(x)$$) và dưới điều hòa (trung bình trên mỗi hình cầu không nhỏ hơn giá trị tại tâm hình cầu). Có nhất thiết hàm $$F$$ không âm hầu khắp nơi hay không, nếu:
 
 a) $$d = 2$$;
 

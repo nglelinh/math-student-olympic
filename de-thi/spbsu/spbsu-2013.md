@@ -34,7 +34,7 @@ Cuộc thi sinh viên giải toán tại nhà truyền thống do Hội Toán h�
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 2.** Cho số tự nhiên $$N$$ và số thực dương $$p$$. Với những điều kiện nào của $$p$$ và $$N$$ thì tập hợp các đa thức lượng giác $$\sum_n a_n e^{inx}$$ thỏa mãn $$a_n = 0$$ khi $$|n| \le N$$ là trù mật trong $$L^p(0, 2\pi)$$? (Nhắc lại rằng tôpô trong $$L^p$$ được xác định bởi chuẩn hoặc giả chuẩn $$\|f\| = \left(\int_0^{2\pi} |f(x)|^p\,dx\right)^{1/p}$$.)
+**Bài 2.** Cho số tự nhiên $$N$$ và số thực dương $$p$$. Với những điều kiện nào của $$p$$ và $$N$$ thì tập hợp các đa thức lượng giác $$\sum_n a_n e^{inx}$$ thỏa mãn $$a_n = 0$$ khi $$\vert n\vert \le N$$ là trù mật trong $$L^p(0, 2\pi)$$? (Nhắc lại rằng tôpô trong $$L^p$$ được xác định bởi chuẩn hoặc giả chuẩn $$\|f\| = \left(\int_0^{2\pi} \vert f(x)\vert^p\,dx\right)^{1/p}$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -72,7 +72,7 @@ Vào nửa đêm, mỗi tù nhân tuyên bố người quan sát đã chạy qu�
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 8.** Cho $$G$$ là nhóm hữu hạn cấp $$n$$, có $$k$$ lớp liên hợp. Ký hiệu $$m := |G : [G, G]|$$ là chỉ số của nhóm con giao hoán tử.
+**Bài 8.** Cho $$G$$ là nhóm hữu hạn cấp $$n$$, có $$k$$ lớp liên hợp. Ký hiệu $$m := \vert G : [G, G]\vert$$ là chỉ số của nhóm con giao hoán tử.
 
 a) Chứng minh rằng $$n + 3m \ge 4k$$.
 
@@ -80,7 +80,7 @@ b) Mô tả tất cả các nhóm xảy ra dấu bằng.
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 9.** Xét hai họ hữu hạn các tập hợp hữu hạn: họ $$\mathcal{A}$$ gồm các tập có $$a$$ phần tử $$A_1, A_2, \ldots, A_m$$; họ $$\mathcal{B}$$ gồm các tập có $$b$$ phần tử $$B_1, B_2, \ldots, B_m$$. Biết rằng $$|A_i \cap B_j| = \emptyset$$ khi và chỉ khi $$i = j$$. Ký hiệu $$n(a, b)$$ là giá trị lớn nhất có thể của $$\left|\bigcup A_i\right|$$ trong các điều kiện đó (tức là lấy cực đại theo cả $$m$$). Chứng minh rằng:
+**Bài 9.** Xét hai họ hữu hạn các tập hợp hữu hạn: họ $$\mathcal{A}$$ gồm các tập có $$a$$ phần tử $$A_1, A_2, \ldots, A_m$$; họ $$\mathcal{B}$$ gồm các tập có $$b$$ phần tử $$B_1, B_2, \ldots, B_m$$. Biết rằng $$\vert A_i \cap B_j\vert = \emptyset$$ khi và chỉ khi $$i = j$$. Ký hiệu $$n(a, b)$$ là giá trị lớn nhất có thể của $$\left\vert\bigcup A_i\right\vert$$ trong các điều kiện đó (tức là lấy cực đại theo cả $$m$$). Chứng minh rằng:
 
 a) $$n(a, b) < \infty$$ với mọi $$a, b \ge 0$$;
 

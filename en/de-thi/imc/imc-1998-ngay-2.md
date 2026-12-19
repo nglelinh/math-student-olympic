@@ -30,13 +30,13 @@ The Day 2 paper consists of 6 problems, numbered from 1 to 6. The problems and t
 **Problem 2.** *(20 points)* Let
 
 $$
-\mathcal{P} = \left\{f : f(x) = \sum_{k=0}^{3} a_k x^k,\; a_k \in \mathbb{R},\; |f(\pm 1)| \le 1,\; \left|f\left(\pm\frac{1}{2}\right)\right| \le 1\right\}.
+\mathcal{P} = \left\{f : f(x) = \sum_{k=0}^{3} a_k x^k,\; a_k \in \mathbb{R},\; \vert f(\pm 1)\vert \le 1,\; \left\vert f\left(\pm\frac{1}{2}\right)\right\vert \le 1\right\}.
 $$
 
 Evaluate
 
 $$
-\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)|
+\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} \vert f''(x)\vert
 $$
 
 and find all polynomials $$f \in \mathcal{P}$$ for which the above supremum is attained.
@@ -120,13 +120,13 @@ $$
 Then for every $$f \in \mathcal{P}$$,
 
 $$
-f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad |f''(x)| \le \sum_{k=0}^{3} |l_k''(x)|.
+f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad \vert f''(x)\vert \le \sum_{k=0}^{3} \vert l_k''(x)\vert.
 $$
 
-Since $$f''$$ is linear, $$\max_{-1 \le x \le 1} |f''(x)|$$ is attained at either $$x = -1$$ or $$x = 1$$. Without loss of generality assume it is attained at $$x = 1$$. Then
+Since $$f''$$ is linear, $$\max_{-1 \le x \le 1} \vert f''(x)\vert$$ is attained at either $$x = -1$$ or $$x = 1$$. Without loss of generality assume it is attained at $$x = 1$$. Then
 
 $$
-\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)| = \sum_{k=0}^{3} |l_k''(1)|.
+\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} \vert f''(x)\vert = \sum_{k=0}^{3} \vert l_k''(1)\vert.
 $$
 
 For equality at an extremal polynomial $$f_*$$ we must have $$f_*(x_k) = \operatorname{sign} l_k''(1)$$, $$k = 0, 1, 2, 3$$. One easily checks that $$\{l_k''(1)\}_{k=0}^{3}$$ alternate in sign, so $$f_*(x_k) = (-1)^{k-1}$$ ($$k = 0, \ldots, 3$$). Hence $$f_*(x) = T_3(x) = 4x^3 - 3x$$, the Chebyshev polynomial of the first kind, and $$f_*''(1) = 24$$. The other extremal polynomial (corresponding to $$x = -1$$) is $$-T_3$$.
@@ -197,10 +197,10 @@ Consider the intervals $$I_n = (a_n - c_n b_n,\, a_n + c_n b_n)$$. Their total l
 Since $$x_0 \notin I_n$$, $$x_0 \ne a_n$$ for all $$n$$, so $$f(x_0) = 0$$. For any $$x \in (0, 1) \setminus \{x_0\}$$, if $$x = a_n$$ for some $$n$$ then
 
 $$
-\left|\frac{f(x) - f(x_0)}{x - x_0}\right| = \frac{f(a_n) - 0}{|a_n - x_0|} \le \frac{b_n}{c_n b_n} = \frac{1}{c_n},
+\left\vert\frac{f(x) - f(x_0)}{x - x_0}\right\vert = \frac{f(a_n) - 0}{\vert a_n - x_0\vert} \le \frac{b_n}{c_n b_n} = \frac{1}{c_n},
 $$
 
-and otherwise the difference quotient is $$0$$. Since $$c_n \to \infty$$, for every $$\varepsilon > 0$$ only finitely many $$x \in (0, 1) \setminus \{x_0\}$$ violate $$\left|\frac{f(x) - f(x_0)}{x - x_0}\right| < \varepsilon$$. Thus $$f'(x_0) = 0$$.
+and otherwise the difference quotient is $$0$$. Since $$c_n \to \infty$$, for every $$\varepsilon > 0$$ only finitely many $$x \in (0, 1) \setminus \{x_0\}$$ violate $$\left\vert\frac{f(x) - f(x_0)}{x - x_0}\right\vert < \varepsilon$$. Thus $$f'(x_0) = 0$$.
 
 *Remark.* The function $$f$$ has finite total variation, so it is in fact differentiable almost everywhere.
 
@@ -209,7 +209,7 @@ and otherwise the difference quotient is $$0$$. Since $$c_n \to \infty$$, for ev
 Construct a sequence $$(\beta_n)$$ with $$0 < \beta_n \le b_n$$, $$\beta_n \to 0$$, and $$\sum_{n=1}^{\infty} \beta_n = \infty$$. Choose distinct points $$a_1, a_2, \ldots \in (0, 1)$$ so that the intervals $$I_n = (a_n - \beta_n,\, a_n + \beta_n)$$ cover every point of $$(0, 1)$$ infinitely many times (possible since $$2\sum \beta_n = \infty$$). Then for any $$x_0 \in (0, 1)$$ with $$f(x_0) = 0$$ and any $$\varepsilon > 0$$, there exists $$n$$ with $$\beta_n < \varepsilon$$ and $$x_0 \in I_n$$, giving
 
 $$
-\frac{|f(a_n) - f(x_0)|}{|a_n - x_0|} > \frac{b_n}{\beta_n} \ge 1.
+\frac{\vert f(a_n) - f(x_0)\vert}{\vert a_n - x_0\vert} > \frac{b_n}{\beta_n} \ge 1.
 $$
 
 Thus $$f$$ is not differentiable at $$x_0$$.

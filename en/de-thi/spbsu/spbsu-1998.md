@@ -156,7 +156,7 @@ $$
 where
 
 $$
-D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle|\ \begin{array}{c} a_1 \geqslant a_2 \geqslant \dots \geqslant a_n \geqslant 0, \\ b_1 \geqslant b_2 \geqslant \dots \geqslant b_n \geqslant 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
+D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle\vert\ \begin{array}{c} a_1 \geqslant a_2 \geqslant \dots \geqslant a_n \geqslant 0, \\ b_1 \geqslant b_2 \geqslant \dots \geqslant b_n \geqslant 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
 $$
 
 ($$\lambda_{2n-1}$$ is Lebesgue measure on the hyperplane).
@@ -186,7 +186,7 @@ b) Is it true that the minimum of $$I(p)$$ is attained at $$p = 1/2$$?
 **Problem 15.** Let
 
 $$
-I(x) = \int_{-\infty}^{+\infty} \frac{e^{i(xt + \sqrt{|t|})}}{t + i}\, dt.
+I(x) = \int_{-\infty}^{+\infty} \frac{e^{i(xt + \sqrt{\vert t\vert})}}{t + i}\, dt.
 $$
 
 Prove that:
@@ -200,7 +200,7 @@ b) $$I(x) = \operatorname{const} + \sqrt{\pi x}\, e^{\frac{i}{4}\left(\frac{1}{x
 **Problem 16.** Let $$j_1, j_2, \dots, j_n$$ be a permutation of $$1, 2, \dots, n$$. Verify that
 
 $$
-\int_{-\pi}^{\pi} \left|\sum_{k=1}^{n} j_k e^{ikt}\right| dt \leqslant \operatorname{const}\, n^{3/2}.
+\int_{-\pi}^{\pi} \left\vert\sum_{k=1}^{n} j_k e^{ikt}\right\vert dt \leqslant \operatorname{const}\, n^{3/2}.
 $$
 
 Can this bound be improved in order of magnitude as $$n \to +\infty$$?
@@ -209,7 +209,7 @@ Can this bound be improved in order of magnitude as $$n \to +\infty$$?
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 17.** Let $$I(a, b) = \int_0^1 e^{i(ax^2 + bx)}\, dx$$ ($$a, b \in \mathbb{R}$$). Describe the rate of convergence of this integral to zero as $$|a| + |b| \to +\infty$$.
+**Problem 17.** Let $$I(a, b) = \int_0^1 e^{i(ax^2 + bx)}\, dx$$ ($$a, b \in \mathbb{R}$$). Describe the rate of convergence of this integral to zero as $$\vert a\vert + \vert b\vert \to +\infty$$.
 </div>
 
 <div class="textbook-statement" markdown="1">

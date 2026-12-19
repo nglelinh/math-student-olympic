@@ -260,7 +260,7 @@ Bây giờ giả sử phản chứng $$A^n e_k = u$$ với một $$1 \le k \le m
 **Lời giải.** Lấy một số nguyên $$N > 1$$ sẽ chọn sau, và xét tập hợp các đa thức thực
 
 $$
-J_N = \left\{ c_0 + c_1 x + \cdots + c_n x^n \in \mathbb{R}[x] \;\middle|\; \forall x \in \mathbb{R},\; \sum_{k=0}^n c_k f\left(x + \frac{k}{N}\right) = 0 \right\}.
+J_N = \left\{ c_0 + c_1 x + \cdots + c_n x^n \in \mathbb{R}[x] \;\middle\vert\; \forall x \in \mathbb{R},\; \sum_{k=0}^n c_k f\left(x + \frac{k}{N}\right) = 0 \right\}.
 $$
 
 Chú ý rằng $$0 \in J_N$$, mọi tổ hợp tuyến tính của các phần tử thuộc $$J_N$$ đều thuộc $$J_N$$, và nếu $$P(x) \in J_N$$ thì $$x P(x) \in J_N$$. Do đó $$J_N$$ là một iđêan của vành $$\mathbb{R}[x]$$.

@@ -149,7 +149,7 @@ $$
 \tilde{P}(x) = \pm a_n x^{n+1} \pm a_{n-1} x^n \pm \cdots \pm a_1 x^2 \pm a_0 x.
 $$
 
-Theo giả thiết quy nạp và $$a_0 \ne 0$$, mỗi đa thức này có $$n + 1$$ nghiệm thực phân biệt, gồm $$n$$ nghiệm khác $$0$$ của $$\pm a_n x^n \pm a_{n-1} x^{n-1} \pm \cdots \pm a_1 x \pm a_0$$ và nghiệm $$0$$. Đặc biệt, không đa thức nào có nghiệm trùng với một điểm cực trị địa phương. Do đó ta có thể chọn một số $$\varepsilon > 0$$ sao cho với mỗi đa thức $$\tilde{P}(x)$$ như trên và mỗi điểm cực trị địa phương $$s$$ của nó, ta có $$|\tilde{P}(s)| > \varepsilon$$. Ta khẳng định rằng khi đó mọi đa thức
+Theo giả thiết quy nạp và $$a_0 \ne 0$$, mỗi đa thức này có $$n + 1$$ nghiệm thực phân biệt, gồm $$n$$ nghiệm khác $$0$$ của $$\pm a_n x^n \pm a_{n-1} x^{n-1} \pm \cdots \pm a_1 x \pm a_0$$ và nghiệm $$0$$. Đặc biệt, không đa thức nào có nghiệm trùng với một điểm cực trị địa phương. Do đó ta có thể chọn một số $$\varepsilon > 0$$ sao cho với mỗi đa thức $$\tilde{P}(x)$$ như trên và mỗi điểm cực trị địa phương $$s$$ của nó, ta có $$\vert\tilde{P}(s)\vert > \varepsilon$$. Ta khẳng định rằng khi đó mọi đa thức
 
 $$
 P(x) = \pm a_n x^{n+1} \pm a_{n-1} x^n \pm \cdots \pm a_1 x^2 \pm a_0 x \pm \varepsilon
