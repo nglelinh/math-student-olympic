@@ -7,4 +7,4 @@ lang: vi
 permalink: /tuyen-tap/
 ---
 
-Nội dung của mục này đang được chuẩn bị. Các nguồn dự kiến được liệt kê bên dưới.
+Mục này đang được số hóa theo từng đợt. Đợt 1 gồm 3 đề đầu tiên (2004–2006, 26 bài kèm lời giải) từ tuyển tập *Задачи студенческих математических олимпиад* của E. A. Yanovich (SPbPU, 2009). Các đề còn lại và tuyển tập KFU sẽ được bổ sung tiếp ở các đợt sau.

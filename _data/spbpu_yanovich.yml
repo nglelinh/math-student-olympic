@@ -1,0 +1,39 @@
+# Tuyển tập bài toán Olympic Toán sinh viên SPbPU (E. A. Yanovich, 2009)
+# Các phần đã số hóa trong mục /tuyen-tap/spbpu-yanovich/. Thứ tự ở đây là thứ tự hiển thị.
+chapters:
+  - slug: spbpu-2004
+    url: /tuyen-tap/spbpu-yanovich/spbpu-2004/
+    section: "1.1"
+    year: 2004
+    badge: "Mục 1.1 · SPbPU 2004"
+    badge_en: "Section 1.1 · SPbPU 2004"
+    title: "Olympic Toán sinh viên SPbPU năm 2004"
+    title_en: "SPbPU Student Mathematics Olympiad 2004"
+    title_ru: "Олимпиада 2004 года (СПбГПУ)"
+    problems: 10
+    summary: "10 bài: giới hạn dãy số, bất đẳng thức logarit, điểm bất động của hàm đối hợp, tích phân ln(sin x), đồng nhất thức lượng giác ngược, chuỗi nghịch đảo bình phương lẻ, liên phân số, công thức Jacobi cho đạo hàm định thức ma trận và tích phân Frullani. Kèm lời giải."
+    summary_en: "10 problems: a sequence limit, a logarithmic inequality, fixed points of a continuous involution, the integral of ln(sin x), an inverse trigonometric identity, odd reciprocal squares series, a continued fraction, Jacobi's formula for the derivative of a determinant, and Frullani's integral. With solutions."
+  - slug: spbpu-2005
+    url: /tuyen-tap/spbpu-yanovich/spbpu-2005/
+    section: "1.2"
+    year: 2005
+    badge: "Mục 1.2 · SPbPU 2005"
+    badge_en: "Section 1.2 · SPbPU 2005"
+    title: "Olympic Toán sinh viên SPbPU năm 2005"
+    title_en: "SPbPU Student Mathematics Olympiad 2005"
+    title_ru: "Олимпиада 2005 года (СПбГПУ)"
+    problems: 6
+    summary: "6 bài: dãy truy hồi hội tụ về a + (b - a)/e, hàm liên tục không bị chặn có tích phân suy rộng hội tụ, giới hạn tổ hợp tuyến tính dãy tiến về 0 (kèm nhận xét Toeplitz–Schur), giá trị riêng của AB và BA, điểm uốn của hàm C² bị chặn và bất đẳng thức Wirtinger. Kèm lời giải."
+    summary_en: "6 problems: a recursive sequence converging to a + (b - a)/e, an unbounded continuous integrable function, a weighted sum of a null sequence (with a Toeplitz–Schur remark), eigenvalues of AB and BA, vanishing second derivative of a bounded twice-differentiable function, and Wirtinger's inequality. With solutions."
+  - slug: spbpu-2006
+    url: /tuyen-tap/spbpu-yanovich/spbpu-2006/
+    section: "1.3"
+    year: 2006
+    badge: "Mục 1.3 · SPbPU 2006"
+    badge_en: "Section 1.3 · SPbPU 2006"
+    title: "Olympic Toán sinh viên SPbPU năm 2006"
+    title_en: "SPbPU Student Mathematics Olympiad 2006"
+    title_ru: "Олимпиада 2006 года (СПбГПУ)"
+    problems: 10
+    summary: "10 bài: bất đẳng thức arctan x, chuỗi nghiệm phương trình tan x = x, căn lồng nhau vô hạn, tích phân Gauss–Fourier, phương trình vi phân cấp 1, định thức det(1 + x_i y_j), hằng số Euler–Mascheroni, sai phân bậc hai đối xứng, bổ đề Cantor–Lebesgue qua định lý Arzelà và bất đẳng thức trung bình nhân. Kèm lời giải."
+    summary_en: "10 problems: an arctan inequality, series over roots of tan x = x, nested radicals, the Gaussian cosine integral, a first-order ODE, the determinant det(1 + x_i y_j), the Euler–Mascheroni constant, symmetric second difference, the Cantor–Lebesgue lemma via Arzelà's theorem, and a geometric-mean inequality. With solutions."
