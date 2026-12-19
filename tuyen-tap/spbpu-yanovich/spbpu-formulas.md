@@ -265,7 +265,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2008/' | relative_url }}">&larr; Liên trường KT 2008</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-self-study/' | relative_url }}">Phần 4 · Tự luyện &amp; Internet 2009 &rarr;</a>
   </div>
 </nav>
 

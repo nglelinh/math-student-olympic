@@ -133,3 +133,15 @@ chapters:
     problems: 0
     summary: "Cẩm nang 37 công thức và định lý cổ điển: Giới hạn (Stolz–Cesàro, Seidel, Toeplitz–Schur), Bất đẳng thức (Hölder, Minkowski, Jensen, Hardy, Carleman, Hadamard, Bernstein), Chuỗi (Kummer, Gauss, Abel–Dini, Tauber–Frobenius) và Các định lý khác (Frullani, Stirling, Gauss–Lucas, Weyl, Courant–Fischer)."
     summary_en: "Handbook of 37 classical formulas and theorems: Limits (Stolz–Cesàro, Seidel, Toeplitz–Schur), Inequalities (Hölder, Minkowski, Jensen, Hardy, Carleman, Hadamard, Bernstein), Series (Kummer, Gauss, Abel–Dini, Tauber–Frobenius), and Miscellaneous (Frullani, Stirling, Gauss–Lucas, Weyl, Courant–Fischer)."
+  - slug: spbpu-self-study
+    url: /tuyen-tap/spbpu-yanovich/spbpu-self-study/
+    section: "4"
+    year: 2009
+    badge: "Phần 4 · Tự luyện & Internet 2009"
+    badge_en: "Part 4 · Self-Study & Internet 2009"
+    title: "Bài tập tự luyện và Olympic Internet toàn Nga 2009"
+    title_en: "Self-Study Problems & 2009 All-Russian Internet Olympiad"
+    title_ru: "Задачи для самостоятельного решения и Интернет-олимпиада 2009"
+    problems: 62
+    summary: "62 bài (không kèm lời giải trong sách gốc): 22 bài tự luyện chọn lọc về Giải tích, Đại số tuyến tính, Phương trình vi phân và 40 bài thi Olympic Toán Internet toàn Nga năm 2009 (Vòng 1: 16 bài, Vòng 2: 12 bài, Vòng 3: 12 bài)."
+    summary_en: "62 problems (no solutions in source): 22 selected self-study problems across analysis, linear algebra, and ODEs plus all 40 problems from the 2009 All-Russian Internet Mathematics Olympiad (Round 1: 16, Round 2: 12, Round 3: 12)."

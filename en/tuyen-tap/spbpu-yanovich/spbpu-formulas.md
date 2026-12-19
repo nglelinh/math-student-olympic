@@ -204,7 +204,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-tech-2008/' | relative_url }}">&larr; SPb Tech 2008</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/' | relative_url }}">Back to SPbPU Index &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-self-study/' | relative_url }}">Part 4 · Self-Study &amp; Internet 2009 &rarr;</a>
   </div>
 </nav>
 
