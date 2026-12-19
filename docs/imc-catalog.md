@@ -8,7 +8,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 
 | Năm | Đề | Lời giải | Trạng thái |
 |---|---|---|---|
-| 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
+| 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | Chưa làm; các tệp đã tải về được |
 | 2024 trở về trước | có trên trang lưu trữ | có | Chưa khảo sát chi tiết |
 
@@ -28,6 +28,19 @@ Ghi chú đối chiếu:
 - Ở bài 5, lời giải gốc viết “Chebishev”; bản tiếng Anh ở đây viết “Chebyshev”.
 - Tên người đề xuất từng bài được giữ lại như trong bản gốc.
 
+## Đợt 7 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2026, ngày 2, 30/7/2026 | 5 (bài 6–10) | không có hình |
+
+Ghi chú đối chiếu:
+
+- Ở bài 6(b), lời giải chọn \(a = \frac{\sqrt5+1}{2}\) và \(k = \frac{1}{a^a}\).
+- Ở bài 10, bản PDF ghi \(\lvert Ky_i - q_i \rvert < 15\); ở đây sửa thành \(\frac15\) cho khớp với \(\lvert Kx_i - p_i \rvert < \frac15\).
+- Bài 9 có ba lời giải trong bản gốc (Lời giải 1, Lời giải 2, và Lời giải 2 của Dan Carmon); cả ba được giữ lại.
+- Trong lời giải 2 của Dan Carmon có hệ số \(\frac{c}{2}\) đứng trước tổng tích phân, không khớp với \(\frac{C}{2}\) ở các bước sau; bản số hóa giữ nguyên như bản gốc.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2026, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2025 ngày 1 và ngày 2.
+- IMC 2025, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2025 ngày 2.

@@ -11,3 +11,14 @@ exams:
     problems: 5
     summary: "5 bài: phương trình lượng giác không có nghiệm thực, hai ma trận thỏa mãn một hệ thức với chuyển vị, đếm các thứ tự sau phép trộn xen kẽ, giới hạn của một dãy truy hồi, đa thức với ràng buộc về giá trị và bậc. Kèm lời giải."
     summary_en: "5 problems: a trigonometric equation with no real solutions, two matrices satisfying a relation with transposes, counting orders after an alternating shuffle, the limit of a recursive sequence, a polynomial with constraints on its values and degree. With solutions."
+  - slug: imc-2026-ngay-2
+    url: /de-thi/imc/imc-2026-ngay-2/
+    year: 2026
+    day: 2
+    badge: "IMC 2026 · Ngày 2 · 30/7/2026"
+    badge_en: "IMC 2026 · Day 2 · 30 July 2026"
+    title: "IMC 2026, ngày thi thứ hai (30/7/2026)"
+    title_en: "IMC 2026, Day 2 (30 July 2026)"
+    problems: 5
+    summary: "5 bài: phương trình hàm với đạo hàm của hàm hợp, diện tích hợp các đoạn thẳng nối hai đường thẳng, tổng trị tuyệt đối các giá trị riêng của một ma trận đối xứng, bất đẳng thức cho một dãy truy hồi, tô màu bàn cờ cho một tập hữu hạn điểm. Kèm lời giải."
+    summary_en: "5 problems: a functional equation involving the derivative of a composition, the area of a union of segments joining two lines, the sum of absolute eigenvalues of a symmetric matrix, an inequality for a recursive sequence, chessboard colouring for a finite set of points. With solutions."
