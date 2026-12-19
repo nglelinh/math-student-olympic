@@ -11,7 +11,7 @@ permalink: /en/tuyen-tap/
 
 <p>Problem books and collections for university student mathematics olympiads and higher mathematics.</p>
 
-This section is being digitized in batches. Batches 1–5 complete all of Parts 1 and 2 with 10 exams (103 problems with solutions): SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems) from E. A. Yanovich's collection *Задачи студенческих математических олимпиад* (SPbPU, 2009); the remaining chapters and the KFU collection are planned for subsequent batches.
+This section is being digitized in batches. Batches 1–7 complete **100% of E. A. Yanovich's collection** (SPbPU, 2009): 10 solved exams (103 problems, 2 SVG figures), Part 3 (37 formulas & theorems), and Part 4 (62 self-study & 2009 Internet Olympiad problems). The KFU Kazan collection will follow. *Задачи студенческих математических олимпиад* (SPbPU, 2009); the remaining chapters and the KFU collection are planned for subsequent batches.
 
 <div class="thtt-issue-grid">
 {% assign sec = site.data.smo_sections.sections | where: "slug", "tuyen-tap" | first %}

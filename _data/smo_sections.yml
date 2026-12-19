@@ -71,8 +71,8 @@ sections:
         title_en: "Student Mathematics Olympiad Problems — SPbPU (E. A. Yanovich, 2009)"
         source: "Đại học Bách khoa Saint Petersburg (SPbPU)"
         source_en: "Saint Petersburg State Polytechnical University (SPbPU)"
-        status: "Đã số hóa 10 đề + Phần 3 (đợt 1–6: 103 bài + cẩm nang định lý)"
-        status_en: "10 exams + Part 3 digitized (batches 1–6: 103 problems + handbook)"
+        status: "Hoàn tất 100% (đợt 1–7: 165 bài + 37 công thức & định lý)"
+        status_en: "100% complete (batches 1–7: 165 problems + 37 formulas & theorems)"
         url: /tuyen-tap/spbpu-yanovich/
         note: "Đề thi và lời giải chi tiết Olympic Toán sinh viên SPbPU và liên trường kỹ thuật Saint Petersburg (2004–2008), tập trung vào Giải tích, Đại số tuyến tính, chuỗi số và định thức."
         note_en: "Problems and detailed solutions from the SPbPU and Saint Petersburg technical university student olympiads (2004–2008), covering analysis, linear algebra, series and determinants."

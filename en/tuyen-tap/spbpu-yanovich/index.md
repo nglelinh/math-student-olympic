@@ -19,11 +19,11 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
     <div class="thtt-issue-card-body">
       <span class="thtt-issue-badge">{{ a.badge_en }}</span>
       <h3 class="thtt-issue-card-title">{{ a.title_en }}</h3>
-      <p class="thtt-issue-card-meta">{% if a.problems > 0 %}{{ a.problems }} problems, with solutions{% else %}Reference handbook{% endif %}</p>
+      <p class="thtt-issue-card-meta">{% if a.slug == 'spbpu-self-study' %}{{ a.problems }} self-study problems{% elsif a.problems > 0 %}{{ a.problems }} problems, with solutions{% else %}Reference handbook{% endif %}</p>
       <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ a.summary_en }}</p>
     </div>
   </a>
 {% endfor %}
 </div>
 
-Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are now digitized: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). Part 3 (handbook of 37 formulas and theorems) is now complete. Part 4 (self-study problems) and the KFU Kazan collection will follow.
+Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are now digitized: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). **100% of Yanovich (2009) is now digitized:** Parts 1–2 (10 exams, 103 solved problems, 2 SVG figures), Part 3 (37 formulas & theorems), and Part 4 (22 self-study + 40 problems from the 2009 All-Russian Internet Olympiad).

@@ -90,8 +90,16 @@ Ghi chú đối chiếu:
 
 Tổng lũy kế đến hết Đợt 6: 10 đề (103 bài kèm lời giải) + Phần 3 (cẩm nang 37 công thức & định lý), song ngữ Việt–Anh, 2 hình vector SVG.
 
+## Đợt 7 (đã làm)
+
+| Phần | Nội dung | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| Phần 4 (tr. 85–94) | 22 bài tự luyện + 40 bài Olympic Internet toàn Nga 2009 (62 bài, không kèm lời giải gốc) | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-self-study/` |
+
+**Hoàn tất 100% tuyển tập E. A. Yanovich (SPbPU, 2009):** 10 đề có lời giải (103 bài), Phần 3 (37 công thức & định lý), Phần 4 (62 bài tự luyện & Olympic Internet 2009) — tổng cộng **165 bài toán + 37 công thức/định lý**, song ngữ Việt–Anh, 2 hình vector SVG.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 7: Phần 4 sách Yanovich (22 bài tự luyện + Olympic Internet toàn Nga 2009) hoặc chuyển sang tuyển tập KFU Kazan (Grigoryeva, 2011).
+- Đợt 8: Bắt đầu số hóa tuyển tập KFU Kazan (I. S. Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
