@@ -132,3 +132,111 @@ exams:
     problems: 4
     summary: "4 bài: định thức ma trận 0–1 có các số 1 liên tiếp theo hàng, định lý chọn dãy Helly cho hàm đơn điệu bị chặn đều, số điểm nguyên lớn nhất trong phép tịnh tiến vật thể lồi đối xứng tâm và tính nửa xác định dương của ma trận bình phương tích vô hướng. Kèm lời giải."
     summary_en: "4 problems: determinants of 0–1 matrices with consecutive ones per row, Helly selection theorem for uniformly bounded monotone functions, lattice points in translates of centrally symmetric convex bodies, and positive semidefiniteness of squared Gram matrices minus the all-ones matrix. With solutions."
+  - slug: mipt-2020-12
+    url: /de-thi/mipt/mipt-2020-12/
+    year: 2020
+    month: 12
+    badge: "MIPT · 13/12/2020"
+    badge_en: "MIPT · 13 Dec 2020"
+    title: "Olympic Toán Sinh viên MIPT 12/2020 (13/12/2020)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2020 (13 December 2020)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 13 декабря 2020 г."
+    problems: 8
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 8 vị trí bài / 6 bài phân biệt): chọn điểm trên đồ thị hàm liên tục có tổng bình phương gia số nhỏ tùy ý, ba tập con rời nhau cùng tổng trên không gian F₂, phủ con không quá đếm được của khoảng, diện tích hình chiếu bát diện đều (1–2), dạng Hermite Pick–Nevanlinna trên đĩa đơn vị và thể tích hình chiếu đa diện chéo Cₙ (3–6). Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 8 problem slots / 6 distinct): points on a continuous graph with small squared step sum, three disjoint subsets with equal sum over F₂, countable subcoverings of intervals by closed segments, max projection area of a regular octahedron (1–2), Pick–Nevanlinna positive semidefinite Hermitian form on the unit disk, and max projection volume of the regular crosspolytope Cₙ (3–6). With solutions."
+  - slug: mipt-2019-12
+    url: /de-thi/mipt/mipt-2019-12/
+    year: 2019
+    month: 12
+    badge: "MIPT · 15/12/2019"
+    badge_en: "MIPT · 15 Dec 2019"
+    title: "Olympic Toán Sinh viên MIPT 12/2019 (15/12/2019)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2019 (15 December 2019)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 15 декабря 2019"
+    problems: 10
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 10 vị trí bài / 7 bài phân biệt): phủ hình lập phương bằng lập phương vị tự, hàm tăng ngặt chỉ nhận giá trị vô tỉ (1–2), ma trận ±1 luôn đủ hạng (1–2), trò chơi xác suất với kỳ vọng bằng 1 (3–6), ánh xạ bảo giác giữa hai hình chữ nhật là phép đồng dạng (3–6), chia 2m điểm trong hình cầu đơn vị và bất đẳng thức sai phân rời rạc. Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 10 problem slots / 7 distinct): covering a cube by smaller homothetic cubes, strictly increasing irrational-valued function (1–2), sign matrices with guaranteed full rank (1–2), probability game with unit-mean random variables (3–6), conformal maps between rectangles are similarities (3–6), balancing 2m points in the unit ball, and a discrete Poincaré-type inequality. With solutions."
+  - slug: mipt-2019-05
+    url: /de-thi/mipt/mipt-2019-05/
+    year: 2019
+    month: 5
+    badge: "MIPT · 12/05/2019"
+    badge_en: "MIPT · 12 May 2019"
+    title: "Olympic Toán Sinh viên MIPT 05/2019 (12/5/2019)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2019 (12 May 2019)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 12 мая 2019 года"
+    problems: 5
+    summary: "5 bài: tiêu chuẩn sinh không gian qua ma trận ∑ vᵢᵀvᵢ, giới hạn tích phân số (n²−1)⋯(n²−n)/n²ⁿ, tính chẵn lẻ số tam giác phủ một điểm trong 99 điểm, tích phân Borwein kiểu ∏ sin(aₖx)/(aₖx) với aₖ = 2¹⁻ᵏ và độ dài đường cong nối hai điểm đối xứng tâm trên bề mặt hình lập phương đơn vị. Kèm lời giải."
+    summary_en: "5 problems: spanning criterion via invertibility of ∑ vᵢᵀvᵢ, limit of (n²−1)⋯(n²−n)/n²ⁿ, parity of triangles covering the 99th point, Borwein-type integral of ∏ sin(aₖx)/(aₖx) with aₖ = 2¹⁻ᵏ, and minimum length of a curve on the unit cube surface joining antipodal points. With solutions."
+  - slug: mipt-2018-12
+    url: /de-thi/mipt/mipt-2018-12/
+    year: 2018
+    month: 12
+    badge: "MIPT · 09/12/2018"
+    badge_en: "MIPT · 9 Dec 2018"
+    title: "Olympic Toán Sinh viên MIPT 12/2018 (9/12/2018)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2018 (9 December 2018)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 09 декабря 2018 года"
+    problems: 10
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 10 vị trí bài / 7 bài phân biệt): bất đẳng thức cosh của ba cạnh tam giác, chặn |f(x) − f(y)| qua đạo hàm cấp ba, dãy quy nạp bị chặn bởi e^(2√n), biểu diễn hữu tỉ của ⁵√2 qua cos(2kπ/7), tô màu lập phương lát R^n bằng n+1 màu, điểm kỳ dị bỏ được của hàm L², và hàm trơn có gradient bằng 0 trên tập compact liên thông. Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 10 problem slots / 7 distinct): hyperbolic-cosine triangle inequality, third-derivative bound on |f(x) − f(y)|, recurrence bounded by e^(2√n), rational expression of ⁵√2 via cos(2kπ/7), (n+1)-coloring unit-cube tilings of R^n, removable singularity for L² holomorphic functions, and smooth functions with zero gradient on connected compact sets. With solutions."
+  - slug: mipt-2018-05
+    url: /de-thi/mipt/mipt-2018-05/
+    year: 2018
+    month: 5
+    badge: "MIPT · 13/05/2018"
+    badge_en: "MIPT · 13 May 2018"
+    title: "Olympic Toán Sinh viên MIPT 05/2018 (13/5/2018)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2018 (13 May 2018)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 13 мая 2018 года"
+    problems: 5
+    summary: "5 bài: ma trận thực đồng dạng với ma trận có phần ngoài đường chéo phản đối xứng, dấu của tích phân sin^n(x) sin^m(x+y), tổng độ dài mạng nhện cân bằng trong hình tròn đơn vị, định lý trao đổi phân hoạch hai cơ sở qua tích ngoại, và trò chơi phủ tập con của R bằng các đoạn thẳng. Kèm lời giải."
+    summary_en: "5 problems: real matrices similar to matrices with skew-symmetric off-diagonal entries, sign of the integral of sin^n(x) sin^m(x+y), total length of an equilibrium spider web in the unit disk, partitioned basis-exchange theorem via exterior products, and a covering game on subsets of R by segments. With solutions."
+  - slug: mipt-2017-12
+    url: /de-thi/mipt/mipt-2017-12/
+    year: 2017
+    month: 12
+    badge: "MIPT · 10/12/2017"
+    badge_en: "MIPT · 10 Dec 2017"
+    title: "Olympic Toán Sinh viên MIPT 12/2017 (10/12/2017)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2017 (10 December 2017)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 10 декабря 2017 года"
+    problems: 10
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 10 vị trí bài / 7 bài phân biệt): tổ hợp tuyến tính đa thức có ít nhất n−1 nghiệm thực, dao động tại 0 của hàm có dao động 1 ở mọi điểm khác, xích tập con không đếm được của N, 100 tam giác đôi một mắc vào nhau trong R³, định thức ma trận hệ số nhị thức det(C(ai+bj, j)), công thức diện tích ảnh ánh xạ đơn diệp và tính duy nhất nghiệm bài toán biên ẍ = ∇u(x). Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 10 problem slots / 7 distinct): linear combination of polynomials with at least n−1 real roots, oscillation at 0 when oscillation is 1 elsewhere, uncountable chains of subsets of N, 100 pairwise linked triangles in R³, binomial-coefficient determinant det(C(ai+bj, j)), area formula for injective holomorphic maps, and uniqueness for the boundary value problem ẍ = ∇u(x). With solutions."
+  - slug: mipt-2017-05
+    url: /de-thi/mipt/mipt-2017-05/
+    year: 2017
+    month: 5
+    badge: "MIPT · 14/05/2017"
+    badge_en: "MIPT · 14 May 2017"
+    title: "Olympic Toán Sinh viên MIPT 05/2017 (14/5/2017)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2017 (14 May 2017)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 14 мая 2017 года"
+    problems: 5
+    summary: "5 bài: tích hỗn tạp và độ dài tích có hướng trong R³, giới hạn căn lồng nhau bằng π, tính không suy biến của ma trận Gram Σ(ij)^k, điểm giới hạn của ánh xạ không co trên tập compact và diện tích bốn đảo qua công thức Green. Kèm lời giải."
+    summary_en: "5 problems: scalar triple product and cross product lengths in R³, nested radical limit equal to π, nonsingularity of the Gram matrix Σ(ij)^k, limit points of distance-nondecreasing maps on compact sets, and areas of four islands via Green's theorem. With solutions."
+  - slug: mipt-2016-12
+    url: /de-thi/mipt/mipt-2016-12/
+    year: 2016
+    month: 12
+    badge: "MIPT · 04/12/2016"
+    badge_en: "MIPT · 4 Dec 2016"
+    title: "Olympic Toán Sinh viên MIPT 12/2016 (4/12/2016)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2016 (4 December 2016)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 04 декабря 2016"
+    problems: 10
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 10 vị trí bài / 7 bài phân biệt): hội tụ dãy qua tổng cửa sổ nguyên tố cùng nhau, phân tích phân thức đơn giản, đường bậc hai ngoại tiếp hình thang, phủ khoảng mở bằng các đoạn đóng rời nhau, đa thức hệ số {-1, 0, 1} có nghiệm bội tại 1, hàm liên tục bình phương là đa thức và ánh xạ bảo giác giữa hai hình vành khăn. Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 10 problem slots / 7 distinct): sequence convergence from coprime window sums, partial fraction identity, conics circumscribed about a trapezoid, covering an open interval by disjoint closed segments, {-1, 0, 1}-polynomials with high multiplicity at 1, continuous functions whose square is a polynomial, and conformal maps between annuli. With solutions."
+  - slug: mipt-2016-05
+    url: /de-thi/mipt/mipt-2016-05/
+    year: 2016
+    month: 5
+    badge: "MIPT · 22/05/2016"
+    badge_en: "MIPT · 22 May 2016"
+    title: "Olympic Toán Sinh viên MIPT 05/2016 (22/5/2016)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2016 (22 May 2016)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 22 мая 2016 года"
+    problems: 5
+    summary: "5 bài: tính liên tục của điểm cực tiểu duy nhất trên [0, 1]², thể tích tập điểm trong lập phương có tọa độ cách nhau lớn hơn d, định thức không âm của ma trận vòng bậc lẻ, chu kỳ hóa phân hoạch lưới Z² và hàm trơn khác không trực giao với mọi đa thức qua biến đổi Fourier. Kèm lời giải."
+    summary_en: "5 problems: continuity of a unique minimizer on [0, 1]², volume of cube points with pairwise coordinate gaps greater than d, nonnegativity of odd circulant determinants, periodicity in lattice partitions of Z², and nonzero smooth functions orthogonal to all polynomials via the Fourier transform. With solutions."
