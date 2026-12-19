@@ -11,7 +11,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
 | 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 11**: /de-thi/imc/imc-2024-ngay-2/ (5 bài, kèm lời giải) |
-| 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
+| 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 13**: /de-thi/imc/imc-2023-ngay-2/ (5 bài, kèm lời giải) |
 
 ## Đợt 6 (đã làm)
 
@@ -117,6 +117,21 @@ Ghi chú đối chiếu:
 - Ở bài 4, bản gốc viết “does not satisfy the condtion”; bản tiếng Anh giữ nguyên. Kết luận của lời giải là số dư bằng 4 khi \(p > 3\) và bằng 1 khi \(p = 3\); bản số hóa giữ nguyên.
 - Ở bài 5, tên “Ivan” nằm trong đề bài nên được giữ lại. Câu “all \(z \in S\) is contained in at least one set \(A(x)\)” trong bản gốc được giữ nguyên ở bản tiếng Anh.
 
+## Đợt 13 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2023, ngày 2, 3/8/2023 | 5 | không có hình |
+
+Ghi chú đối chiếu:
+
+- File đề bài và file lời giải của ngày 2 đều không có hình; các ma trận trong bài 6 được viết bằng pmatrix.
+- Ở bài 9, bản gốc dùng \(\overline{P}\) cho tập 8 điểm nhưng khi trích xuất văn bản dấu gạch ngang bị mất; bản số hóa khôi phục \(\overline{P}\) theo ảnh trang.
+- Ở cuối lời giải 2 của bài 7, bản gốc viết “so \(f' \in V\)”; bản số hóa viết “so \(f \in V\)”. Ở gợi ý bài 7, bản gốc viết “Cauchys’s”; bản tiếng Anh giữ nguyên.
+- Ở lời giải bài 6, bản gốc viết “the steps in Ivan game” và “adding or subtracting a row or column to the other row”; bản tiếng Anh giữ nguyên.
+- Ở bài 8, câu về đẳng thức trong ngôi sao ghi \(W(S_n) \cdot H(S_n) = (n-1)^2 \cdot \frac{(n-1)(n+2)}{4}\); bản số hóa giữ nguyên.
+- Bài 7 có hai lời giải; cả hai được giữ lại. Bài 9 có hai nhận xét ở cuối lời giải; cả hai được giữ lại.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2023, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2022 ngày 1 và ngày 2.
+- IMC 2022, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2022 ngày 2.

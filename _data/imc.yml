@@ -77,3 +77,14 @@ exams:
     problems: 5
     summary: "5 bài: phương trình hàm f(7x + 1) = 49f(x), ba ma trận thỏa mãn A² = B² = C² và B³ = ABC + 2I, đa thức hai biến với P(x, y)P(z, t) = P(xz − yt, xt + yz), số dư của iᵏ + i khi các số này lập thành hệ thặng dư đầy đủ, đếm các hoán vị được thích. Kèm lời giải."
     summary_en: "5 problems: the functional equation f(7x + 1) = 49f(x), three matrices with A² = B² = C² and B³ = ABC + 2I, polynomials in two variables with P(x, y)P(z, t) = P(xz − yt, xt + yz), remainders of iᵏ + i when these numbers form a complete residue system, counting preferred permutations. With solutions."
+  - slug: imc-2023-ngay-2
+    url: /de-thi/imc/imc-2023-ngay-2/
+    year: 2023
+    day: 2
+    badge: "IMC 2023 · Ngày 2 · 3/8/2023"
+    badge_en: "IMC 2023 · Day 2 · 3 August 2023"
+    title: "IMC 2023, ngày thi thứ hai (3/8/2023)"
+    title_en: "IMC 2023, Day 2 (3 August 2023)"
+    problems: 5
+    summary: "5 bài: biến đổi hàng và cột của một ma trận 2 × 2, giá trị α sao cho f(ξ) + α = f′(ξ) với mọi hàm trong một lớp hàm, tổng khoảng cách và tổng nghịch đảo khoảng cách trên một cây, thể tích của hai khối lồi trong hình lập phương có hình chiếu rời nhau, mẫu số của tổng 1 + 1/1! + ⋯ + 1/n!. Kèm lời giải."
+    summary_en: "5 problems: row and column operations on a 2 × 2 matrix, the value α such that f(ξ) + α = f′(ξ) for every function in a class of functions, sums of distances and of reciprocal distances in a tree, volumes of two convex bodies in a cube with disjoint projections, the denominator of the sum 1 + 1/1! + ⋯ + 1/n!. With solutions."
