@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250" role="img" aria-label="Đồ thị hàm f(x) = max(1 + 2022(|x| − 1), 0) trên [-1, 1]">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#1a365d;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke:#1a365d;stroke-width:1.2;fill:none}
+.dash{stroke:#2b6cb0;stroke-width:1.2;fill:none;stroke-dasharray:5,4}
+.dim{stroke:#c53030;stroke-width:1.2;fill:none}
+.gnd{stroke:#8a6d3b;stroke-width:3;fill:none}
+.wall{fill:#f8c9c9;stroke:#c98b8b;stroke-width:1}
+.tri{stroke:#1a365d;stroke-width:1.6}
+.curve{stroke:#1d2fd6;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:18px;font-style:italic;fill:#1a202c}
+.num{font-family:"Times New Roman",Georgia,serif;font-size:17px;fill:#1a202c}
+.diml{font-family:"Times New Roman",Georgia,serif;font-size:18px;font-style:italic;fill:#c53030}
+.pt{fill:#1a365d}
+</style><line x1="25" y1="200" x2="440" y2="200" class="ln"/>
+<line x1="230" y1="206" x2="230" y2="40" class="thin"/>
+<polyline points="39.6,10.8 60.0,90.0 88.3,200.0 371.7,200.0 400.0,90.0 420.4,10.8" class="curve"/>
+<line x1="60.0" y1="200" x2="60.0" y2="206" class="thin"/>
+<text x="60.0" y="226" class="num" text-anchor="middle">−1</text>
+<line x1="400.0" y1="200" x2="400.0" y2="206" class="thin"/>
+<text x="400.0" y="226" class="num" text-anchor="middle">1</text>
+</svg>

@@ -60,3 +60,23 @@ exams:
     problems: 5
     summary: "5 bài: định thức và ma trận nghịch đảo của một ma trận cấp 3, tỉ lệ nguyên liệu trong một sản phẩm, dạng Jordan của một ma trận cấp 3, căn bậc hai của ma trận cấp 2, điền các ô trống để được ma trận Olympic và đếm các ma trận Olympic cấp 2. Kèm hướng dẫn giải."
     summary_en: "5 problems: determinant and inverse of a 3 by 3 matrix, proportions of raw materials in a product, Jordan form of a 3 by 3 matrix, square roots of 2 by 2 matrices, filling blank entries to obtain an Olympic matrix and counting 2 by 2 Olympic matrices. With solutions."
+  - slug: osv-2022-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2022-giai-tich-bang-a/
+    year: 2022
+    badge: "Kỳ thi lần thứ 28 · 2022"
+    badge_en: "28th competition · 2022"
+    title: "OSV 2022, Giải tích Bảng A"
+    title_en: "OSV 2022, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy tổng các nghịch đảo giai thừa, hàm nhận giá trị sin bình phương hoặc trừ sin bình phương tùy x hữu tỉ hay vô tỉ, giới hạn của đạo hàm khi x dần ra vô cực, chiều dài ngắn nhất của thang tựa lên giá đỡ, tích phân của hàm Lipschitz trên đoạn [-1, 1]. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a sequence of sums of reciprocal factorials, a function equal to sine squared or minus sine squared depending on whether x is rational, the limit of a derivative as x tends to infinity, the shortest ladder resting on a support, integrals of Lipschitz functions on [-1, 1]. With solutions."
+  - slug: osv-2022-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2022-giai-tich-bang-b/
+    year: 2022
+    badge: "Kỳ thi lần thứ 28 · 2022"
+    badge_en: "28th competition · 2022"
+    title: "OSV 2022, Giải tích Bảng B"
+    title_en: "OSV 2022, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy tổng các nghịch đảo giai thừa, hàm nhận giá trị sin bình phương hoặc trừ sin bình phương tùy x hữu tỉ hay vô tỉ, dãy điểm mà đạo hàm dần về 0, chiều dài ngắn nhất của thang tựa lên giá đỡ, tích phân của hàm Lipschitz trên đoạn [-1, 1]. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a sequence of sums of reciprocal factorials, a function equal to sine squared or minus sine squared depending on whether x is rational, a sequence of points where the derivative tends to 0, the shortest ladder resting on a support, integrals of Lipschitz functions on [-1, 1]. With solutions."

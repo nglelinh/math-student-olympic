@@ -28,7 +28,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 | Năm | Đại số A | Đại số B | Giải tích A | Giải tích B |
 |---|---|---|---|---|
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
-| 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | chưa | chưa |
+| 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
 | 2019 | chưa | chưa | chưa | chưa |
 | 2018 | chưa | chưa | chưa | chưa |
 | 2017 | chưa | chưa | chưa | chưa |
@@ -84,3 +84,20 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Đại số B, Bài 1: det A = −2abc và ma trận nghịch đảo đã kiểm tra bằng sympy. Bài 3: Q đã kiểm tra thỏa mãn Q⁻¹AQ. Bài 5(b): chỉ có một cách điền, khớp với kỷ yếu.
 
 Tiếp theo: Kỷ yếu 2022, Giải tích Bảng A và Bảng B.
+
+## Đợt OSV VN 4 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2022, Giải tích Bảng A | 5 | hình thang và giá đỡ của Bài 4 (đề và lời giải, có trong bản gốc); đồ thị phản ví dụ của Bài 3(c) và đồ thị hàm làm dấu đẳng thức xảy ra ở Bài 5(c) (có trong phần hướng dẫn giải của bản gốc) |
+| OSV 2022, Giải tích Bảng B | 5 | hình thang và giá đỡ của Bài 4 (đề và lời giải, có trong bản gốc) |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Giải tích A và B, Bài 2(b): kỷ yếu ghi 0 ≤ |f(x)/x| ≤ x với x ≠ 0. Với x < 0, vế phải âm còn vế trái không âm, nên bất đẳng thức này sai. Đã sửa thành 0 ≤ |f(x)/x| ≤ |x|.
+- Giải tích A, Bài 1(c): kỷ yếu dừng ở bất đẳng thức suy ra từ (n + 1)S − 1 ≥ S và ghi “Đây là điều vô lý”, chưa nói vì sao. Đã thêm câu giải thích: vế trái nhỏ hơn hẳn vế phải vì mỗi số hạng của vế trái nhỏ hơn số hạng tương ứng của vế phải. Cũng đã ghi rõ vì sao S là số nguyên dương.
+- Giải tích A, Bài 2(c): ở chỗ x ≠ kπ, kỷ yếu chứng minh f không liên tục nhưng không nói rằng điều đó kéo theo không khả vi. Đã thêm câu này, và thêm câu kết luận: f khả vi đúng tại các điểm kπ.
+- Giải tích A, Bài 3(c): đã thêm câu kết luận từ f′(x_n) = 0 và f′(y_n) = 27/512: giới hạn của f′ khi x dần ra +∞ không tồn tại. Giá trị h′(1/4) = 27/512 và h″(1/2) = −3/8 đã kiểm tra bằng sympy.
+- Giải tích A và B, Bài 4: đã kiểm tra bằng sympy công thức của f′(x), điểm x_0 và hai công thức chiều dài ngắn nhất. Đã ghi rõ x_0 ≤ p/2 hay x_0 > p/2 trong từng trường hợp.
+
+**Đề thi chính thức bậc đại học của Kỷ yếu 2022 đã hoàn thành** (Đại số A, B, Giải tích A, B). Tiếp theo: Kỷ yếu OSV 2019, Đại số Bảng A và Bảng B.
