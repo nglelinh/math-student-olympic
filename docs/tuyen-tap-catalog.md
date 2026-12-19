@@ -28,6 +28,20 @@ Ghi chú đối chiếu:
 - Ở **SPbPU 2005, bài 4**: bản gốc ký hiệu định thức là $\|AB - \lambda E\|$; bản số hóa dùng $\det(AB - \lambda I)$ cho nhất quán với ký hiệu hiện đại.
 - Ở **SPbPU 2005, bài 6**: bản gốc in nhầm cận dưới tích phân đầu là `o` thay vì `0`; đã chuẩn hóa thành `0`.
 
+## Đợt 2 (đã làm)
+
+| Phần | Số bài | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| SPbPU 2007 (Mục 1.4) | 6 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-2007/` |
+| SPbPU 2008 (Mục 1.5) | 11 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-2008/` |
+
+Hoàn tất toàn bộ Phần 1 sách Yanovich (5 đề 2004–2008, 43 bài kèm lời giải, song ngữ Việt–Anh).
+
+Ghi chú đối chiếu:
+
+- Ở **SPbPU 2007, bài 3**: bản PDF gốc in thiếu chữ `c` trong `Пусть n - неотрицательная последовательность` và thiếu `C` ở cuối `rac{1}{p^n} \ln c_n \le \ln`; bản số hóa khôi phục đầy đủ thành dãy `\{c_n\}` không âm và `\ln C`.
+- Ở **SPbPU 2007, bài 4**: bản gốc gọi phần tử đường chéo là `n` và coi đó là biến của đa thức bậc `n`; bản số hóa giữ nguyên phát biểu và thêm ghi chú biến tạm `t` để tránh nhầm lẫn.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).

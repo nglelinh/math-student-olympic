@@ -26,4 +26,4 @@ Cuốn *Задачи студенческих математических ол�
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Các năm 2007–2008 và Phần 2–4 sẽ được bổ sung ở các đợt tiếp theo.
+Mỗi trang đề cần đăng nhập. Phần 1 (2004–2008) đã hoàn tất; Phần 2 (liên trường kỹ thuật Saint Petersburg 2004–2008) và Phần 3–4 sẽ được bổ sung ở các đợt tiếp theo.

@@ -301,7 +301,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-2005/' | relative_url }}">&larr; SPbPU 2005</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-2007/' | relative_url }}">SPbPU 2007 &rarr;</a>
   </div>
 </nav>
 

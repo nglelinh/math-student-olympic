@@ -247,7 +247,7 @@ completing the proof.
     <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-2005/' | relative_url }}">&larr; SPbPU 2005</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/' | relative_url }}">Back to SPbPU Index &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-2007/' | relative_url }}">SPbPU 2007 &rarr;</a>
   </div>
 </nav>
 

@@ -37,3 +37,27 @@ chapters:
     problems: 10
     summary: "10 bài: bất đẳng thức arctan x, chuỗi nghiệm phương trình tan x = x, căn lồng nhau vô hạn, tích phân Gauss–Fourier, phương trình vi phân cấp 1, định thức det(1 + x_i y_j), hằng số Euler–Mascheroni, sai phân bậc hai đối xứng, bổ đề Cantor–Lebesgue qua định lý Arzelà và bất đẳng thức trung bình nhân. Kèm lời giải."
     summary_en: "10 problems: an arctan inequality, series over roots of tan x = x, nested radicals, the Gaussian cosine integral, a first-order ODE, the determinant det(1 + x_i y_j), the Euler–Mascheroni constant, symmetric second difference, the Cantor–Lebesgue lemma via Arzelà's theorem, and a geometric-mean inequality. With solutions."
+  - slug: spbpu-2007
+    url: /tuyen-tap/spbpu-yanovich/spbpu-2007/
+    section: "1.4"
+    year: 2007
+    badge: "Mục 1.4 · SPbPU 2007"
+    badge_en: "Section 1.4 · SPbPU 2007"
+    title: "Olympic Toán sinh viên SPbPU năm 2007"
+    title_en: "SPbPU Student Mathematics Olympiad 2007"
+    title_ru: "Олимпиада 2007 года (СПбГПУ)"
+    problems: 6
+    summary: "6 bài: định lý Fermat dạng yếu, cực trị đối xứng với tổng bằng 1, điều kiện cần và đủ để căn bậc p lồng nhau hội tụ, định thức đa thức và tiêu chuẩn Hadamard, tiêu chuẩn Abel–Dini cho l², bất đẳng thức Hölder cho tích phân. Kèm lời giải."
+    summary_en: "6 problems: a weak form of Fermat's Last Theorem, symmetric extremum with unit sum, convergence criterion for nested p-th roots, a polynomial determinant via Hadamard dominance, Abel–Dini theorem for l², and Hölder's inequality for integrals. With solutions."
+  - slug: spbpu-2008
+    url: /tuyen-tap/spbpu-yanovich/spbpu-2008/
+    section: "1.5"
+    year: 2008
+    badge: "Mục 1.5 · SPbPU 2008"
+    badge_en: "Section 1.5 · SPbPU 2008"
+    title: "Olympic Toán sinh viên SPbPU năm 2008"
+    title_en: "SPbPU Student Mathematics Olympiad 2008"
+    title_ru: "Олимпиада 2008 года (СПбГПУ)"
+    problems: 11
+    summary: "11 bài: tổng chuỗi lũy thừa, tiếp tuyến elip diện tích nhỏ nhất, định thức dịch chuyển, phương trình vi phân ma trận, định lý Rolle cho định thức, PTVP Bernoulli, độ đo Lebesgue, giới hạn thương dãy truy hồi, tích phân Gauss ba lớp và tính tương đương của mọi chuẩn hữu hạn chiều. Kèm lời giải."
+    summary_en: "11 problems: power series sum, minimal-area ellipse tangent triangle, shifted determinant, matrix ODE, determinantal Rolle's theorem, Bernoulli ODE, Lebesgue measure, recurrence ratio limit, 3D Gaussian integral, and equivalence of norms in finite dimensions. With solutions."
