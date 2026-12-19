@@ -134,4 +134,20 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- IMC 2022, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2022 ngày 2.
+## Đợt 14 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2022, ngày 1, 3/8/2022 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 1 năm 2022 chỉ có 4 bài (đánh số từ 1 đến 4), không phải 5 bài như các năm khác; bản số hóa ghi 4 bài.
+- File đề bài và file lời giải đều không có hình.
+- Ở lời giải 1 của bài 3, bản gốc viết “\(f(p) \equiv 0 \bmod 3\)” (và tương tự cho các trường hợp khác) trong khi đề yêu cầu \(f(p)\) theo môđun \(p\); bản tiếng Anh giữ nguyên, vì các kết quả vẫn đúng theo môđun \(p\).
+- Ở lời giải 1 của bài 1, bản gốc viết “AM–GM inequlity”; bản tiếng Anh giữ nguyên.
+- Bài 1, bài 2 và bài 3 mỗi bài có hai lời giải; bài 2 và bài 4 có nhận xét ở cuối. Tất cả được giữ lại.
+
+## Đề xuất đợt tiếp theo
+
+- IMC 2022, ngày 2 (kèm lời giải), sau đó IMC 2021 ngày 1.

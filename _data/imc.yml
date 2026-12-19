@@ -88,3 +88,14 @@ exams:
     problems: 5
     summary: "5 bài: biến đổi hàng và cột của một ma trận 2 × 2, giá trị α sao cho f(ξ) + α = f′(ξ) với mọi hàm trong một lớp hàm, tổng khoảng cách và tổng nghịch đảo khoảng cách trên một cây, thể tích của hai khối lồi trong hình lập phương có hình chiếu rời nhau, mẫu số của tổng 1 + 1/1! + ⋯ + 1/n!. Kèm lời giải."
     summary_en: "5 problems: row and column operations on a 2 × 2 matrix, the value α such that f(ξ) + α = f′(ξ) for every function in a class of functions, sums of distances and of reciprocal distances in a tree, volumes of two convex bodies in a cube with disjoint projections, the denominator of the sum 1 + 1/1! + ⋯ + 1/n!. With solutions."
+  - slug: imc-2022-ngay-1
+    url: /de-thi/imc/imc-2022-ngay-1/
+    year: 2022
+    day: 1
+    badge: "IMC 2022 · Ngày 1 · 3/8/2022"
+    badge_en: "IMC 2022 · Day 1 · 3 August 2022"
+    title: "IMC 2022, ngày thi thứ nhất (3/8/2022)"
+    title_en: "IMC 2022, Day 1 (3 August 2022)"
+    problems: 4
+    summary: "4 bài: tích phân của một hàm dương thỏa mãn f(x)f(1 − x) = 1, các ma trận thực chỉ có giá trị riêng thực thỏa mãn A + Aᵏ = Aᵀ, số cách con bọ chét quay lại điểm 0 sau p − 1 phút theo môđun p, tô màu các bộ ba phân biệt với số màu nằm giữa hai bội của log log n. Kèm lời giải."
+    summary_en: "4 problems: the integral of a positive function with f(x)f(1 − x) = 1, real matrices with only real eigenvalues satisfying A + Aᵏ = Aᵀ, the number of ways a flea returns to 0 after p − 1 minutes modulo p, colouring distinct triples with a number of colours between two multiples of log log n. With solutions."
