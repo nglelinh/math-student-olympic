@@ -10,7 +10,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 |---|---|---|---|
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
-| 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | Chưa làm; các tệp đã tải về được |
+| 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
 
 ## Đợt 6 (đã làm)
 
@@ -72,4 +72,20 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- IMC 2024, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2024 ngày 2.
+## Đợt 10 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2024, ngày 1, 7/8/2024 | 5 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Ở bài 1, gợi ý trong bản gốc nói “transform the RHS”; bản tiếng Anh giữ nguyên, bản tiếng Việt viết “biến đổi vế trái thành một tích” vì phép biến đổi được áp dụng cho phần ảo của vế trái.
+- Ở bài 2, tổng Riemann trong lời giải được viết kèm lưới \(\{1/n, \ldots, n/n\}\); bản số hóa giữ nguyên.
+- Ở cuối lời giải bài 4, bản gốc viết “this description does not depend on \(n\)”; bản số hóa giữ nguyên.
+- Lời giải bài 5 trong bản gốc kết thúc ở câu “It is immediate that there are at least as many pluses as minuses.”; bản số hóa giữ nguyên.
+- Bài 1 có hai lời giải trong bản gốc; cả hai được giữ lại, cùng các gợi ý của bài 1, 2 và 3.
+
+## Đề xuất đợt tiếp theo
+
+- IMC 2024, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2023 ngày 1 và ngày 2.
