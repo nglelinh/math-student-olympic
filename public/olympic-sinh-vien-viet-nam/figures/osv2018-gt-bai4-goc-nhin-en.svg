@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Track Ot with observer C 1 km from the track, runners A and B, and viewing angle θ">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+.ln{stroke:#3a3a3a;stroke-width:3;fill:none;stroke-linecap:round}
+.thin{stroke:#3a3a3a;stroke-width:2.4;fill:none}
+.box{stroke:#8a6d3b;stroke-width:4;fill:none}
+.ang{stroke:#3f8f3f;stroke-width:2;fill:#dcefd4}
+.lbl{font-family:"Times New Roman",Georgia,serif;font-size:26px;font-style:italic;fill:#1a202c}
+.txt{font-family:"Times New Roman",Georgia,serif;font-size:26px;fill:#1a202c}
+</style>
+<rect x="30" y="200" width="580" height="140" class="box"/>
+<line x1="110" y1="40" x2="215" y2="40" class="ln"/>
+<line x1="190" y1="40" x2="190" y2="285" class="ln"/>
+<line x1="150" y1="285" x2="560" y2="285" class="ln"/>
+<polygon points="560,285 540,276 540,294" fill="#3a3a3a"/>
+<line x1="190" y1="40" x2="330" y2="285" class="thin"/>
+<line x1="190" y1="40" x2="510" y2="285" class="thin"/>
+<path d="M190,258 L208,258 L208,285" fill="#dcefd4" stroke="#3f8f3f" stroke-width="2"/>
+<path d="M204,92 A56,56 0 0 1 238,77" class="ang"/>
+<circle cx="190" cy="40" r="8" fill="#111"/>
+<circle cx="190" cy="285" r="8" fill="#111"/>
+<circle cx="330" cy="285" r="8" fill="#f2d31b" stroke="#333" stroke-width="1.5"/>
+<circle cx="510" cy="285" r="8" fill="#e02020" stroke="#333" stroke-width="1.5"/>
+<text x="240" y="36" class="lbl">C</text>
+<text x="112" y="160" class="txt">1<tspan font-style="italic">km</tspan></text>
+<text x="50" y="300" class="txt">Track</text>
+<text x="184" y="322" class="lbl">O</text>
+<text x="322" y="322" class="lbl">A</text>
+<text x="502" y="322" class="lbl">B</text>
+<text x="566" y="322" class="lbl">t</text>
+<text x="262" y="118" class="lbl">θ</text>
+</svg>

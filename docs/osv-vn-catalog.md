@@ -30,7 +30,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
 | 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
 | 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 6) | đã số hóa (đợt OSV VN 6) |
-| 2018 | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 7) | chưa | chưa |
+| 2018 | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 8) | đã số hóa (đợt OSV VN 8) |
 | 2017 | chưa | chưa | chưa | chưa |
 | 2016 | chưa | chưa | chưa | chưa |
 | 2015 | chưa | chưa | chưa | chưa |
@@ -157,3 +157,23 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Bài 5(a) của cả hai bảng: 5 cách nối, đúng bằng số phân hoạch không cắt nhau của 6 điểm. Hình vẽ năm cách này không có trong kỷ yếu, được thêm làm hình bổ sung.
 
 Tiếp theo: Kỷ yếu OSV 2018, Giải tích Bảng A và Bảng B.
+
+**Đề thi chính thức bậc đại học của Kỷ yếu 2018 đã hoàn thành** (Đại số A, B, Giải tích A, B).
+
+## Đợt OSV VN 8 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2018, Giải tích Bảng A | 5 | 2 (hình Bài 4 vẽ lại từ hình trong kỷ yếu, bản VI và bản EN) |
+| OSV 2018, Giải tích Bảng B | 5 | dùng lại 2 hình trên |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Giải tích Bảng A và B, Bài 5: trong kỷ yếu, ví dụ g(x) = arctan x có giới hạn bằng 1 được đặt ngay sau ý 1 mà không ghi là ý 2; hai ví dụ tiếp theo, arctan(x² + x) và 1 − e^(−x), được ghi là "Cách 1" và "Cách 2" nhưng đều cho giới hạn bằng +∞, nên là ví dụ cho ý 3. Trang xếp lại: arctan x là ví dụ của ý 2, hai hàm còn lại là hai cách của ý 3. Các giới hạn đã kiểm tra bằng sympy.
+- Giải tích Bảng A, Bài 3, Cách 2 và Cách 3: hai dòng này trong kỷ yếu ghi kèm tên sinh viên và trường. Trang không đưa các tên này vào.
+- Giải tích Bảng A, Bài 3, Cách 3: kết luận trong kỷ yếu viết max |∫f|; đề bài yêu cầu max ∫f. Hai đại lượng này liên hệ vì max ∫f ≤ max |∫f|, nên kết luận vẫn đúng. Trang giữ cách trình bày của kỷ yếu.
+- Giải tích Bảng B, Bài 2: f'(x) = 2x sin(1/x) − cos(1/x) đúng. Với x_n = 1/(2nπ) thì g(x_n) = −2nπ → −∞, với y_n = 1/((2n+1)π) thì g(y_n) = (2n+1)π → +∞; đã kiểm tra lại.
+- Giải tích Bảng A và B, Bài 1: đẳng thức ở ý 2 và giới hạn bằng 1 ở ý 3 đã kiểm tra lại. Bài 4: tan θ = 3x/(1 + 4x²), lớn nhất khi OA = 1/2 km và OB = 2 km; đã kiểm tra lại.
+- Hình Bài 4 trong kỷ yếu là ảnh; đã vẽ lại bằng SVG theo đúng bố cục.
+
+Tiếp theo: Kỷ yếu OSV 2017, Đại số Bảng A và Bảng B.

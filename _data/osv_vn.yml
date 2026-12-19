@@ -140,3 +140,23 @@ exams:
     problems: 5
     summary: "5 bài: định thức của một ma trận cấp n, mô hình di cư giữa nông thôn và đô thị, hai hệ phương trình có cùng tập nghiệm, giá trị riêng của ma trận dương, nối 6 điểm trên đường tròn bằng các dây cung. Kèm hướng dẫn giải."
     summary_en: "5 problems: determinant of an n by n matrix, a migration model between rural and urban areas, two linear systems with the same solution set, eigenvalues of positive matrices, joining 6 points on a circle by chords. With solutions."
+  - slug: osv-2018-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2018-giai-tich-bang-a/
+    year: 2018
+    badge: "Kỳ thi lần thứ 26 · 2018 · Quảng Bình"
+    badge_en: "26th competition · 2018 · Quảng Bình"
+    title: "OSV 2018, Giải tích Bảng A"
+    title_en: "OSV 2018, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy truy hồi bậc hai và một tổng kiểu chuỗi telescoping, điểm c với f(c) bằng bội của f'(c) nhân một tích phân, chặn trên của tích phân từng phần khi tích phân toàn đoạn bằng 0, góc nhìn lớn nhất từ một quan sát viên đến hai vận động viên, hàm bị chặn trên khi một giới hạn bằng vô cùng. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a quadratic recurrence and a telescoping-type sum, a point c where f(c) equals a multiple of f'(c) times an integral, an upper bound for partial integrals when the integral over the whole interval is 0, the maximal viewing angle from an observer to two runners, a function bounded above when a limit is infinite. With solutions."
+  - slug: osv-2018-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2018-giai-tich-bang-b/
+    year: 2018
+    badge: "Kỳ thi lần thứ 26 · 2018 · Quảng Bình"
+    badge_en: "26th competition · 2018 · Quảng Bình"
+    title: "OSV 2018, Giải tích Bảng B"
+    title_en: "OSV 2018, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy truy hồi bậc hai và một tổng kiểu chuỗi telescoping, đạo hàm của x² sin(1/x) và đạo hàm cấp hai tại 0, điểm c với f(c) bằng bội của một tích phân, góc nhìn lớn nhất từ một quan sát viên đến hai vận động viên, hàm bị chặn trên khi một giới hạn bằng vô cùng. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a quadratic recurrence and a telescoping-type sum, the derivative of x² sin(1/x) and its second derivative at 0, a point c where f(c) equals a multiple of an integral, the maximal viewing angle from an observer to two runners, a function bounded above when a limit is infinite. With solutions."
