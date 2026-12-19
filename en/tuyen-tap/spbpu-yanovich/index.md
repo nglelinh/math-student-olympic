@@ -26,4 +26,4 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
 {% endfor %}
 </div>
 
-Each chapter page requires signing in. The 2007–2008 exams and Parts 2–4 will be added in later batches.
+Each chapter page requires signing in. Part 1 (2004–2008) is now complete; Part 2 (Saint Petersburg technical universities 2004–2008) and Parts 3–4 will be added in later batches.
