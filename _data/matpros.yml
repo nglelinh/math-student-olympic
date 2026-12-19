@@ -145,3 +145,58 @@ articles:
     pages: "146–147"
     summary: "Hồi ức của V. O. Bugaenko về bài toán đa thức giao hoán năm 1977, sự hợp tác với I. N. Bernstein (bút danh I. Yantarov) và bài báo năm 1997 trên Matpros."
     summary_en: "V. O. Bugaenko's recollection of the 1977 commuting polynomials problem, collaboration with I. N. Bernstein (pseudonym I. Yantarov), and the 1997 Matpros paper."
+  - slug: mp36-fomin-leningrad-1
+    url: /tap-chi/matpros/mp36-fomin-leningrad-1/
+    title: "Các bài toán nghiên cứu tại các kỳ Olympic trường chuyên Vật lý – Toán Leningrad. I"
+    title_en: "Research problems at the olympiads of Leningrad physics and mathematics schools. I"
+    title_ru: "Исследовательские задачи на олимпиадах ленинградских физматшкол. I"
+    authors: "D. V. Fomin"
+    issue: 36
+    year: 2026
+    pages: "143–153"
+    summary: "Lịch sử thử nghiệm vòng Grand Prix 1987 tại FMS số 239 và 15 bài toán nghiên cứu nhiều ý (1978, 1987–1989) của FMS số 45, LMO 53 và FMS số 239."
+    summary_en: "History of the 1987 Grand Prix experiment at School No. 239 and 15 multi-part research problems (1978, 1987–1989) from School No. 45, the 53rd LMO, and School No. 239."
+  - slug: mp37-moscow-selection-1
+    url: /tap-chi/matpros/mp37-moscow-selection-1/
+    title: "Các vòng tuyển chọn Moscow cho Olympic toàn Liên Xô và toàn Nga"
+    title_en: "Moscow selection rounds for the All-Union and All-Russian Olympiads"
+    title_ru: "Московские отборочные туры на Всесоюзную и Всероссийскую олимпиады"
+    authors: "A. Ya. Kanel-Belov, A. A. Onoprienko, A. L. Semenov"
+    issue: 37
+    year: 2026
+    pages: "97–118"
+    summary: "Lịch sử các vòng tuyển chọn Moscow và 139 mục đề thi từ các năm 1972, 1974, 1976–1980, 1983 và 1993–1997 (lớp 8–11), kèm 1 hình minh họa SVG và 6 tài liệu tham khảo."
+    summary_en: "History of the Moscow selection rounds and 139 problem entries from 1972, 1974, 1976–1980, 1983, and 1993–1997 (grades 8–11), with 1 inline SVG figure and 6 references."
+  - slug: mp37-fomin-leningrad-2
+    url: /tap-chi/matpros/mp37-fomin-leningrad-2/
+    title: "Các bài toán nghiên cứu tại các kỳ Olympic của các trường chuyên Toán – Lý Leningrad. II"
+    title_en: "Research problems at the olympiads of Leningrad physics and mathematics schools. II"
+    title_ru: "Исследовательские задачи на олимпиадах ленинградских физматшкол. II"
+    authors: "D. V. Fomin"
+    issue: 37
+    year: 2026
+    pages: "119–148"
+    summary: "Lời giải chi tiết 6 bài toán nghiên cứu (1978, 1987): đa thức và phép hợp thành, bắt trộm trên đồ thị cây, dãy ngẫu nhiên, khôi phục bộ số từ tổng bội, tô màu điểm trên mặt phẳng (đỏ và đen), tính lũy thừa tối ưu."
+    summary_en: "Full solutions to 6 research problems (1978, 1987): polynomials and compositions, catching a thief on a tree, random sequences, reconstructing a set from subset sums, red-and-black point coloring in the plane, and optimal exponentiation."
+  - slug: mp38-moscow-selection-2
+    url: /tap-chi/matpros/mp38-moscow-selection-2/
+    title: "Các vòng tuyển chọn Moscow cho Olympic toàn Liên Xô và toàn Nga. Phần 2"
+    title_en: "Moscow selection rounds for the All-Union and All-Russian Olympiads. 2"
+    title_ru: "Московские отборочные туры на Всесоюзную и Всероссийскую олимпиады. 2"
+    authors: "A. Ya. Kanel-Belov, A. A. Onoprienko, A. L. Semenov"
+    issue: 38
+    year: 2027
+    pages: "151–157"
+    summary: "Bổ sung theo thư độc giả A. Kalish: các bài chọn lọc năm 1998–1999 từ tạp chí Kvant và toàn bộ đề vòng tuyển chọn Moscow năm 2000–2001 (43 bài, lớp 9–11)."
+    summary_en: "Follow-up based on a letter from reader A. Kalish: selected 1998–1999 problems from Kvant and full 2000–2001 Moscow selection round sets (43 problems, grades 9–11)."
+  - slug: mp38-gashkov-remark-fomin
+    url: /tap-chi/matpros/mp38-gashkov-remark-fomin/
+    title: "Nhận xét về bài viết của D. V. Fomin «Các bài toán nghiên cứu tại các kỳ Olympic trường chuyên Vật lý – Toán Leningrad. II»"
+    title_en: "Remark on the article by D. V. Fomin \"Research problems at the olympiads of Leningrad physics and mathematics schools. II\""
+    title_ru: "Замечание к статье Д. В. Фомина «Исследовательские задачи на олимпиадах ленинградских физматшкол. II»"
+    authors: "S. B. Gashkov"
+    issue: 38
+    year: 2027
+    pages: "160"
+    summary: "Ghi chú ngắn về đánh giá Brauer cho độ dài nhỏ nhất của dây chuyền cộng tính (tính lũy thừa) và tài liệu tham khảo (Knuth, Gashkov, Valsky)."
+    summary_en: "A brief note on Brauer's bound for the minimum length of addition chains (computing powers) and references (Knuth, Gashkov, Valsky)."
