@@ -61,3 +61,27 @@ chapters:
     problems: 11
     summary: "11 bài: tổng chuỗi lũy thừa, tiếp tuyến elip diện tích nhỏ nhất, định thức dịch chuyển, phương trình vi phân ma trận, định lý Rolle cho định thức, PTVP Bernoulli, độ đo Lebesgue, giới hạn thương dãy truy hồi, tích phân Gauss ba lớp và tính tương đương của mọi chuẩn hữu hạn chiều. Kèm lời giải."
     summary_en: "11 problems: power series sum, minimal-area ellipse tangent triangle, shifted determinant, matrix ODE, determinantal Rolle's theorem, Bernoulli ODE, Lebesgue measure, recurrence ratio limit, 3D Gaussian integral, and equivalence of norms in finite dimensions. With solutions."
+  - slug: spbpu-tech-2004
+    url: /tuyen-tap/spbpu-yanovich/spbpu-tech-2004/
+    section: "2.1"
+    year: 2004
+    badge: "Mục 2.1 · Liên trường KT 2004"
+    badge_en: "Section 2.1 · SPb Tech 2004"
+    title: "Olympic Toán sinh viên các trường kỹ thuật Saint Petersburg năm 2004"
+    title_en: "Saint Petersburg Technical Universities Student Olympiad 2004"
+    title_ru: "Олимпиада среди студентов технических вузов Санкт-Петербурга, 2004"
+    problems: 12
+    summary: "12 bài: giới hạn L'Hôpital, bất đẳng thức phức, tiệm cận hàm ngược, tính liên tục, xác suất hình học, tích phân suy rộng, phương trình tích phân, giá trị riêng ma trận dương đối xứng, biến phân và định lý Laguerre–Rolle. Kèm lời giải."
+    summary_en: "12 problems: L'Hôpital limit, complex inequality, inverse-function asymptotes, continuity, geometric probability, improper integral, integral equation, eigenvalues of positive symmetric matrices, variational problem, and Laguerre–Rolle theorem. With solutions."
+  - slug: spbpu-tech-2005
+    url: /tuyen-tap/spbpu-yanovich/spbpu-tech-2005/
+    section: "2.2"
+    year: 2005
+    badge: "Mục 2.2 · Liên trường KT 2005"
+    badge_en: "Section 2.2 · SPb Tech 2005"
+    title: "Olympic Toán sinh viên các trường kỹ thuật Saint Petersburg năm 2005"
+    title_en: "Saint Petersburg Technical Universities Student Olympiad 2005"
+    title_ru: "Олимпиада среди студентов технических вузов Санкт-Петербурга, 2005"
+    problems: 12
+    summary: "12 bài (1 hình SVG): hàm liên tục nhận giá trị vô tỷ, định lý Viète, trị riêng ma trận chẵn, xếp hình tròn trong tam giác đều, phương trình tích phân, tích phân truy hồi, bất đẳng thức lồi, chuỗi kép, định thức dịch chuyển, PTVP cấp 2, phương trình hàm và vết tích hai ma trận xác định dương. Kèm lời giải."
+    summary_en: "12 problems (1 SVG figure): continuous irrational-valued function, Vieta's formulas, eigenvalues of even integer matrices, circle packing in an equilateral triangle, integral equation, recursive integral, convexity inequality, double series, shifted determinant, second-order ODE, functional equation, and trace of a product of positive-definite matrices. With solutions."

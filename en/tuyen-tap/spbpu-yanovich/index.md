@@ -26,4 +26,4 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
 {% endfor %}
 </div>
 
-Each chapter page requires signing in. Part 1 (2004–2008) is now complete; Part 2 (Saint Petersburg technical universities 2004–2008) and Parts 3–4 will be added in later batches.
+Each chapter page requires signing in. 7 exams (67 problems with solutions) are now digitized: all of Part 1 (2004–2008, 43 problems) and the first 2 exams of Part 2 (Saint Petersburg technical universities 2004–2005, 24 problems). The remaining exams of Part 2 (2006–2008) and Parts 3–4 will be added in later batches.

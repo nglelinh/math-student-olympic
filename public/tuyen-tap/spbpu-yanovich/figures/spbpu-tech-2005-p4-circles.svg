@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240.2 212.3" width="240" height="212" role="img" aria-label="Equal circles packed inside an equilateral triangle">
+  <polygon points="16.00,196.32 224.21,196.32 120.11,16.00" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="54.11" cy="174.32" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="98.11" cy="174.32" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="142.11" cy="174.32" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="186.11" cy="174.32" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="76.11" cy="136.21" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="120.11" cy="136.21" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="164.11" cy="136.21" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="98.11" cy="98.11" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="142.11" cy="98.11" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+  <circle cx="120.11" cy="60.00" r="22.00" fill="#eaf2fb" stroke="#1d4ed8" stroke-width="1.6"/>
+</svg>

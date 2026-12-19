@@ -42,8 +42,21 @@ Ghi chú đối chiếu:
 - Ở **SPbPU 2007, bài 3**: bản PDF gốc in thiếu chữ `c` trong `Пусть n - неотрицательная последовательность` và thiếu `C` ở cuối `rac{1}{p^n} \ln c_n \le \ln`; bản số hóa khôi phục đầy đủ thành dãy `\{c_n\}` không âm và `\ln C`.
 - Ở **SPbPU 2007, bài 4**: bản gốc gọi phần tử đường chéo là `n` và coi đó là biến của đa thức bậc `n`; bản số hóa giữ nguyên phát biểu và thêm ghi chú biến tạm `t` để tránh nhầm lẫn.
 
+## Đợt 3 (đã làm)
+
+| Phần | Số bài | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| Liên trường KT 2004 (Mục 2.1) | 12 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-tech-2004/` |
+| Liên trường KT 2005 (Mục 2.2) | 12 | 1 (`spbpu-tech-2005-p4-circles.svg`) | `/tuyen-tap/spbpu-yanovich/spbpu-tech-2005/` |
+
+Tổng lũy kế đến hết Đợt 3: 7 đề (67 bài kèm lời giải, song ngữ Việt–Anh) và 1 hình vector SVG.
+
+Ghi chú đối chiếu:
+
+- Ở **Liên trường KT 2005, bài 5** (`∫₀¹ φ(ax) da = n φ(x)`): đổi biến `t = ax` thu được `∫₀ˣ φ(t) dt = n x φ(x)`, lấy đạo hàm hai vế cho `n x φ'(x) = (1 - n) φ(x)`, nên nghiệm đúng (với `n > 0`) là `φ(x) = C |x|^{(1-n)/n}`. Bản PDF gốc bị in nhầm thành `C exp((1-n)/(2n) x^2)` (giải nhầm phương trình `n φ' = (1-n) x φ`); bản số hóa tiếng Việt và tiếng Anh đã hiệu đính lời giải đúng và kèm chú thích.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 3: Phần 2 sách Yanovich (Olympic liên trường kỹ thuật Saint Petersburg 2004–2008).
+- Đợt 4: Phần 2 sách Yanovich (liên trường kỹ thuật Saint Petersburg 2006–2008, Mục 2.3–2.5).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).

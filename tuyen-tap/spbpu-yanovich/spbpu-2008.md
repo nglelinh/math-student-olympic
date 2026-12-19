@@ -347,7 +347,7 @@ Bất đẳng thức cũng đúng hiển nhiên khi $$x = 0$$. Đặt $$c_1 = A$
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-2007/' | relative_url }}">&larr; SPbPU 2007</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2004/' | relative_url }}">Liên trường KT 2004 &rarr;</a>
   </div>
 </nav>
 
