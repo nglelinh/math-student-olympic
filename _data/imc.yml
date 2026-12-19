@@ -22,3 +22,14 @@ exams:
     problems: 5
     summary: "5 bài: phương trình hàm với đạo hàm của hàm hợp, diện tích hợp các đoạn thẳng nối hai đường thẳng, tổng trị tuyệt đối các giá trị riêng của một ma trận đối xứng, bất đẳng thức cho một dãy truy hồi, tô màu bàn cờ cho một tập hữu hạn điểm. Kèm lời giải."
     summary_en: "5 problems: a functional equation involving the derivative of a composition, the area of a union of segments joining two lines, the sum of absolute eigenvalues of a symmetric matrix, an inequality for a recursive sequence, chessboard colouring for a finite set of points. With solutions."
+  - slug: imc-2025-ngay-1
+    url: /de-thi/imc/imc-2025-ngay-1/
+    year: 2025
+    day: 1
+    badge: "IMC 2025 · Ngày 1 · 30/7/2025"
+    badge_en: "IMC 2025 · Day 1 · 30 July 2025"
+    title: "IMC 2025, ngày thi thứ nhất (30/7/2025)"
+    title_en: "IMC 2025, Day 1 (30 July 2025)"
+    problems: 5
+    summary: "5 bài: hợp các tiếp tuyến của đồ thị một đa thức, bất đẳng thức tích phân cho đạo hàm cấp hai, xác suất hai ma trận hạng 1 đối xứng giao hoán, phương trình phần nguyên với căn bậc a, cấp của ánh xạ và của hoán vị. Kèm lời giải."
+    summary_en: "5 problems: the union of tangent lines to the graph of a polynomial, an integral inequality for the second derivative, the probability that two symmetric rank-1 matrices commute, a floor equation with an a-th root, orders of maps and of permutations. With solutions."

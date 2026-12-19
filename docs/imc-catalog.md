@@ -9,8 +9,8 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | Năm | Đề | Lời giải | Trạng thái |
 |---|---|---|---|
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
-| 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | Chưa làm; các tệp đã tải về được |
-| 2024 trở về trước | có trên trang lưu trữ | có | Chưa khảo sát chi tiết |
+| 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
+| 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | Chưa làm; các tệp đã tải về được |
 
 ## Đợt 6 (đã làm)
 
@@ -43,4 +43,18 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- IMC 2025, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2025 ngày 2.
+## Đợt 8 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2025, ngày 1, 30/7/2025 | 5 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Ở bài 4, công thức (1) được đọc lại từ ảnh trang đề: \(\left\lfloor \sqrt[a]{b^a + x \cdot b^{a-1}} \right\rfloor = b^a + \lfloor x/a \rfloor\).
+- Ở bài 2, bản PDF viết sai chính tả “continously”, “differentable”, “Caucy”; bản tiếng Anh ở đây viết đúng chính tả.
+- Lời giải bài 5 trong bản gốc kết thúc bằng \(\operatorname{ord}(\tau) \leqslant f(n)/2 + n < f(n)\); bản số hóa giữ nguyên.
+
+## Đề xuất đợt tiếp theo
+
+- IMC 2025, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2024 ngày 1 và ngày 2.
