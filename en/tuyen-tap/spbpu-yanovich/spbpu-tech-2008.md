@@ -262,7 +262,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-tech-2007/' | relative_url }}">&larr; SPb Tech 2007</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/' | relative_url }}">Back to SPbPU Index &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-formulas/' | relative_url }}">Part 3 · Formulas &amp; Theorems &rarr;</a>
   </div>
 </nav>
 

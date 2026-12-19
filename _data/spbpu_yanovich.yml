@@ -121,3 +121,15 @@ chapters:
     problems: 12
     summary: "12 bài (1 hình SVG): định thức nhân 2008^{i-k}, tích phân đối xứng, tổng chuỗi x^{4n}/(4n)!, quỹ tích tâm đường tròn tiếp xúc, đồ thị nghiệm PTVP cấp 2, PTVP không giải theo đạo hàm, chia hết đa thức, định lý Gauss–Lucas, điền đường chéo ma trận khả nghịch, tích phân hai lớp logarit, chuỗi điều hòa có tham số và bất đẳng thức hai phép chiếu phản giao hoán. Kèm lời giải."
     summary_en: "12 problems (1 SVG figure): determinant scaling by 2008^{i-k}, symmetric integral, series for x^{4n}/(4n)!, locus of circle centers, ODE solution graphs, Clairaut-type ODE, polynomial divisibility, Gauss–Lucas theorem, invertible diagonal completion, double logarithmic integral, parameterized harmonic series, and anticommuting Hermitian projections. With solutions."
+  - slug: spbpu-formulas
+    url: /tuyen-tap/spbpu-yanovich/spbpu-formulas/
+    section: "3"
+    year: 2009
+    badge: "Phần 3 · Công thức & định lý"
+    badge_en: "Part 3 · Formulas & Theorems"
+    title: "Một số công thức và định lý đặc biệt"
+    title_en: "Selected Formulas and Theorems"
+    title_ru: "Некоторые специальные формулы и теоремы"
+    problems: 0
+    summary: "Cẩm nang 37 công thức và định lý cổ điển: Giới hạn (Stolz–Cesàro, Seidel, Toeplitz–Schur), Bất đẳng thức (Hölder, Minkowski, Jensen, Hardy, Carleman, Hadamard, Bernstein), Chuỗi (Kummer, Gauss, Abel–Dini, Tauber–Frobenius) và Các định lý khác (Frullani, Stirling, Gauss–Lucas, Weyl, Courant–Fischer)."
+    summary_en: "Handbook of 37 classical formulas and theorems: Limits (Stolz–Cesàro, Seidel, Toeplitz–Schur), Inequalities (Hölder, Minkowski, Jensen, Hardy, Carleman, Hadamard, Bernstein), Series (Kummer, Gauss, Abel–Dini, Tauber–Frobenius), and Miscellaneous (Frullani, Stirling, Gauss–Lucas, Weyl, Courant–Fischer)."

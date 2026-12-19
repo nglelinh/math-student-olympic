@@ -19,11 +19,11 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
     <div class="thtt-issue-card-body">
       <span class="thtt-issue-badge">{{ a.badge_en }}</span>
       <h3 class="thtt-issue-card-title">{{ a.title_en }}</h3>
-      <p class="thtt-issue-card-meta">{{ a.problems }} problems, with solutions</p>
+      <p class="thtt-issue-card-meta">{% if a.problems > 0 %}{{ a.problems }} problems, with solutions{% else %}Reference handbook{% endif %}</p>
       <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ a.summary_en }}</p>
     </div>
   </a>
 {% endfor %}
 </div>
 
-Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are now digitized: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). Parts 3–4 and the KFU Kazan collection will be added in later batches.
+Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are now digitized: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). Part 3 (handbook of 37 formulas and theorems) is now complete. Part 4 (self-study problems) and the KFU Kazan collection will follow.
