@@ -64,7 +64,7 @@ $$
 (ii) Prove that there is a positive constant $$c$$ such that for every $$x \in [1, \infty)$$ we have
 
 $$
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| \leqslant \frac{c}{x}.
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert \leqslant \frac{c}{x}.
 $$
 </div>
 
@@ -89,7 +89,7 @@ $$
 <details markdown="1">
 <summary>Problem 1</summary>
 
-The “only if” part is obvious. Now suppose that $$\lim_{n \to \infty} (x_{n+1} - x_n) = 0$$ and the sequence $$\{x_n\}$$ does not converge. Then there are two cluster points $$K < L$$. There must be points from the interval $$(K, L)$$ in the sequence. There is an $$x \in (K, L)$$ such that $$f(x) \neq x$$. Put $$\varepsilon = \frac{|f(x) - x|}{2} > 0$$. Then from the continuity of the function $$f$$ we get that for some $$\delta > 0$$ for all $$y \in (x - \delta, x + \delta)$$ it is $$|f(y) - y| > \varepsilon$$. On the other hand for $$n$$ large enough it is $$|x_{n+1} - x_n| < 2\delta$$ and $$|f(x_n) - x_n| = |x_{n+1} - x_n| < \varepsilon$$. So the sequence cannot come into the interval $$(x - \delta, x + \delta)$$, but also cannot jump over this interval. Then all cluster points have to be at most $$x - \delta$$ (a contradiction with $$L$$ being a cluster point), or at least $$x + \delta$$ (a contradiction with $$K$$ being a cluster point).
+The “only if” part is obvious. Now suppose that $$\lim_{n \to \infty} (x_{n+1} - x_n) = 0$$ and the sequence $$\{x_n\}$$ does not converge. Then there are two cluster points $$K < L$$. There must be points from the interval $$(K, L)$$ in the sequence. There is an $$x \in (K, L)$$ such that $$f(x) \neq x$$. Put $$\varepsilon = \frac{\vert f(x) - x\vert}{2} > 0$$. Then from the continuity of the function $$f$$ we get that for some $$\delta > 0$$ for all $$y \in (x - \delta, x + \delta)$$ it is $$\vert f(y) - y\vert > \varepsilon$$. On the other hand for $$n$$ large enough it is $$\vert x_{n+1} - x_n\vert < 2\delta$$ and $$\vert f(x_n) - x_n\vert = \vert x_{n+1} - x_n\vert < \varepsilon$$. So the sequence cannot come into the interval $$(x - \delta, x + \delta)$$, but also cannot jump over this interval. Then all cluster points have to be at most $$x - \delta$$ (a contradiction with $$L$$ being a cluster point), or at least $$x + \delta$$ (a contradiction with $$K$$ being a cluster point).
 </details>
 
 <details markdown="1">
@@ -180,7 +180,7 @@ $$
 \operatorname{area} E_\varepsilon = \pi \frac{(1 + \varepsilon)^2}{\sqrt{2(1 + \varepsilon)^2 - 1}} > \pi = \operatorname{area} D.
 $$
 
-In view of the hypotheses, $$E_\varepsilon \setminus B \neq \varnothing$$ for every $$\varepsilon > 0$$. Let $$S = \{(x, y) \in \mathbb{R}^2 : |x| > |y|\}$$. From $$E_\varepsilon \setminus S \subset D \subset B$$ it follows that $$E_\varepsilon \setminus B \subset S$$. Taking $$\varepsilon < \delta$$ we get that
+In view of the hypotheses, $$E_\varepsilon \setminus B \neq \varnothing$$ for every $$\varepsilon > 0$$. Let $$S = \{(x, y) \in \mathbb{R}^2 : \vert x\vert > \vert y\vert\}$$. From $$E_\varepsilon \setminus S \subset D \subset B$$ it follows that $$E_\varepsilon \setminus B \subset S$$. Taking $$\varepsilon < \delta$$ we get that
 
 $$
 \varnothing \neq E_\varepsilon \setminus B \subset E_\varepsilon \cap S \subset D_{1+\varepsilon} \cap S \subset B
@@ -206,8 +206,8 @@ The convergence holds since $$h \sum_{n=1}^{\infty} f(nh)$$ is a Riemann sum of 
 
 $$
 \begin{aligned}
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| &= \left| \sum_{n=1}^{\infty} \left( hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right) - \int_0^{\frac{h}{2}} f(t) \, dt \right| \\
-&\leqslant \sum_{n=1}^{\infty} \left| hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right| + \int_0^{\frac{h}{2}} f(t) \, dt.
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert &= \left\vert \sum_{n=1}^{\infty} \left( hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right) - \int_0^{\frac{h}{2}} f(t) \, dt \right\vert \\
+&\leqslant \sum_{n=1}^{\infty} \left\vert hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right\vert + \int_0^{\frac{h}{2}} f(t) \, dt.
 \end{aligned}
 \tag{1}
 $$
@@ -227,7 +227,7 @@ $$
 From (1), (2) and (3) we get
 
 $$
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| \leqslant \sum_{n=1}^{\infty} h^2 \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} |f''(t)| \, dt + O(h^2) = h^2 \int_{\frac{h}{2}}^{\infty} |f''(t)| \, dt + O(h^2) = O(h^2) = O(x^{-1}).
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert \leqslant \sum_{n=1}^{\infty} h^2 \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} \vert f''(t)\vert \, dt + O(h^2) = h^2 \int_{\frac{h}{2}}^{\infty} \vert f''(t)\vert \, dt + O(h^2) = O(h^2) = O(x^{-1}).
 $$
 </details>
 

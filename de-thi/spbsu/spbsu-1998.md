@@ -154,7 +154,7 @@ $$
 trong đó
 
 $$
-D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle|\ \begin{array}{c} a_1 \geqslant a_2 \geqslant \dots \geqslant a_n \geqslant 0, \\ b_1 \geqslant b_2 \geqslant \dots \geqslant b_n \geqslant 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
+D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle\vert\ \begin{array}{c} a_1 \geqslant a_2 \geqslant \dots \geqslant a_n \geqslant 0, \\ b_1 \geqslant b_2 \geqslant \dots \geqslant b_n \geqslant 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
 $$
 
 ($$\lambda_{2n-1}$$ là độ đo Lebesgue trên siêu phẳng).
@@ -184,7 +184,7 @@ b) Có đúng là giá trị nhỏ nhất của $$I(p)$$ đạt được tại $
 **Bài 15.** Cho
 
 $$
-I(x) = \int_{-\infty}^{+\infty} \frac{e^{i(xt + \sqrt{|t|})}}{t + i}\, dt.
+I(x) = \int_{-\infty}^{+\infty} \frac{e^{i(xt + \sqrt{\vert t\vert})}}{t + i}\, dt.
 $$
 
 Chứng minh rằng:
@@ -198,7 +198,7 @@ b) $$I(x) = \operatorname{const} + \sqrt{\pi x}\, e^{\frac{i}{4}\left(\frac{1}{x
 **Bài 16.** Cho $$j_1, j_2, \dots, j_n$$ là một hoán vị của các số $$1, 2, \dots, n$$. Kiểm tra rằng
 
 $$
-\int_{-\pi}^{\pi} \left|\sum_{k=1}^{n} j_k e^{ikt}\right| dt \leqslant \operatorname{const}\, n^{3/2}.
+\int_{-\pi}^{\pi} \left\vert\sum_{k=1}^{n} j_k e^{ikt}\right\vert dt \leqslant \operatorname{const}\, n^{3/2}.
 $$
 
 Có thể cải thiện đánh giá này về bậc khi $$n \to +\infty$$ hay không?
@@ -207,7 +207,7 @@ Có thể cải thiện đánh giá này về bậc khi $$n \to +\infty$$ hay kh
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 17.** Cho $$I(a, b) = \int_0^1 e^{i(ax^2 + bx)}\, dx$$ ($$a, b \in \mathbb{R}$$). Hãy mô tả tốc độ hội tụ về không của tích phân này khi $$|a| + |b| \to +\infty$$.
+**Bài 17.** Cho $$I(a, b) = \int_0^1 e^{i(ax^2 + bx)}\, dx$$ ($$a, b \in \mathbb{R}$$). Hãy mô tả tốc độ hội tụ về không của tích phân này khi $$\vert a\vert + \vert b\vert \to +\infty$$.
 </div>
 
 <div class="textbook-statement" markdown="1">

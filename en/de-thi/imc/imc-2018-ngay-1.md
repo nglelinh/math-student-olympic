@@ -220,7 +220,7 @@ It is easy to verify that all functions of the form (4) satisfy equation (2).
 
 *Proposed by Ander Lamaison Vidarte, Berlin Mathematical School, Berlin.*
 
-**Solution.** Place the polygon in the complex plane counterclockwise, so that $$P_2 - P_1$$ is a positive real number. Let $$a_i = |P_{i+2} - P_{i+1}|$$, which is an integer, and define the polynomial $$f(x) = a_{pq-1} x^{pq-1} + \cdots + a_1 x + a_0$$. Let $$\omega = e^{\frac{2\pi i}{pq}}$$; then $$P_{i+1} - P_i = a_{i-1} \omega^{i-1}$$, so $$f(\omega) = 0$$.
+**Solution.** Place the polygon in the complex plane counterclockwise, so that $$P_2 - P_1$$ is a positive real number. Let $$a_i = \vert P_{i+2} - P_{i+1}\vert$$, which is an integer, and define the polynomial $$f(x) = a_{pq-1} x^{pq-1} + \cdots + a_1 x + a_0$$. Let $$\omega = e^{\frac{2\pi i}{pq}}$$; then $$P_{i+1} - P_i = a_{i-1} \omega^{i-1}$$, so $$f(\omega) = 0$$.
 
 The minimal polynomial of $$\omega$$ over $$\mathbb{Q}[x]$$ is the cyclotomic polynomial
 

@@ -31,7 +31,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 | 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
 | 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 6) | đã số hóa (đợt OSV VN 6) |
 | 2018 | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 8) | đã số hóa (đợt OSV VN 8) |
-| 2017 | chưa | chưa | chưa | chưa |
+| 2017 | đã số hóa (đợt OSV VN 9) | đã số hóa (đợt OSV VN 9) | chưa | chưa |
 | 2016 | chưa | chưa | chưa | chưa |
 | 2015 | chưa | chưa | chưa | chưa |
 | 2014 | chưa | chưa | chưa | chưa |
@@ -177,3 +177,20 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Hình Bài 4 trong kỷ yếu là ảnh; đã vẽ lại bằng SVG theo đúng bố cục.
 
 Tiếp theo: Kỷ yếu OSV 2017, Đại số Bảng A và Bảng B.
+
+## Đợt OSV VN 9 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2017, Đại số Bảng A | 4 | 4 (sơ đồ giao thông Bài 2 và vườn cây Bài 3, vẽ lại từ hình trong kỷ yếu, mỗi hình có bản VI và bản EN) |
+| OSV 2017, Đại số Bảng B | 4 | dùng lại 2 hình vườn cây (VI và EN) |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Đại số Bảng A và B, Bài 3(c): kỷ yếu kết luận \(2\binom{19}{4} + \binom{17}{5} = 13940\). Ở trường hợp hai cây đánh dấu không bị chặt, 5 chỉ số nằm trong \(\{1, \ldots, 28\}\) và phép đổi biến trừ 0, 2, 4, 6, 8 cho cận trên \(28 - 8 = 20\), nên số bộ là \(\binom{20}{5} = 15504\). Đáp số đúng là \(7752 + 15504 = 23256\), khớp với đếm vét cạn. Ở trường hợp thứ nhất, điều kiện in \(c - a > 2\); phép đổi biến dùng các hiệu liên tiếp nên điều kiện đúng là \(c - b > 2\). Trang ghi đáp số đã sửa kèm ghi chú.
+- Đại số Bảng A, Bài 4, Cách 2, trường hợp 3: kỷ yếu viết "tồn tại \(c < x_2\) để \(P(x) = 0\)"; trang viết "tồn tại nghiệm \(c \leqslant x_1\)" và ghi chú.
+- Đại số Bảng B, Bài 4, Cách 2: hệ thức in \((1 - r/n)R(x) = (x - b)R'(x)\); từ \(nP = (x - b)P'\) hệ thức đúng là \((n - r)R = (x - b)R'\). Kết luận \(r = n\) không đổi. Trang dùng hệ thức đúng và ghi chú.
+- Đại số Bảng B, Bài 4, Cách 3: trong tổng (\(**\)), mẫu số in \(x - \alpha_k\), đúng là \(x - \alpha_i\); dòng giới hạn in "= 0 = m2", ý đúng là giới hạn bằng \(m_2\). Trang đã sửa và ghi chú.
+- Bài 1 (A và B), Bài 2 Bảng A, Bài 2 Bảng B: các kết quả \(x_n = 2^{n+1} - 1\), lưu lượng xe và các trường hợp theo \(m\) đã kiểm tra lại bằng sympy, đúng.
+
+Tiếp theo: Kỷ yếu OSV 2017, Giải tích Bảng A và Bảng B.

@@ -23,7 +23,7 @@ permalink: /de-thi/imc/imc-2004-ngay-1/
 ## Đề thi
 
 <div class="textbook-statement" markdown="1">
-**Bài 1.** Cho $$S$$ là một tập vô hạn các số thực sao cho $$|s_1 + s_2 + \cdots + s_k| < 1$$ với mọi tập con hữu hạn $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Chứng minh rằng $$S$$ đếm được. *[20 điểm]*
+**Bài 1.** Cho $$S$$ là một tập vô hạn các số thực sao cho $$\vert s_1 + s_2 + \cdots + s_k\vert < 1$$ với mọi tập con hữu hạn $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Chứng minh rằng $$S$$ đếm được. *[20 điểm]*
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -54,7 +54,7 @@ b) Gọi $$l_n$$ là độ dài của $$S_n$$. Tính $$\lim_{n \to \infty} l_n$$
 **Bài 5.** Cho $$X$$ là một tập gồm $$\binom{2k - 4}{k - 2} + 1$$ số thực, $$k \ge 2$$. Chứng minh rằng tồn tại một dãy đơn điệu $$\{x_i\}_{i=1}^k \subseteq X$$ sao cho
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1|
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert
 $$
 
 với mọi $$i = 2, \ldots, k - 1$$. *[20 điểm]*
@@ -83,7 +83,7 @@ $$
 <details markdown="1">
 <summary>Bài 1</summary>
 
-**Lời giải.** Đặt $$S_n = S \cap \left(\frac{1}{n}, \infty\right)$$ với mỗi số nguyên $$n > 0$$. Từ bất đẳng thức giả thiết ta suy ra $$|S_n| < n$$. Tương tự, nếu đặt $$S_{-n} = S \cap \left(-\infty, -\frac{1}{n}\right)$$ thì $$|S_{-n}| < n$$. Mọi phần tử khác không $$x \in S$$ đều thuộc một tập $$S_n$$ hoặc $$S_{-n}$$ nào đó, vì tồn tại $$n$$ sao cho $$x > \frac{1}{n}$$ hoặc $$x < -\frac{1}{n}$$. Do đó $$S \subset \{0\} \cup \bigcup_{n \in \mathbb{N}} (S_n \cup S_{-n})$$, tức $$S$$ là hợp đếm được của các tập hữu hạn, nên $$S$$ đếm được.
+**Lời giải.** Đặt $$S_n = S \cap \left(\frac{1}{n}, \infty\right)$$ với mỗi số nguyên $$n > 0$$. Từ bất đẳng thức giả thiết ta suy ra $$\vert S_n\vert < n$$. Tương tự, nếu đặt $$S_{-n} = S \cap \left(-\infty, -\frac{1}{n}\right)$$ thì $$\vert S_{-n}\vert < n$$. Mọi phần tử khác không $$x \in S$$ đều thuộc một tập $$S_n$$ hoặc $$S_{-n}$$ nào đó, vì tồn tại $$n$$ sao cho $$x > \frac{1}{n}$$ hoặc $$x < -\frac{1}{n}$$. Do đó $$S \subset \{0\} \cup \bigcup_{n \in \mathbb{N}} (S_n \cup S_{-n})$$, tức $$S$$ là hợp đếm được của các tập hữu hạn, nên $$S$$ đếm được.
 </details>
 
 <details markdown="1">
@@ -157,19 +157,19 @@ $$
 f(X) = \begin{cases} -1, & \text{nếu } X \text{ màu trắng}, \\ 1, & \text{nếu } X \text{ màu đen}. \end{cases}
 $$
 
-Điều kiện bài toán trở thành $$\sum_{X \in S} f(X) = 0$$ với mọi mặt cầu $$S$$ đi qua ít nhất 4 điểm của $$M$$. Với 3 điểm bất kỳ $$A, B, C$$ thuộc $$M$$, ký hiệu $$\mathcal{S}(A, B, C)$$ là tập các mặt cầu đi qua $$A, B, C$$ và ít nhất một điểm khác của $$M$$, và $$|\mathcal{S}(A, B, C)|$$ là số mặt cầu đó. Đặt $$\Sigma = \sum_{X \in M} f(X)$$.
+Điều kiện bài toán trở thành $$\sum_{X \in S} f(X) = 0$$ với mọi mặt cầu $$S$$ đi qua ít nhất 4 điểm của $$M$$. Với 3 điểm bất kỳ $$A, B, C$$ thuộc $$M$$, ký hiệu $$\mathcal{S}(A, B, C)$$ là tập các mặt cầu đi qua $$A, B, C$$ và ít nhất một điểm khác của $$M$$, và $$\vert\mathcal{S}(A, B, C)\vert$$ là số mặt cầu đó. Đặt $$\Sigma = \sum_{X \in M} f(X)$$.
 
 Ta có
 
 $$
-0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (|\mathcal{S}(A, B, C)| - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
+0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (\vert\mathcal{S}(A, B, C)\vert - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
 $$
 
-vì các giá trị tại $$A, B, C$$ xuất hiện đúng $$|\mathcal{S}(A, B, C)|$$ lần còn các điểm khác xuất hiện đúng một lần.
+vì các giá trị tại $$A, B, C$$ xuất hiện đúng $$\vert\mathcal{S}(A, B, C)\vert$$ lần còn các điểm khác xuất hiện đúng một lần.
 
-Nếu tồn tại 3 điểm $$A, B, C$$ sao cho $$|\mathcal{S}(A, B, C)| = 1$$ thì bài toán được chứng minh.
+Nếu tồn tại 3 điểm $$A, B, C$$ sao cho $$\vert\mathcal{S}(A, B, C)\vert = 1$$ thì bài toán được chứng minh.
 
-Nếu $$|\mathcal{S}(A, B, C)| > 1$$ với mọi bộ ba điểm phân biệt $$A, B, C \in M$$, trước hết ta chứng minh $$\Sigma = 0$$.
+Nếu $$\vert\mathcal{S}(A, B, C)\vert > 1$$ với mọi bộ ba điểm phân biệt $$A, B, C \in M$$, trước hết ta chứng minh $$\Sigma = 0$$.
 
 Giả sử $$\Sigma > 0$$. Từ (1) suy ra $$f(A) + f(B) + f(C) < 0$$; lấy tổng theo tất cả $$\binom{n}{3}$$ cách chọn bộ ba $$(A, B, C)$$, ta thu được $$\binom{n-1}{2} \Sigma < 0$$, tức $$\Sigma < 0$$ (mâu thuẫn). Lập luận tương tự khi giả sử $$\Sigma < 0$$.
 
@@ -195,13 +195,13 @@ suy ra ngay $$f(A) = f(B) = f(C) = f(D) = 0$$, mâu thuẫn với định nghĩa
 **Bổ đề.** Cho $$k, l \ge 2$$ và $$X$$ là một tập gồm $$\binom{k + l - 4}{k - 2} + 1$$ số thực. Khi đó hoặc $$X$$ chứa một dãy tăng $$\{x_i\}_{i=1}^k \subseteq X$$ độ dài $$k$$ thỏa mãn
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, k - 1,
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, k - 1,
 $$
 
 hoặc $$X$$ chứa một dãy giảm $$\{x_i\}_{i=1}^l \subseteq X$$ độ dài $$l$$ thỏa mãn
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, l - 1.
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, l - 1.
 $$
 
 *Chứng minh bổ đề.* Ta dùng quy nạp theo $$k + l$$. Với $$k = 2$$ hoặc $$l = 2$$, bổ đề hiển nhiên đúng.
@@ -215,12 +215,12 @@ $$
 Vì $$\binom{k + l - 4}{k - 2} = \binom{k + (l - 1) - 4}{k - 2} + \binom{(k - 1) + l - 4}{(k - 1) - 2}$$, ta suy ra hoặc
 
 $$
-|X_m| \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{hoặc} \qquad |X_M| \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
+\vert X_m\vert \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{hoặc} \qquad \vert X_M\vert \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
 $$
 
 Trong trường hợp thứ nhất, áp dụng giả thiết quy nạp cho $$X_m$$: hoặc ta được một dãy giảm độ dài $$l$$ thỏa mãn yêu cầu (hoàn tất bước quy nạp), hoặc ta được một dãy tăng $$\{x_i\}_{i=1}^{k-1} \subseteq X_m$$ độ dài $$k - 1$$. Khi đó dãy $$\{x_1, x_2, \ldots, x_{k-1}, M\} \subseteq X$$ có độ dài $$k$$ và thỏa mãn tất cả các tính chất yêu cầu.
 
-Trong trường hợp $$|X_M| \ge \binom{k + (l - 1) - 4}{k - 2} + 1$$, bước quy nạp được thực hiện hoàn toàn tương tự. Bổ đề được chứng minh.
+Trong trường hợp $$\vert X_M\vert \ge \binom{k + (l - 1) - 4}{k - 2} + 1$$, bước quy nạp được thực hiện hoàn toàn tương tự. Bổ đề được chứng minh.
 
 Bạn đọc có thể kiểm tra rằng số $$\binom{k + l - 4}{k - 2} + 1$$ là tốt nhất trong bổ đề.
 </details>
@@ -232,19 +232,19 @@ Bạn đọc có thể kiểm tra rằng số $$\binom{k + l - 4}{k - 2} + 1$$ l
 
 Hàm $$\log$$ chỉ có một không điểm (đơn) tại $$z = 1$$, nên $$f$$ có một cực điểm bậc 4 tại $$z = 1$$.
 
-Xét dáng điệu của $$f$$ gần vô cực. Ta có $$\operatorname{Re}(\log(z)) = \log |z|$$, nên (với $$c := \log |z|$$)
+Xét dáng điệu của $$f$$ gần vô cực. Ta có $$\operatorname{Re}(\log(z)) = \log \vert z\vert$$, nên (với $$c := \log \vert z\vert$$)
 
 $$
 \begin{aligned}
-\left|\sum (\log z)^{-4}\right| &\le \sum |\log z|^{-4} = \sum (\log |z| + 2\pi i n)^{-4} + O(1) \\
+\left\vert\sum (\log z)^{-4}\right\vert &\le \sum \vert\log z\vert^{-4} = \sum (\log \vert z\vert + 2\pi i n)^{-4} + O(1) \\
 &= \int_{-\infty}^{\infty} (c + 2\pi i x)^{-4}\,dx + O(1) \\
 &= c^{-4} \int_{-\infty}^{\infty} (1 + 2\pi i x / c)^{-4}\,dx + O(1) \\
 &= c^{-3} \int_{-\infty}^{\infty} (1 + 2\pi i t)^{-4}\,dt + O(1) \\
-&\le \alpha (\log |z|)^{-3}
+&\le \alpha (\log \vert z\vert)^{-3}
 \end{aligned}
 $$
 
-với một hằng số phổ quát $$\alpha$$. Do đó tổng vô hạn tiến về $$0$$ khi $$|z| \to \infty$$. Đặc biệt, điểm kỳ dị cô lập tại $$\infty$$ không phải điểm kỳ dị cốt yếu, mà là một không điểm (bội ít nhất 1) tại $$\infty$$.
+với một hằng số phổ quát $$\alpha$$. Do đó tổng vô hạn tiến về $$0$$ khi $$\vert z\vert \to \infty$$. Đặc biệt, điểm kỳ dị cô lập tại $$\infty$$ không phải điểm kỳ dị cốt yếu, mà là một không điểm (bội ít nhất 1) tại $$\infty$$.
 
 Điểm kỳ dị còn lại là tại $$z = 0$$. Dễ thấy $$f(1/z) = f(z)$$ (vì $$\log(1/z) = -\log(z)$$); điều này suy ra $$f$$ có không điểm tại $$z = 0$$.
 
@@ -264,10 +264,10 @@ Ngoài ra, hàm $$f$$ thỏa mãn $$f(z) + f(-z) = 16 f(z^2)$$ vì các nhánh c
 
 Một cách khác là tính trước $$g(z) = \sum \frac{1}{(\log z)^2} = \frac{dz}{(z - 1)^2}$$. Từ $$\lim_{z \to 1} (z - 1)^2 g(z) = 1$$ suy ra $$d = 1$$. Sau đó tăng số mũ ở mẫu bằng cách lấy đạo hàm (xem Lời giải 2).
 
-Cách trực tiếp hơn (dù hơi dài) là khai triển bốn số hạng đầu của chuỗi Laurent của $$f$$ quanh $$z = 1$$. Với nhánh logarit triệt tiêu tại $$1$$, với mọi $$|w| < \frac{1}{2}$$ ta có
+Cách trực tiếp hơn (dù hơi dài) là khai triển bốn số hạng đầu của chuỗi Laurent của $$f$$ quanh $$z = 1$$. Với nhánh logarit triệt tiêu tại $$1$$, với mọi $$\vert w\vert < \frac{1}{2}$$ ta có
 
 $$
-\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(|w|^5);
+\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(\vert w\vert^5);
 $$
 
 sau một số biến đổi ta thu được

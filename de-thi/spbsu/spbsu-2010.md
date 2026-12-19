@@ -111,7 +111,7 @@ b) mọi hàm liên tục $$S \to \mathbb{R}$$ đều là hàm hằng.
 **Bài 10.** Với $$q > 1$$ cho trước, đặt
 
 $$
-F(t) = \int_{x_1(t)}^{x_2(t)} \frac{x\,dx}{\sqrt{1 + tx - |x|^q}},
+F(t) = \int_{x_1(t)}^{x_2(t)} \frac{x\,dx}{\sqrt{1 + tx - \vert x\vert^q}},
 $$
 
 trong đó $$x_1$$ và $$x_2$$ là hai nghiệm của mẫu số. Dễ thấy rằng $$x_{1,2}(0) = \mp 1$$ và $$F(0) = 0$$.

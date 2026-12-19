@@ -77,7 +77,7 @@ $$
 R_0^n = \left\{x = (x_1, x_2, \ldots, x_n) \in \mathbb{R}^n : \sum_{i=1}^{n} x_i = 0\right\}
 $$
 
-và lưới $$Z_0^n = \{y \in R_0^n : \text{mọi } y_i \text{ đều là số nguyên}\}$$. Định nghĩa (tựa) chuẩn trên $$\mathbb{R}^n$$ bởi $$\|x\|_p = \left(\sum_{i=1}^{n} |x_i|^p\right)^{1/p}$$ nếu $$0 < p < \infty$$, và $$\|x\|_\infty = \max_i |x_i|$$.
+và lưới $$Z_0^n = \{y \in R_0^n : \text{mọi } y_i \text{ đều là số nguyên}\}$$. Định nghĩa (tựa) chuẩn trên $$\mathbb{R}^n$$ bởi $$\|x\|_p = \left(\sum_{i=1}^{n} \vert x_i\vert^p\right)^{1/p}$$ nếu $$0 < p < \infty$$, và $$\|x\|_\infty = \max_i \vert x_i\vert$$.
 
 a) Cho $$x \in R_0^n$$ sao cho
 
@@ -147,7 +147,7 @@ $$
 <details markdown="1">
 <summary>Bài 2</summary>
 
-a) **Có.** Đặt $$S = \sum_{n=1}^{\infty} a_n$$ và $$S_n = \sum_{k=1}^{n} a_k$$. Cố định $$\varepsilon > 0$$ và chọn $$n_0$$ sao cho $$|S_n - S| < \varepsilon$$ với mọi $$n > n_0$$. Các tổng riêng của chuỗi đã hoán vị có dạng
+a) **Có.** Đặt $$S = \sum_{n=1}^{\infty} a_n$$ và $$S_n = \sum_{k=1}^{n} a_k$$. Cố định $$\varepsilon > 0$$ và chọn $$n_0$$ sao cho $$\vert S_n - S\vert < \varepsilon$$ với mọi $$n > n_0$$. Các tổng riêng của chuỗi đã hoán vị có dạng
 
 $$
 L_{2^{n-1}+k} = S_{2^{n-1}} + S_{2^n} - S_{2^n - k}, \qquad 0 \leqslant k < 2^{n-1}.
@@ -156,7 +156,7 @@ $$
 Với mọi $$n$$ sao cho $$2^{n-1} > n_0$$, ta có $$2^n - k > 2^{n-1} > n_0$$, nên
 
 $$
-|L_{2^{n-1}+k} - S| \leqslant |S_{2^{n-1}} - S| + |S_{2^n} - S| + |S_{2^n - k} - S| < 3\varepsilon.
+\vert L_{2^{n-1}+k} - S\vert \leqslant \vert S_{2^{n-1}} - S\vert + \vert S_{2^n} - S\vert + \vert S_{2^n - k} - S\vert < 3\varepsilon.
 $$
 
 Vậy chuỗi đã hoán vị hội tụ (về cùng tổng $$S$$).
@@ -192,7 +192,7 @@ $$
 
 vì $$\overline{\omega} + 1 = -\omega$$ (do $$\omega^2 + \omega + 1 = 0$$ và $$\overline{\omega} = \omega^2$$).
 
-Vì $$\det(S\overline{S}) = \det S \cdot \det \overline{S} = |\det S|^2$$ là một số thực, mà $$\det(\omega(BA - AB)) = \omega^n \det(BA - AB)$$ với $$\det(BA - AB) \neq 0$$, suy ra $$\omega^n$$ là một số thực. Điều này chỉ xảy ra khi $$n$$ chia hết cho $$3$$.
+Vì $$\det(S\overline{S}) = \det S \cdot \det \overline{S} = \vert\det S\vert^2$$ là một số thực, mà $$\det(\omega(BA - AB)) = \omega^n \det(BA - AB)$$ với $$\det(BA - AB) \neq 0$$, suy ra $$\omega^n$$ là một số thực. Điều này chỉ xảy ra khi $$n$$ chia hết cho $$3$$.
 </details>
 
 <details markdown="1">
@@ -303,34 +303,34 @@ $$
 Bây giờ xét $$1 \leqslant p < \infty$$. Sử dụng i), với mọi $$j \in I(+, -)$$ ta có
 
 $$
-|x_j + y_j| = y_j - 1 + x_j + 1 \geqslant |y_j| - 1 + \max_i x_i.
+\vert x_j + y_j\vert = y_j - 1 + x_j + 1 \geqslant \vert y_j\vert - 1 + \max_i x_i.
 $$
 
-Do đó (lưu ý rằng hàm $$t \mapsto t^p$$ siêu cộng trên $$[0, \infty)$$ khi $$p \geqslant 1$$, và $$|x_k| \leqslant \max_i x_i < 1$$),
+Do đó (lưu ý rằng hàm $$t \mapsto t^p$$ siêu cộng trên $$[0, \infty)$$ khi $$p \geqslant 1$$, và $$\vert x_k\vert \leqslant \max_i x_i < 1$$),
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{với mọi } k \in I(-, +) \text{ và } j \in I(+, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{với mọi } k \in I(-, +) \text{ và } j \in I(+, -).
 $$
 
 Tương tự,
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{với mọi } k \in I(+, -) \text{ và } j \in I(-, +);
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{với mọi } k \in I(+, -) \text{ và } j \in I(-, +);
 $$
 
 $$
-|x_j + y_j|^p \geqslant |y_j| + |x_j|^p \qquad \text{với mọi } j \in I(+, +) \cup I(-, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert + \vert x_j\vert^p \qquad \text{với mọi } j \in I(+, +) \cup I(-, -).
 $$
 
 Giả sử $$\sum_{j \in I(+, -)} 1 \geqslant \sum_{j \in I(-, +)} 1$$. Khi đó
 
 $$
 \begin{aligned}
-\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (|x_j + y_j|^p - |x_j|^p) + \left(\sum_{j \in I(+,-)} |x_j + y_j|^p - \sum_{k \in I(-,+)} |x_k|^p\right) \\
-&\quad + \left(\sum_{j \in I(-,+)} |x_j + y_j|^p - \sum_{k \in I(+,-)} |x_k|^p\right) \\
-&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} |y_j| + \sum_{j \in I(+,-)} (|y_j| - 1) \\
-&\quad + \left(\sum_{j \in I(-,+)} (|y_j| - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
-&= \sum_{i=1}^{n} |y_i| - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
+\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (\vert x_j + y_j\vert^p - \vert x_j\vert^p) + \left(\sum_{j \in I(+,-)} \vert x_j + y_j\vert^p - \sum_{k \in I(-,+)} \vert x_k\vert^p\right) \\
+&\quad + \left(\sum_{j \in I(-,+)} \vert x_j + y_j\vert^p - \sum_{k \in I(+,-)} \vert x_k\vert^p\right) \\
+&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} \vert y_j\vert + \sum_{j \in I(+,-)} (\vert y_j\vert - 1) \\
+&\quad + \left(\sum_{j \in I(-,+)} (\vert y_j\vert - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
+&= \sum_{i=1}^{n} \vert y_i\vert - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
 \end{aligned}
 $$
 

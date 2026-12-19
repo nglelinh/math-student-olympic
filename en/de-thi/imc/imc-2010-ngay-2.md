@@ -256,7 +256,7 @@ Now suppose that $$A^n e_k = u$$ for some $$1 \le k \le m$$ and positive integer
 **Solution.** Let $$N > 1$$ be some integer to be defined later, and consider the set of real polynomials
 
 $$
-J_N = \left\{ c_0 + c_1 x + \cdots + c_n x^n \in \mathbb{R}[x] \;\middle|\; \forall x \in \mathbb{R},\; \sum_{k=0}^n c_k f\left(x + \frac{k}{N}\right) = 0 \right\}.
+J_N = \left\{ c_0 + c_1 x + \cdots + c_n x^n \in \mathbb{R}[x] \;\middle\vert\; \forall x \in \mathbb{R},\; \sum_{k=0}^n c_k f\left(x + \frac{k}{N}\right) = 0 \right\}.
 $$
 
 Notice that $$0 \in J_N$$, any linear combination of elements in $$J_N$$ is in $$J_N$$, and for every $$P(x) \in J_N$$ we have $$x P(x) \in J_N$$. Hence, $$J_N$$ is an ideal of the ring $$\mathbb{R}[x]$$.

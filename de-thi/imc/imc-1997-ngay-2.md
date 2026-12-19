@@ -110,13 +110,13 @@ $$
 và
 
 $$
-2(f'(x))^2 \sqrt{f(x)} = 2(4c^2 x^2 + O(x^3)) |x| \sqrt{c + O(x)}.
+2(f'(x))^2 \sqrt{f(x)} = 2(4c^2 x^2 + O(x^3)) \vert x\vert \sqrt{c + O(x)}.
 $$
 
 Hàm $$g$$ bị chặn trong một lân cận của $$0$$ vì
 
 $$
-\frac{2(f'(x))^2 \sqrt{f(x)}}{|x|^3} \xrightarrow[x \to 0]{} 8c^{5/2} \neq 0
+\frac{2(f'(x))^2 \sqrt{f(x)}}{\vert x\vert^3} \xrightarrow[x \to 0]{} 8c^{5/2} \neq 0
 $$
 
 và $$(f'(x))^2 - 2f(x)f''(x) = O(x^3)$$.
@@ -124,7 +124,7 @@ và $$(f'(x))^2 - 2f(x)f''(x) = O(x^3)$$.
 Định lý **không** còn đúng với mọi hàm $$C^2(\mathbb{R})$$. Thật vậy, xét hàm
 
 $$
-f(x) = (x + |x|^{3/2})^2 = x^2 + 2x^2 \sqrt{|x|} + |x|^3,
+f(x) = (x + \vert x\vert^{3/2})^2 = x^2 + 2x^2 \sqrt{\vert x\vert} + \vert x\vert^3,
 $$
 
 rõ ràng $$f \in C^2(\mathbb{R})$$, không âm, $$f(0) = f'(0) = 0$$ và $$f''(0) = 2 > 0$$. Với $$x > 0$$,
@@ -153,10 +153,10 @@ $$
 f'(t) = \frac{-\alpha}{t^{\alpha+1}} \sin(\log t) + \frac{\cos(\log t)}{t^{\alpha+1}}.
 $$
 
-Do đó $$|f'(t)| \leqslant \frac{1 + \alpha}{t^{\alpha+1}}$$ với mọi $$\alpha > 0$$. Theo định lý giá trị trung bình Lagrange, với mỗi $$n$$ tồn tại $$\theta \in (0, 1)$$ sao cho
+Do đó $$\vert f'(t)\vert \leqslant \frac{1 + \alpha}{t^{\alpha+1}}$$ với mọi $$\alpha > 0$$. Theo định lý giá trị trung bình Lagrange, với mỗi $$n$$ tồn tại $$\theta \in (0, 1)$$ sao cho
 
 $$
-|f(n + 1) - f(n)| = |f'(n + \theta)| \leqslant \frac{1 + \alpha}{n^{\alpha+1}}.
+\vert f(n + 1) - f(n)\vert = \vert f'(n + \theta)\vert \leqslant \frac{1 + \alpha}{n^{\alpha+1}}.
 $$
 
 Vì $$\sum_{n=1}^{\infty} \frac{1 + \alpha}{n^{\alpha+1}} < +\infty$$ với $$\alpha > 0$$ và $$f(n) \xrightarrow[n \to \infty]{} 0$$, suy ra chuỗi
@@ -169,7 +169,7 @@ hội tụ (tổng các cặp hội tụ tuyệt đối, và số hạng tổng 
 
 Bây giờ ta cần chứng minh rằng $$\frac{\sin(\log n)}{n^\alpha}$$ không tiến về $$0$$ khi $$\alpha \leqslant 0$$. Chỉ cần xét trường hợp $$\alpha = 0$$.
 
-Ta chứng minh rằng $$a_n = \sin(\log n)$$ không tiến về $$0$$. Giả sử ngược lại. Với mọi $$n > e^2$$, tồn tại $$k_n \in \mathbb{N}$$ và $$\lambda_n \in \left[-\frac{1}{2}, \frac{1}{2}\right]$$ sao cho $$\frac{\log n}{\pi} = k_n + \lambda_n$$. Khi đó $$|a_n| = \sin(\pi |\lambda_n|)$$. Vì $$a_n \to 0$$ nên $$\lambda_n \to 0$$.
+Ta chứng minh rằng $$a_n = \sin(\log n)$$ không tiến về $$0$$. Giả sử ngược lại. Với mọi $$n > e^2$$, tồn tại $$k_n \in \mathbb{N}$$ và $$\lambda_n \in \left[-\frac{1}{2}, \frac{1}{2}\right]$$ sao cho $$\frac{\log n}{\pi} = k_n + \lambda_n$$. Khi đó $$\vert a_n\vert = \sin(\pi \vert\lambda_n\vert)$$. Vì $$a_n \to 0$$ nên $$\lambda_n \to 0$$.
 
 Ta có
 
@@ -177,7 +177,7 @@ $$
 k_{n+1} - k_n = \frac{\log(n + 1) - \log n}{\pi} - (\lambda_{n+1} - \lambda_n) = \frac{1}{\pi} \log\left(1 + \frac{1}{n}\right) - (\lambda_{n+1} - \lambda_n).
 $$
 
-Vì vế phải tiến về $$0$$, ta có $$|k_{n+1} - k_n| < 1$$ với mọi $$n$$ đủ lớn. Do $$k_n$$ nguyên nên tồn tại $$n_0$$ sao cho $$k_n = k_{n_0}$$ với mọi $$n > n_0$$. Khi đó $$\frac{\log n}{\pi} = k_{n_0} + \lambda_n$$ với mọi $$n > n_0$$. Vì $$\lambda_n \to 0$$, điều này mâu thuẫn với $$\log n \to \infty$$.
+Vì vế phải tiến về $$0$$, ta có $$\vert k_{n+1} - k_n\vert < 1$$ với mọi $$n$$ đủ lớn. Do $$k_n$$ nguyên nên tồn tại $$n_0$$ sao cho $$k_n = k_{n_0}$$ với mọi $$n > n_0$$. Khi đó $$\frac{\log n}{\pi} = k_{n_0} + \lambda_n$$ với mọi $$n > n_0$$. Vì $$\lambda_n \to 0$$, điều này mâu thuẫn với $$\log n \to \infty$$.
 </details>
 
 <details markdown="1">
@@ -223,7 +223,7 @@ Với mọi số tự nhiên $$n$$, đặt $$f^n = \underbrace{f \circ f \circ \
 
 Các tập $$T(x)$$ ứng với các phần tử $$x$$ khác nhau hoặc trùng nhau hoặc rời nhau từng đôi một, và mỗi tập đều được ánh xạ song ánh lên chính nó bởi $$f$$. Do đó chỉ cần chứng minh định lý trên từng quỹ đạo $$A = T(x)$$.
 
-- Nếu $$A$$ hữu hạn, giả sử $$|A| = n$$, ta có thể đồng nhất $$A$$ với tập đỉnh của một đa giác đều $$n$$ cạnh và xem $$f$$ là phép quay một góc $$\frac{2\pi}{n}$$. Phép quay này luôn phân tích được thành hợp của hai phép đối xứng trục bảo toàn đa giác đều đó (nếu $$n$$ chẵn thì chọn hai trục đối xứng tạo với nhau góc $$\frac{\pi}{n}$$; nếu $$n = 2k + 1$$ lẻ thì chọn hai trục đối xứng tạo với nhau góc $$k \frac{2\pi}{n}$$).
+- Nếu $$A$$ hữu hạn, giả sử $$\vert A\vert = n$$, ta có thể đồng nhất $$A$$ với tập đỉnh của một đa giác đều $$n$$ cạnh và xem $$f$$ là phép quay một góc $$\frac{2\pi}{n}$$. Phép quay này luôn phân tích được thành hợp của hai phép đối xứng trục bảo toàn đa giác đều đó (nếu $$n$$ chẵn thì chọn hai trục đối xứng tạo với nhau góc $$\frac{\pi}{n}$$; nếu $$n = 2k + 1$$ lẻ thì chọn hai trục đối xứng tạo với nhau góc $$k \frac{2\pi}{n}$$).
 - Nếu $$A$$ vô hạn, ta có thể đồng nhất $$A$$ với $$\mathbb{Z}$$ và xem $$f(m) = m + 1$$ với mọi $$m \in \mathbb{Z}$$. Khi đó định nghĩa $$g_1$$ là phép đối xứng qua $$\frac{1}{2}$$ (tức là $$g_1(m) = 1 - m$$) và $$g_2$$ là phép đối xứng qua $$0$$ (tức là $$g_2(m) = -m$$). Rõ ràng $$g_1^2 = g_2^2 = \operatorname{id}$$ và $$(g_1 \circ g_2)(m) = 1 - (-m) = m + 1 = f(m)$$.
 </details>
 

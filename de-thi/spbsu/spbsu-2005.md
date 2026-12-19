@@ -48,7 +48,7 @@ Chứng minh rằng $$f(x) \equiv 1$$.
 **Bài 2.** Hàm số $$f : (-1, 1) \to \mathbb{R}$$ khả vi vô hạn lần và với mọi $$k = 0, 1, 2, \ldots$$, điểm $$x = 0$$ là nghiệm duy nhất của đạo hàm $$f^{(k)}(x)$$. Chứng minh rằng
 
 $$
-\forall \varepsilon > 0 \quad |f'|^{1+\varepsilon} = o(f) \quad \text{khi } x \to 0.
+\forall \varepsilon > 0 \quad \vert f'\vert^{1+\varepsilon} = o(f) \quad \text{khi } x \to 0.
 $$
 </div>
 
@@ -71,10 +71,10 @@ b) không nhìn thấy bất kỳ nguồn sáng nào nằm bên trong một góc
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 5.** Ký hiệu $$T$$ là đường tròn đơn vị $$T = \{z \in \mathbb{C},\ |z| = 1\}$$. Chứng minh rằng tồn tại một hàm số $$f : T \to T$$ sao cho với mọi hàm khả tích $$h : T \to T$$ (có thể giới hạn ở các hàm liên tục $$h$$) đều tìm được một dãy tăng các số tự nhiên $$n_k$$ sao cho
+**Bài 5.** Ký hiệu $$T$$ là đường tròn đơn vị $$T = \{z \in \mathbb{C},\ \vert z\vert = 1\}$$. Chứng minh rằng tồn tại một hàm số $$f : T \to T$$ sao cho với mọi hàm khả tích $$h : T \to T$$ (có thể giới hạn ở các hàm liên tục $$h$$) đều tìm được một dãy tăng các số tự nhiên $$n_k$$ sao cho
 
 $$
-\int_T |f^{n_k}(t) - h(t)|\,dt \to 0 \quad \text{khi } k \to +\infty.
+\int_T \vert f^{n_k}(t) - h(t)\vert\,dt \to 0 \quad \text{khi } k \to +\infty.
 $$
 
 (Ở đây $$f^{n_k}$$ là phép nâng lên lũy thừa thông thường.)
@@ -94,7 +94,7 @@ b) Bất đẳng thức tương tự có đúng cho các tam giác trên hai m�
 **Bài 7.** a) Cho đa thức thực $$P(x, y)$$ có không điểm cô lập tại $$(0, 0)$$ (tức là $$P(0, 0) = 0$$ và $$P(x, y) \neq 0$$ trong một lân cận thủng nào đó của điểm $$(0, 0)$$). Chứng minh rằng tồn tại số tự nhiên $$n$$ và số thực $$C > 0$$ sao cho trong một lân cận nào đó của gốc tọa độ luôn có bất đẳng thức
 
 $$
-|P(x, y)| \geqslant C(x^2 + y^2)^n. \qquad (*)
+\vert P(x, y)\vert \geqslant C(x^2 + y^2)^n. \qquad (*)
 $$
 
 b) Tìm số hạng chính trong tiệm cận của số mũ nhỏ nhất $$n = n(k)$$ khi $$k \to +\infty$$ sao cho đánh giá $$(*)$$ đúng với mọi đa thức $$P$$ bậc $$k$$.
@@ -106,7 +106,7 @@ b) Tìm số hạng chính trong tiệm cận của số mũ nhỏ nhất $$n = 
 a) Chứng minh rằng với một hằng số $$c > 0$$ nào đó xảy ra hiện tượng tập trung sau:
 
 $$
-\frac{1}{k^n} \sum_A \left|\frac{f(A)}{n} - c\right| \to 0 \quad \text{khi } n \to +\infty,
+\frac{1}{k^n} \sum_A \left\vert\frac{f(A)}{n} - c\right\vert \to 0 \quad \text{khi } n \to +\infty,
 $$
 
 trong đó tổng lấy trên tất cả các số có $$n$$ chữ số.
@@ -140,10 +140,10 @@ d) Có đúng là hai đường cong êm bất kỳ nằm trong một hình trò
 **Bài 11.** a) Ta gọi một đa diện lồi đối xứng tâm trong $$\mathbb{R}^n$$ là *vẻ vang* (tiếng Nga: *славным*) nếu trên mặt cầu $$S^{n-1}$$ tồn tại một độ đo Borel $$\mu$$ sao cho với mọi $$x \in \mathbb{R}^n$$,
 
 $$
-\|x\| = \int |\langle x, y\rangle|\,d\mu(y),
+\|x\| = \int \vert\langle x, y\rangle\vert\,d\mu(y),
 $$
 
-trong đó $$\|\cdot\|$$ ký hiệu chuẩn sinh bởi đa diện đó. Chứng minh rằng đa diện là vẻ vang khi và chỉ khi nó thỏa mãn nguyên lý lấy trung bình: với mọi điểm $$x_1, x_2, \ldots, x_k \in \mathbb{R}^n$$ và mọi số thực $$\lambda_1, \lambda_2, \ldots, \lambda_k$$, nếu bất đẳng thức $$\sum \lambda_i |\langle x_i, y\rangle| \geqslant 0$$ đúng với mọi $$y \in \mathbb{R}^n$$ thì $$\sum \lambda_i \|x_i\| \geqslant 0$$.
+trong đó $$\|\cdot\|$$ ký hiệu chuẩn sinh bởi đa diện đó. Chứng minh rằng đa diện là vẻ vang khi và chỉ khi nó thỏa mãn nguyên lý lấy trung bình: với mọi điểm $$x_1, x_2, \ldots, x_k \in \mathbb{R}^n$$ và mọi số thực $$\lambda_1, \lambda_2, \ldots, \lambda_k$$, nếu bất đẳng thức $$\sum \lambda_i \vert\langle x_i, y\rangle\vert \geqslant 0$$ đúng với mọi $$y \in \mathbb{R}^n$$ thì $$\sum \lambda_i \|x_i\| \geqslant 0$$.
 
 b) Trong trường hợp hữu hạn chiều, khẳng định có còn đúng không nếu thay đa diện bằng một vật thể lồi đối xứng tâm bất kỳ?
 </div>

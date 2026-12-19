@@ -55,7 +55,7 @@ $$
 f(r) = \sum_{s \in A} \exp\left(\frac{2\pi i}{n} sr\right).
 $$
 
-Prove that there exists an $$r \ne 0$$ such that $$|f(r)| \ge \frac{|A|}{2}$$. *(20 points)*
+Prove that there exists an $$r \ne 0$$ such that $$\vert f(r)\vert \ge \frac{\vert A\vert}{2}$$. *(20 points)*
 </div>
 
 ## Solutions
@@ -191,7 +191,7 @@ $$
 \left(\exp\frac{2\pi i a_1 t}{n}, \ldots, \exp\frac{2\pi i a_k t}{n}\right) \in \mathbb{C}^k, \qquad t = 0, 1, \ldots, n - 1.
 $$
 
-Each coordinate lies on the unit circle $$|z| = 1$$. Dividing the circle into $$6$$ equal arcs partitions these $$k$$-tuples into $$6^k$$ classes. Since $$k \le \frac{1}{100}\ln n$$ implies $$n > 6^k$$, the pigeonhole principle yields $$t_1 < t_2$$ whose tuples lie in the same class.
+Each coordinate lies on the unit circle $$\vert z\vert = 1$$. Dividing the circle into $$6$$ equal arcs partitions these $$k$$-tuples into $$6^k$$ classes. Since $$k \le \frac{1}{100}\ln n$$ implies $$n > 6^k$$, the pigeonhole principle yields $$t_1 < t_2$$ whose tuples lie in the same class.
 
 Set $$r = t_2 - t_1 \ne 0$$. Then for every $$j = 1, \ldots, k$$,
 
@@ -202,7 +202,7 @@ $$
 Therefore
 
 $$
-|f(r)| \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{|A|}{2}.
+\vert f(r)\vert \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{\vert A\vert}{2}.
 $$
 </details>
 

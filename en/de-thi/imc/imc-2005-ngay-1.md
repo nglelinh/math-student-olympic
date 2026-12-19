@@ -34,7 +34,7 @@ S_n = \{(x_1, x_2, \ldots, x_n) : \forall i\ x_i \in \{0, 1, 2\}\}
 $$
 
 $$
-A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ |\{x_i, x_{i+1}, x_{i+2}\}| \neq 1\}
+A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ \vert\{x_i, x_{i+1}, x_{i+2}\}\vert \neq 1\}
 $$
 
 and
@@ -43,16 +43,16 @@ $$
 B_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 1\ (x_i = x_{i+1} \Rightarrow x_i \neq 0)\}.
 $$
 
-Prove that $$|A_{n+1}| = 3 \cdot |B_n|$$.
+Prove that $$\vert A_{n+1}\vert = 3 \cdot \vert B_n\vert$$.
 
-($$|A|$$ denotes the number of elements of the set $$A$$.)
+($$\vert A\vert$$ denotes the number of elements of the set $$A$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
 **Problem 3.** Let $$f : \mathbb{R} \to [0, \infty)$$ be a continuously differentiable function. Prove that
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} |f'(x)| \left(\int_0^1 f(x)\,dx\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} \vert f'(x)\vert \left(\int_0^1 f(x)\,dx\right)^2.
 $$
 </div>
 
@@ -70,7 +70,7 @@ and
 **Problem 5.** Let $$f : (0, \infty) \to \mathbb{R}$$ be a twice continuously differentiable function such that
 
 $$
-|f''(x) + 2x f'(x) + (x^2 + 1) f(x)| \le 1
+\vert f''(x) + 2x f'(x) + (x^2 + 1) f(x)\vert \le 1
 $$
 
 for all $$x$$. Prove that $$\lim_{x \to \infty} f(x) = 0$$.
@@ -109,7 +109,7 @@ $$
 B'_n = \{(x_1, x_2, \ldots, x_n) \in B_n : x_n = 0\}, \qquad B''_n = B_n \setminus B'_n
 $$
 
-and denote $$a_n = |A_n|$$, $$a'_n = |A'_n|$$, $$a''_n = |A''_n|$$, $$b_n = |B_n|$$, $$b'_n = |B'_n|$$, $$b''_n = |B''_n|$$.
+and denote $$a_n = \vert A_n\vert$$, $$a'_n = \vert A'_n\vert$$, $$a''_n = \vert A''_n\vert$$, $$b_n = \vert B_n\vert$$, $$b'_n = \vert B'_n\vert$$, $$b''_n = \vert B''_n\vert$$.
 
 It is easy to observe the following relations between the $$a$$-sequences:
 
@@ -187,7 +187,7 @@ $$
 <details markdown="1">
 <summary>Problem 3</summary>
 
-**Solution 1.** Let $$M = \max_{0 \le x \le 1} |f'(x)|$$. By the inequality $$-M \le f'(x) \le M$$, $$x \in [0, 1]$$, it follows:
+**Solution 1.** Let $$M = \max_{0 \le x \le 1} \vert f'(x)\vert$$. By the inequality $$-M \le f'(x) \le M$$, $$x \in [0, 1]$$, it follows:
 
 $$
 -M f(x) \le f(x) f'(x) \le M f(x), \qquad x \in [0, 1].
@@ -211,7 +211,7 @@ $$
 
 $$\iff \int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx \le M \left(\int_0^1 f(x)\,dx\right)^2.$$
 
-**Solution 2.** Let $$M = \max_{0 \le x \le 1} |f'(x)|$$ and $$F(x) = -\int_x^1 f$$; then $$F' = f$$, $$F(0) = -\int_0^1 f$$ and $$F(1) = 0$$. Integrating by parts,
+**Solution 2.** Let $$M = \max_{0 \le x \le 1} \vert f'(x)\vert$$ and $$F(x) = -\int_x^1 f$$; then $$F' = f$$, $$F(0) = -\int_0^1 f$$ and $$F(1) = 0$$. Integrating by parts,
 
 $$
 \begin{aligned}
@@ -223,7 +223,7 @@ $$
 Then
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f |f'| \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f \vert f'\vert \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
 $$
 </details>
 
@@ -298,16 +298,16 @@ Altogether we found 5 solutions: $$1x + 0$$, $$1x^2 + 2x + 0$$, $$2x^2 + 1x + 0$
 
 We prove that if $$h$$ is a continuously differentiable function such that $$h'(x) + x h(x)$$ is bounded then $$\lim_\infty h = 0$$. Applying this lemma for $$h = g$$ then for $$h = f$$, the statement follows.
 
-Let $$M$$ be an upper bound for $$|h'(x) + x h(x)|$$ and let $$p(x) = h(x) e^{x^2/2}$$. (The function $$e^{-x^2/2}$$ is a solution of the differential equation $$u'(x) + x u(x) = 0$$.) Then
+Let $$M$$ be an upper bound for $$\vert h'(x) + x h(x)\vert$$ and let $$p(x) = h(x) e^{x^2/2}$$. (The function $$e^{-x^2/2}$$ is a solution of the differential equation $$u'(x) + x u(x) = 0$$.) Then
 
 $$
-|p'(x)| = |h'(x) + x h(x)| e^{x^2/2} \le M e^{x^2/2}
+\vert p'(x)\vert = \vert h'(x) + x h(x)\vert e^{x^2/2} \le M e^{x^2/2}
 $$
 
 and
 
 $$
-|h(x)| = \frac{|p(x)|}{e^{x^2/2}} = \frac{\left|p(0) + \int_0^x p'\right|}{e^{x^2/2}} \le \frac{|p(0)| + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
+\vert h(x)\vert = \frac{\vert p(x)\vert}{e^{x^2/2}} = \frac{\left\vert p(0) + \int_0^x p'\right\vert}{e^{x^2/2}} \le \frac{\vert p(0)\vert + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
 $$
 
 Since $$\lim_{x \to \infty} e^{x^2/2} = \infty$$ and $$\lim_{x \to \infty} \frac{\int_0^x e^{t^2/2}\,dt}{e^{x^2/2}} = 0$$ (by L'Hôpital's rule), this implies $$\lim_{x \to \infty} h(x) = 0$$.

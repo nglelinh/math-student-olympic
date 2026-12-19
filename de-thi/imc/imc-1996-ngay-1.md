@@ -59,9 +59,9 @@ trong đó $$n$$ là một số tự nhiên.
 <div class="textbook-statement" markdown="1">
 **Bài 4.** *(15 điểm)* Cho $$a_1 = 1$$ và $$a_n = \frac{1}{n} \sum_{k=1}^{n-1} a_k a_{n-k}$$ với $$n \geqslant 2$$. Chứng minh rằng:
 
-(i) $$\limsup_{n \to \infty} |a_n|^{1/n} < 2^{-1/2}$$;
+(i) $$\limsup_{n \to \infty} \vert a_n\vert^{1/n} < 2^{-1/2}$$;
 
-(ii) $$\limsup_{n \to \infty} |a_n|^{1/n} \geqslant 2/3$$.
+(ii) $$\limsup_{n \to \infty} \vert a_n\vert^{1/n} \geqslant 2/3$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -71,7 +71,7 @@ $$
 \lim_{n \to +\infty} n \int_0^1 (1 + ax + bx^2)^n \, dx = \begin{cases} -\dfrac{1}{a}, & \text{nếu } a < 0, \\[8pt] +\infty, & \text{nếu } a \geqslant 0. \end{cases}
 $$
 
-(ii) Cho $$f : [0, 1] \to [0, \infty)$$ là một hàm có đạo hàm cấp hai liên tục và thỏa mãn $$f''(x) \leqslant 0$$ với mọi $$x \in [0, 1]$$. Giả sử giới hạn $$L = \lim_{n \to \infty} n \int_0^1 (f(x))^n \, dx$$ tồn tại và $$0 < L < +\infty$$. Chứng minh rằng $$f'$$ không đổi dấu và $$\min_{x \in [0, 1]} |f'(x)| = L^{-1}$$.
+(ii) Cho $$f : [0, 1] \to [0, \infty)$$ là một hàm có đạo hàm cấp hai liên tục và thỏa mãn $$f''(x) \leqslant 0$$ với mọi $$x \in [0, 1]$$. Giả sử giới hạn $$L = \lim_{n \to \infty} n \int_0^1 (f(x))^n \, dx$$ tồn tại và $$0 < L < +\infty$$. Chứng minh rằng $$f'$$ không đổi dấu và $$\min_{x \in [0, 1]} \vert f'(x)\vert = L^{-1}$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -205,7 +205,7 @@ Vì $$A = 2B - E$$, các vectơ riêng của $$B$$ cũng là các vectơ riêng 
 
 Nếu $$V_\lambda = V$$ thì $$A_1$$ là $$E$$ hoặc $$-E$$, và ta có thể bắt đầu lại với một toán tử $$A_i$$ khác. Nếu $$V_\lambda \neq V$$, ta tiến hành quy nạp theo $$\dim V$$ để tìm một vectơ riêng chung cho tất cả các $$A_i$$. Từ đó suy ra họ $$\{A_i : i \in I\}$$ chéo hóa đồng thời được.
 
-Nếu các $$A_i$$ đều là phép đối hợp thì các phần tử trên đường chéo của ma trận tương ứng chỉ có thể bằng $$1$$ hoặc $$-1$$, do đó $$|I| \leqslant 2^n$$. Rõ ràng cận $$2^n$$ đạt được bằng cách lấy tất cả các ma trận đường chéo có các phần tử trên đường chéo là $$\pm 1$$.
+Nếu các $$A_i$$ đều là phép đối hợp thì các phần tử trên đường chéo của ma trận tương ứng chỉ có thể bằng $$1$$ hoặc $$-1$$, do đó $$\vert I\vert \leqslant 2^n$$. Rõ ràng cận $$2^n$$ đạt được bằng cách lấy tất cả các ma trận đường chéo có các phần tử trên đường chéo là $$\pm 1$$.
 </details>
 
 <details markdown="1">
@@ -239,7 +239,7 @@ $$
 a_N = \frac{2}{N} a_{N-1} + \frac{1}{N} \sum_{k=2}^{N-2} a_k a_{N-k} \geqslant \frac{2}{N} q^{N-1} + \frac{N - 3}{N} q^N = q^N,
 $$
 
-vì $$\frac{2}{q} = 3$$. Suy ra $$\limsup_{n \to \infty} |a_n|^{1/n} \geqslant \frac{2}{3}$$.
+vì $$\frac{2}{q} = 3$$. Suy ra $$\limsup_{n \to \infty} \vert a_n\vert^{1/n} \geqslant \frac{2}{3}$$.
 </details>
 
 <details markdown="1">
@@ -276,7 +276,7 @@ $$
 và
 
 $$
-\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{|a|^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt,
+\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{\vert a\vert^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt,
 $$
 
 cho $$n \to \infty$$ ta thu được (i′) trong trường hợp $$a < 0$$.
@@ -296,7 +296,7 @@ Vậy (i) được chứng minh.
 (ii) Đặt $$I_n = n \int_0^1 (f(x))^n \, dx$$ và $$M = \max_{x \in [0, 1]} f(x)$$.
 
 - Nếu $$M < 1$$ thì $$I_n \leqslant nM^n \xrightarrow[n \to \infty]{} 0$$, mâu thuẫn.
-- Nếu $$M > 1$$ thì do $$f$$ liên tục, tồn tại một khoảng $$I \subset [0, 1]$$ có độ dài $$|I| > 0$$ sao cho $$f(x) > 1$$ với mọi $$x \in I$$. Khi đó $$I_n \geqslant n|I| \xrightarrow[n \to \infty]{} +\infty$$, mâu thuẫn.
+- Nếu $$M > 1$$ thì do $$f$$ liên tục, tồn tại một khoảng $$I \subset [0, 1]$$ có độ dài $$\vert I\vert > 0$$ sao cho $$f(x) > 1$$ với mọi $$x \in I$$. Khi đó $$I_n \geqslant n\vert I\vert \xrightarrow[n \to \infty]{} +\infty$$, mâu thuẫn.
 
 Suy ra $$M = 1$$. Bây giờ ta chứng minh $$f'$$ không đổi dấu. Giả sử ngược lại, tồn tại $$x_0 \in (0, 1)$$ sao cho $$f'(x_0) = 0$$. Vì $$f'' \leqslant 0$$ nên $$f(x_0) = M = 1$$. Với $$x_0 + h \in [0, 1]$$, theo công thức Taylor:
 
@@ -330,7 +330,7 @@ $$
 n \int_A^1 (f(x))^n \, dx \leqslant n(f(A))^n \xrightarrow[n \to \infty]{} 0 \qquad (\text{do } f(A) < 1).
 $$
 
-Suy ra $$L = -\frac{1}{f'(0)} = \frac{1}{|f'(0)|}$$, và vì $$f'' \leqslant 0$$ và $$f' < 0$$ nên $$\min_{x \in [0, 1]} |f'(x)| = |f'(0)| = L^{-1}$$.
+Suy ra $$L = -\frac{1}{f'(0)} = \frac{1}{\vert f'(0)\vert}$$, và vì $$f'' \leqslant 0$$ và $$f' < 0$$ nên $$\min_{x \in [0, 1]} \vert f'(x)\vert = \vert f'(0)\vert = L^{-1}$$.
 
 Trường hợp $$M = f(1)$$ được chứng minh tương tự, cho $$L = \frac{1}{f'(1)}$$.
 </details>

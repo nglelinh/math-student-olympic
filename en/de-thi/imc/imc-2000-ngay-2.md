@@ -111,7 +111,7 @@ respectively. Putting (1), (2) and (3) together we obtain
 
 $$
 \begin{aligned}
-|S_0| + |S_1| &= \sum_{c \in S_0} (\mu(p, c) - \mu(p', c)) + \sum_{c \in S_1} (\mu(p - 1, c) - \mu(p', c)) \\
+\vert S_0\vert + \vert S_1\vert &= \sum_{c \in S_0} (\mu(p, c) - \mu(p', c)) + \sum_{c \in S_1} (\mu(p - 1, c) - \mu(p', c)) \\
 &= \sum_{c \in S_0} \mu(p, c) + \sum_{c \in S_1} \mu(p - 1, c) - \sum_{c \in S_0 \cup S_1} \mu(p', c) \ge n + n - (n - 1) = n + 1.
 \end{aligned}
 $$

@@ -39,7 +39,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 4.** Let $$\alpha$$ be irrational. Prove that there exist infinitely many reduced fractions $$p/q$$ ($$p \in \mathbb{Z}, q \in \mathbb{N}$$) satisfying $$\left|\alpha - \dfrac{p}{q}\right| < \dfrac{1}{q^2}$$.
+**Problem 4.** Let $$\alpha$$ be irrational. Prove that there exist infinitely many reduced fractions $$p/q$$ ($$p \in \mathbb{Z}, q \in \mathbb{N}$$) satisfying $$\left\vert\alpha - \dfrac{p}{q}\right\vert < \dfrac{1}{q^2}$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -230,7 +230,7 @@ $$
 **Problem 2.** For the table of $$f(x, y)$$ with $$f(x, y) = 5 - \lvert x - y \rvert$$ ($$0 \leqslant x, y \leqslant 4$$):
 
 $$
-\begin{array}{c|ccccc}
+\begin{array}{c\vert ccccc}
 x \backslash y & 0 & 1 & 2 & 3 & 4 \\ \hline
 4 & 5 & 4 & 3 & 2 & 1 \\
 3 & 4 & 5 & 4 & 3 & 2 \\

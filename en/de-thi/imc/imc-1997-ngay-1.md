@@ -77,7 +77,7 @@ $$
 R_0^n = \left\{x = (x_1, x_2, \ldots, x_n) \in \mathbb{R}^n : \sum_{i=1}^{n} x_i = 0\right\}
 $$
 
-and the lattice $$Z_0^n = \{y \in R_0^n : \text{all } y_i \text{ are integers}\}$$. Define the (quasi-)norm in $$\mathbb{R}^n$$ by $$\|x\|_p = \left(\sum_{i=1}^{n} |x_i|^p\right)^{1/p}$$ if $$0 < p < \infty$$, and $$\|x\|_\infty = \max_i |x_i|$$.
+and the lattice $$Z_0^n = \{y \in R_0^n : \text{all } y_i \text{ are integers}\}$$. Define the (quasi-)norm in $$\mathbb{R}^n$$ by $$\|x\|_p = \left(\sum_{i=1}^{n} \vert x_i\vert^p\right)^{1/p}$$ if $$0 < p < \infty$$, and $$\|x\|_\infty = \max_i \vert x_i\vert$$.
 
 a) Let $$x \in R_0^n$$ be such that
 
@@ -147,7 +147,7 @@ $$
 <details markdown="1">
 <summary>Problem 2</summary>
 
-a) Yes. Let $$S = \sum_{n=1}^{\infty} a_n$$, $$S_n = \sum_{k=1}^{n} a_k$$. Fix $$\varepsilon > 0$$ and a number $$n_0$$ such that $$|S_n - S| < \varepsilon$$ for $$n > n_0$$. The partial sums of the permuted series have the form $$L_{2^{n-1}+k} = S_{2^{n-1}} + S_{2^n} - S_{2^n - k}$$, $$0 \leqslant k < 2^{n-1}$$ and for $$2^{n-1} > n_0$$ we have $$|L_{2^{n-1}+k} - S| < 3\varepsilon$$, i.e. the permuted series converges.
+a) Yes. Let $$S = \sum_{n=1}^{\infty} a_n$$, $$S_n = \sum_{k=1}^{n} a_k$$. Fix $$\varepsilon > 0$$ and a number $$n_0$$ such that $$\vert S_n - S\vert < \varepsilon$$ for $$n > n_0$$. The partial sums of the permuted series have the form $$L_{2^{n-1}+k} = S_{2^{n-1}} + S_{2^n} - S_{2^n - k}$$, $$0 \leqslant k < 2^{n-1}$$ and for $$2^{n-1} > n_0$$ we have $$\vert L_{2^{n-1}+k} - S\vert < 3\varepsilon$$, i.e. the permuted series converges.
 
 b) No. Take $$a_n = \frac{(-1)^{n+1}}{\sqrt{n}}$$. Then
 
@@ -298,31 +298,31 @@ $$
 
 At least one of the last four index sets is not empty. If $$I(+, +) \neq \varnothing$$ or $$I(-, -) \neq \varnothing$$ then $$\|x + y\|_\infty \geqslant 1 > \|x\|_\infty$$. If $$I(+, +) = I(-, -) = \varnothing$$ then $$\sum y_i = 0$$ implies $$I(+, -) \neq \varnothing$$ and $$I(-, +) \neq \varnothing$$. Therefore i) and ii) give $$\|x + y\|_\infty \geqslant \|x\|_\infty$$ which completes the case $$p = \infty$$.
 
-Now let $$1 \leqslant p < \infty$$. Then using i) for every $$j \in I(+, -)$$ we get $$|x_j + y_j| = y_j - 1 + x_j + 1 \geqslant |y_j| - 1 + \max_i x_i$$. Hence
+Now let $$1 \leqslant p < \infty$$. Then using i) for every $$j \in I(+, -)$$ we get $$\vert x_j + y_j\vert = y_j - 1 + x_j + 1 \geqslant \vert y_j\vert - 1 + \max_i x_i$$. Hence
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{for every } k \in I(-, +) \text{ and } j \in I(+, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{for every } k \in I(-, +) \text{ and } j \in I(+, -).
 $$
 
 Similarly
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{for every } k \in I(+, -) \text{ and } j \in I(-, +);
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{for every } k \in I(+, -) \text{ and } j \in I(-, +);
 $$
 
 $$
-|x_j + y_j|^p \geqslant |y_j| + |x_j|^p \qquad \text{for every } j \in I(+, +) \cup I(-, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert + \vert x_j\vert^p \qquad \text{for every } j \in I(+, +) \cup I(-, -).
 $$
 
 Assume that $$\sum_{j \in I(+, -)} 1 \geqslant \sum_{j \in I(-, +)} 1$$. Then
 
 $$
 \begin{aligned}
-\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (|x_j + y_j|^p - |x_j|^p) + \left(\sum_{j \in I(+,-)} |x_j + y_j|^p - \sum_{k \in I(-,+)} |x_k|^p\right) \\
-&\quad + \left(\sum_{j \in I(-,+)} |x_j + y_j|^p - \sum_{k \in I(+,-)} |x_k|^p\right) \\
-&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} |y_j| + \sum_{j \in I(+,-)} (|y_j| - 1) \\
-&\quad + \left(\sum_{j \in I(-,+)} (|y_j| - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
-&= \sum_{i=1}^{n} |y_i| - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
+\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (\vert x_j + y_j\vert^p - \vert x_j\vert^p) + \left(\sum_{j \in I(+,-)} \vert x_j + y_j\vert^p - \sum_{k \in I(-,+)} \vert x_k\vert^p\right) \\
+&\quad + \left(\sum_{j \in I(-,+)} \vert x_j + y_j\vert^p - \sum_{k \in I(+,-)} \vert x_k\vert^p\right) \\
+&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} \vert y_j\vert + \sum_{j \in I(+,-)} (\vert y_j\vert - 1) \\
+&\quad + \left(\sum_{j \in I(-,+)} (\vert y_j\vert - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
+&= \sum_{i=1}^{n} \vert y_i\vert - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
 \end{aligned}
 $$
 

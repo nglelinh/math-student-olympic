@@ -126,7 +126,7 @@ and from the existence of positive limits $$\lim 2^n b_n$$ and $$\lim 2^n a_n$$.
 **Solution.** The unit sphere in $$\mathbb{R}^n$$ is defined by
 
 $$
-S_{n-1} = \left\{ (x_1, \ldots, x_n) \in \mathbb{R}^n \;\middle|\; \sum_{k=1}^n x_k^2 = 1 \right\}.
+S_{n-1} = \left\{ (x_1, \ldots, x_n) \in \mathbb{R}^n \;\middle\vert\; \sum_{k=1}^n x_k^2 = 1 \right\}.
 $$
 
 The distance between the points $$X = (x_1, \ldots, x_n)$$ and $$Y = (y_1, \ldots, y_n)$$ is

@@ -136,13 +136,13 @@ Xét tập hợp các tích từng cặp $$S = H_1H_2$$. Cho $$s = h_1h_2 \in S$
 **Lời giải.** Xét đồng cấu $$\varphi : G \to (\{\pm 1\}, \cdot)$$. Có thể hiểu nó như một đặc trưng phức một chiều của nhóm $$G$$. Gọi $$\psi$$ là đặc trưng của biểu diễn của $$G$$ trên đại số nhóm $$\mathbb{C}G$$ bằng các phép liên hợp. Dễ thấy $$\psi(g) = \lvert Z(g)\rvert $$ là cấp của tâm hóa tử. Thật vậy, ma trận của biểu diễn này là ma trận của phép thế các phần tử của nhóm bằng phép liên hợp với phần tử $$g$$, còn vết của nó là số phần tử bất động đối với phép thế này. Ta dùng việc cấp của lớp liên hợp $$\lvert C(g)\rvert $$ bằng $$\lvert C(g)\rvert  = \frac{\lvert G\rvert }{\lvert Z(g)\rvert }$$. Ta được
 
 $$
-\sum_{g \in G} \frac{1}{|C(g)|}\,\varphi(g) = \frac{1}{|G|}\sum_{g \in G} |Z(g)|\,\varphi(g) = \frac{1}{|G|}\sum_{g \in G} \psi(g)\,\varphi(g) \geqslant 0.
+\sum_{g \in G} \frac{1}{\vert C(g)\vert}\,\varphi(g) = \frac{1}{\vert G\vert}\sum_{g \in G} \vert Z(g)\vert\,\varphi(g) = \frac{1}{\vert G\vert}\sum_{g \in G} \psi(g)\,\varphi(g) \geqslant 0.
 $$
 
 Bất đẳng thức cuối đúng vì vế phải bằng số bội của biểu diễn bất khả quy có đặc trưng $$\varphi$$ trong biểu diễn có đặc trưng $$\psi$$. Nhưng tổng
 
 $$
-\sum_{g \in G} \frac{1}{|C(g)|}\,\varphi(g)
+\sum_{g \in G} \frac{1}{\vert C(g)\vert}\,\varphi(g)
 $$
 
 bằng số lớp liên hợp nằm trong hạt nhân trừ đi số lớp liên hợp không nằm trong hạt nhân.

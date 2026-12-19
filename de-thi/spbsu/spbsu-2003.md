@@ -50,7 +50,7 @@ d) Tìm $$c(2)$$.
 **Bài 2.** Với ma trận vuông thực $$B$$ cấp $$d$$, đặt
 
 $$
-\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{|Bx|}{|x|}.
+\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{\vert Bx\vert}{\vert x\vert}.
 $$
 
 Bất đẳng thức
@@ -141,7 +141,7 @@ có hội tụ đều trên toàn trục số thực hay không.
 
 a) Cho $$d = 2$$. Giả sử $$o = (0, 0)$$, $$z = (1, 0)$$. Chứng minh rằng khi đó điểm $$i$$ nằm trong hình tròn bán kính $$1$$ tâm $$(2, 0)$$ và có thể rơi vào bất kỳ điểm nào của hình tròn này.
 
-b) Tìm tập tất cả các giá trị có thể của bộ ba khoảng cách $$(|oi|, |iz|, |zo|) \in \mathbb{R}^3$$ với $$d$$ cho trước.
+b) Tìm tập tất cả các giá trị có thể của bộ ba khoảng cách $$(\vert oi\vert, \vert iz\vert, \vert zo\vert) \in \mathbb{R}^3$$ với $$d$$ cho trước.
 </div>
 
 <div class="textbook-statement" markdown="1">

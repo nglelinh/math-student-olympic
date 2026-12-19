@@ -90,7 +90,7 @@ For non-increasing $$f$$ the same can be applied writing reverse relations or $$
 <details markdown="1">
 <summary>Problem 2</summary>
 
-**Solution 1.** Let $$S_k = \{0 < x < 10^k \mid x^2 - x \text{ is divisible by } 10^k\}$$ and $$s(k) = |S_k|$$, $$k \ge 1$$. Let $$x = \overline{a_{k+1} a_k \ldots a_1}$$ be the decimal writing of an integer $$x \in S_{k+1}$$, $$k \ge 1$$. Then obviously $$y = \overline{a_k \ldots a_1} \in S_k$$. Now, let $$y = \overline{a_k \ldots a_1} \in S_k$$ be fixed. Considering $$a_{k+1}$$ as a variable digit, we have
+**Solution 1.** Let $$S_k = \{0 < x < 10^k \mid x^2 - x \text{ is divisible by } 10^k\}$$ and $$s(k) = \vert S_k\vert$$, $$k \ge 1$$. Let $$x = \overline{a_{k+1} a_k \ldots a_1}$$ be the decimal writing of an integer $$x \in S_{k+1}$$, $$k \ge 1$$. Then obviously $$y = \overline{a_k \ldots a_1} \in S_k$$. Now, let $$y = \overline{a_k \ldots a_1} \in S_k$$ be fixed. Considering $$a_{k+1}$$ as a variable digit, we have
 
 $$
 x^2 - x = (a_{k+1} 10^k + y)^2 - (a_{k+1} 10^k + y) = (y^2 - y) + a_{k+1} 10^k (2y - 1) + a_{k+1}^2 10^{2k}.

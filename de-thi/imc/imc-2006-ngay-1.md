@@ -90,7 +90,7 @@ Với hàm $$f$$ không tăng, ta lập luận tương tự bằng cách đảo 
 <details markdown="1">
 <summary>Bài 2</summary>
 
-**Lời giải 1.** Đặt $$S_k = \{0 < x < 10^k \mid x^2 - x \text{ chia hết cho } 10^k\}$$ và $$s(k) = |S_k|$$, $$k \ge 1$$. Gọi $$x = \overline{a_{k+1} a_k \ldots a_1}$$ là biểu diễn thập phân của một số nguyên $$x \in S_{k+1}$$, $$k \ge 1$$. Khi đó hiển nhiên $$y = \overline{a_k \ldots a_1} \in S_k$$. Ngược lại, cố định $$y = \overline{a_k \ldots a_1} \in S_k$$. Xem $$a_{k+1}$$ là chữ số thay đổi, ta có
+**Lời giải 1.** Đặt $$S_k = \{0 < x < 10^k \mid x^2 - x \text{ chia hết cho } 10^k\}$$ và $$s(k) = \vert S_k\vert$$, $$k \ge 1$$. Gọi $$x = \overline{a_{k+1} a_k \ldots a_1}$$ là biểu diễn thập phân của một số nguyên $$x \in S_{k+1}$$, $$k \ge 1$$. Khi đó hiển nhiên $$y = \overline{a_k \ldots a_1} \in S_k$$. Ngược lại, cố định $$y = \overline{a_k \ldots a_1} \in S_k$$. Xem $$a_{k+1}$$ là chữ số thay đổi, ta có
 
 $$
 x^2 - x = (a_{k+1} 10^k + y)^2 - (a_{k+1} 10^k + y) = (y^2 - y) + a_{k+1} 10^k (2y - 1) + a_{k+1}^2 10^{2k}.

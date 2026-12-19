@@ -59,9 +59,9 @@ where $$n$$ is a natural number.
 <div class="textbook-statement" markdown="1">
 **Problem 4.** *(15 points)* Let $$a_1 = 1$$, $$a_n = \frac{1}{n} \sum_{k=1}^{n-1} a_k a_{n-k}$$ for $$n \geqslant 2$$. Show that
 
-(i) $$\limsup_{n \to \infty} |a_n|^{1/n} < 2^{-1/2}$$;
+(i) $$\limsup_{n \to \infty} \vert a_n\vert^{1/n} < 2^{-1/2}$$;
 
-(ii) $$\limsup_{n \to \infty} |a_n|^{1/n} \geqslant 2/3$$.
+(ii) $$\limsup_{n \to \infty} \vert a_n\vert^{1/n} \geqslant 2/3$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -71,7 +71,7 @@ $$
 \lim_{n \to +\infty} n \int_0^1 (1 + ax + bx^2)^n \, dx = \begin{cases} -\dfrac{1}{a} & \text{if } a < 0, \\[8pt] +\infty & \text{if } a \geqslant 0. \end{cases}
 $$
 
-(ii) Let $$f : [0, 1] \to [0, \infty)$$ be a function with a continuous second derivative and let $$f''(x) \leqslant 0$$ for every $$x$$ in $$[0, 1]$$. Suppose that $$L = \lim_{n \to \infty} n \int_0^1 (f(x))^n \, dx$$ exists and $$0 < L < +\infty$$. Prove that $$f'$$ has a constant sign and $$\min_{x \in [0, 1]} |f'(x)| = L^{-1}$$.
+(ii) Let $$f : [0, 1] \to [0, \infty)$$ be a function with a continuous second derivative and let $$f''(x) \leqslant 0$$ for every $$x$$ in $$[0, 1]$$. Suppose that $$L = \lim_{n \to \infty} n \int_0^1 (f(x))^n \, dx$$ exists and $$0 < L < +\infty$$. Prove that $$f'$$ has a constant sign and $$\min_{x \in [0, 1]} \vert f'(x)\vert = L^{-1}$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -205,7 +205,7 @@ Since $$A = 2B - E$$ the eigenvalues of $$A$$ are $$\pm 1$$ only.
 
 (ii) Let $$\{A_i : i \in I\}$$ be a set of commuting diagonalizable operators on $$V$$, and let $$A_1$$ be one of these operators. Choose an eigenvalue $$\lambda$$ of $$A_1$$ and denote $$V_\lambda = \{v \in V : A_1 v = \lambda v\}$$. Then $$V_\lambda$$ is a subspace of $$V$$, and since $$A_1 A_i = A_i A_1$$ for each $$i \in I$$ we obtain that $$V_\lambda$$ is invariant under each $$A_i$$. If $$V_\lambda = V$$ then $$A_1$$ is either $$E$$ or $$-E$$, and we can start with another operator $$A_i$$. If $$V_\lambda \neq V$$ we proceed by induction on $$\dim V$$ in order to find a common eigenvector for all $$A_i$$. Therefore $$\{A_i : i \in I\}$$ are simultaneously diagonalizable.
 
-If they are involutions then $$|I| \leqslant 2^n$$ since the diagonal entries may equal $$1$$ or $$-1$$ only.
+If they are involutions then $$\vert I\vert \leqslant 2^n$$ since the diagonal entries may equal $$1$$ or $$-1$$ only.
 </details>
 
 <details markdown="1">
@@ -274,7 +274,7 @@ $$
 and
 
 $$
-\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{|a|^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt
+\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{\vert a\vert^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt
 $$
 
 we get (i′) in the case $$a < 0$$.
@@ -295,7 +295,7 @@ $$
 
 For $$M < 1$$ we have $$I_n \leqslant nM^n \xrightarrow[n \to \infty]{} 0$$, a contradiction.
 
-If $$M > 1$$ since $$f$$ is continuous there exists an interval $$I \subset [0, 1]$$ with $$|I| > 0$$ such that $$f(x) > 1$$ for every $$x \in I$$. Then $$I_n \geqslant n|I| \xrightarrow[n \to \infty]{} +\infty$$, a contradiction. Hence $$M = 1$$. Now we prove that $$f'$$ has a constant sign. Assume the opposite. Then $$f'(x_0) = 0$$ for some $$x_0 \in (0, 1)$$. Then $$f(x_0) = M = 1$$ because $$f'' \leqslant 0$$. For $$x_0 + h$$ in $$[0, 1]$$, $$f(x_0 + h) = 1 + \frac{h^2}{2} f''(\xi)$$, $$\xi \in (x_0, x_0 + h)$$. Let $$m = \min_{x \in [0, 1]} f''(x)$$. So, $$f(x_0 + h) \geqslant 1 + \frac{m}{2} h^2$$.
+If $$M > 1$$ since $$f$$ is continuous there exists an interval $$I \subset [0, 1]$$ with $$\vert I\vert > 0$$ such that $$f(x) > 1$$ for every $$x \in I$$. Then $$I_n \geqslant n\vert I\vert \xrightarrow[n \to \infty]{} +\infty$$, a contradiction. Hence $$M = 1$$. Now we prove that $$f'$$ has a constant sign. Assume the opposite. Then $$f'(x_0) = 0$$ for some $$x_0 \in (0, 1)$$. Then $$f(x_0) = M = 1$$ because $$f'' \leqslant 0$$. For $$x_0 + h$$ in $$[0, 1]$$, $$f(x_0 + h) = 1 + \frac{h^2}{2} f''(\xi)$$, $$\xi \in (x_0, x_0 + h)$$. Let $$m = \min_{x \in [0, 1]} f''(x)$$. So, $$f(x_0 + h) \geqslant 1 + \frac{m}{2} h^2$$.
 
 Let $$\delta > 0$$ be such that $$1 + \frac{\delta^2}{2} m > 0$$ and $$x_0 + \delta < 1$$. Then
 

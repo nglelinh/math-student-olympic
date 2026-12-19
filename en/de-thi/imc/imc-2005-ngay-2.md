@@ -26,13 +26,13 @@ The Second Day paper consists of 6 problems, numbered from 1 to 6. The problems 
 **Problem 1.** Let $$f(x) = x^2 + bx + c$$, where $$b$$ and $$c$$ are real numbers, and let
 
 $$
-M = \{x \in \mathbb{R} : |f(x)| < 1\}.
+M = \{x \in \mathbb{R} : \vert f(x)\vert < 1\}.
 $$
 
-Clearly the set $$M$$ is either empty or consists of disjoint open intervals. Denote the sum of their lengths by $$|M|$$. Prove that
+Clearly the set $$M$$ is either empty or consists of disjoint open intervals. Denote the sum of their lengths by $$\vert M\vert$$. Prove that
 
 $$
-|M| \le 2\sqrt{2}.
+\vert M\vert \le 2\sqrt{2}.
 $$
 </div>
 
@@ -59,9 +59,9 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 5.** Find all $$r > 0$$ such that whenever $$f : \mathbb{R}^2 \to \mathbb{R}$$ is a differentiable function such that $$|\operatorname{grad} f(0, 0)| = 1$$ and $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$ for all $$u, v \in \mathbb{R}^2$$, then the maximum of $$f$$ on the disk $$\{u \in \mathbb{R}^2 : |u| \le r\}$$ is attained at exactly one point.
+**Problem 5.** Find all $$r > 0$$ such that whenever $$f : \mathbb{R}^2 \to \mathbb{R}$$ is a differentiable function such that $$\vert\operatorname{grad} f(0, 0)\vert = 1$$ and $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert \le \vert u - v\vert$$ for all $$u, v \in \mathbb{R}^2$$, then the maximum of $$f$$ on the disk $$\{u \in \mathbb{R}^2 : \vert u\vert \le r\}$$ is attained at exactly one point.
 
-($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ is the gradient vector of $$f$$ at the point $$u$$. For a vector $$u = (a, b)$$, $$|u| = \sqrt{a^2 + b^2}$$.)
+($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ is the gradient vector of $$f$$ at the point $$u$$. For a vector $$u = (a, b)$$, $$\vert u\vert = \sqrt{a^2 + b^2}$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -79,12 +79,12 @@ $$
 
 **Solution.** Write $$f(x) = \left(x + \frac{b}{2}\right)^2 + d$$ where $$d = c - \frac{b^2}{4}$$. The absolute minimum of $$f$$ is $$d$$.
 
-If $$d \ge 1$$ then $$f(x) \ge 1$$ for all $$x$$, $$M = \varnothing$$ and $$|M| = 0$$.
+If $$d \ge 1$$ then $$f(x) \ge 1$$ for all $$x$$, $$M = \varnothing$$ and $$\vert M\vert = 0$$.
 
 If $$-1 < d < 1$$ then $$f(x) > -1$$ for all $$x$$,
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left|x + \frac{b}{2}\right| < \sqrt{1 - d}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left\vert x + \frac{b}{2}\right\vert < \sqrt{1 - d}
 $$
 
 so
@@ -96,25 +96,25 @@ $$
 and
 
 $$
-|M| = 2\sqrt{1 - d} < 2\sqrt{2}.
+\vert M\vert = 2\sqrt{1 - d} < 2\sqrt{2}.
 $$
 
 If $$d \le -1$$ then
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{|d| - 1} < \left|x + \frac{b}{2}\right| < \sqrt{|d| + 1}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{\vert d\vert - 1} < \left\vert x + \frac{b}{2}\right\vert < \sqrt{\vert d\vert + 1}
 $$
 
 so
 
 $$
-M = \left(-\frac{b}{2} - \sqrt{|d| + 1}, -\frac{b}{2} - \sqrt{|d| - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{|d| - 1}, -\frac{b}{2} + \sqrt{|d| + 1}\right)
+M = \left(-\frac{b}{2} - \sqrt{\vert d\vert + 1}, -\frac{b}{2} - \sqrt{\vert d\vert - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{\vert d\vert - 1}, -\frac{b}{2} + \sqrt{\vert d\vert + 1}\right)
 $$
 
 and
 
 $$
-|M| = 2\left(\sqrt{|d| + 1} - \sqrt{|d| - 1}\right) = 2\frac{(|d| + 1) - (|d| - 1)}{\sqrt{|d| + 1} + \sqrt{|d| - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
+\vert M\vert = 2\left(\sqrt{\vert d\vert + 1} - \sqrt{\vert d\vert - 1}\right) = 2\frac{(\vert d\vert + 1) - (\vert d\vert - 1)}{\sqrt{\vert d\vert + 1} + \sqrt{\vert d\vert - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
 $$
 </details>
 
@@ -169,7 +169,7 @@ $$
 <details markdown="1">
 <summary>Problem 5</summary>
 
-**Solution.** To get an upper bound for $$r$$, set $$f(x, y) = x - \frac{x^2}{2} + \frac{y^2}{2}$$. This function satisfies the conditions, since $$\operatorname{grad} f(x, y) = (1 - x, y)$$, $$\operatorname{grad} f(0, 0) = (1, 0)$$ and $$|\operatorname{grad} f(x_1, y_1) - \operatorname{grad} f(x_2, y_2)| = |(x_2 - x_1, y_1 - y_2)| = |(x_1, y_1) - (x_2, y_2)|$$.
+**Solution.** To get an upper bound for $$r$$, set $$f(x, y) = x - \frac{x^2}{2} + \frac{y^2}{2}$$. This function satisfies the conditions, since $$\operatorname{grad} f(x, y) = (1 - x, y)$$, $$\operatorname{grad} f(0, 0) = (1, 0)$$ and $$\vert\operatorname{grad} f(x_1, y_1) - \operatorname{grad} f(x_2, y_2)\vert = \vert(x_2 - x_1, y_1 - y_2)\vert = \vert(x_1, y_1) - (x_2, y_2)\vert$$.
 
 In the disk $$D_r = \{(x, y) : x^2 + y^2 \le r^2\}$$,
 
@@ -179,7 +179,7 @@ $$
 
 If $$r > \frac{1}{2}$$ then the absolute maximum is $$\frac{r^2}{2} + \frac{1}{4}$$, attained at the points $$\left(\frac{1}{2}, \pm \sqrt{r^2 - \frac{1}{4}}\right)$$. Therefore, it is necessary that $$r \le \frac{1}{2}$$ because if $$r > \frac{1}{2}$$ then the maximum is attained twice.
 
-Suppose now that $$r \le 1/2$$ and that $$f$$ attains its maximum on $$D_r$$ at $$u, v$$, $$u \neq v$$. Since $$|\operatorname{grad} f(z) - \operatorname{grad} f(0)| \le r$$, $$|\operatorname{grad} f(z)| \ge 1 - r > 0$$ for all $$z \in D_r$$. Hence $$f$$ may attain its maximum only at the boundary of $$D_r$$, so we must have $$|u| = |v| = r$$ and $$\operatorname{grad} f(u) = au$$ and $$\operatorname{grad} f(v) = bv$$, where $$a, b \ge 0$$. Since $$au = \operatorname{grad} f(u)$$ and $$bv = \operatorname{grad} f(v)$$ belong to the disk $$D$$ with centre $$\operatorname{grad} f(0)$$ and radius $$r$$, they do not belong to the interior of $$D_r$$. Hence $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| = |au - bv| \ge |u - v|$$ and this inequality is strict since $$D \cap D_r$$ contains no more than one point. But this contradicts the assumption that $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$. So all $$r \le \frac{1}{2}$$ satisfy the condition.
+Suppose now that $$r \le 1/2$$ and that $$f$$ attains its maximum on $$D_r$$ at $$u, v$$, $$u \neq v$$. Since $$\vert\operatorname{grad} f(z) - \operatorname{grad} f(0)\vert \le r$$, $$\vert\operatorname{grad} f(z)\vert \ge 1 - r > 0$$ for all $$z \in D_r$$. Hence $$f$$ may attain its maximum only at the boundary of $$D_r$$, so we must have $$\vert u\vert = \vert v\vert = r$$ and $$\operatorname{grad} f(u) = au$$ and $$\operatorname{grad} f(v) = bv$$, where $$a, b \ge 0$$. Since $$au = \operatorname{grad} f(u)$$ and $$bv = \operatorname{grad} f(v)$$ belong to the disk $$D$$ with centre $$\operatorname{grad} f(0)$$ and radius $$r$$, they do not belong to the interior of $$D_r$$. Hence $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert = \vert au - bv\vert \ge \vert u - v\vert$$ and this inequality is strict since $$D \cap D_r$$ contains no more than one point. But this contradicts the assumption that $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert \le \vert u - v\vert$$. So all $$r \le \frac{1}{2}$$ satisfy the condition.
 </details>
 
 <details markdown="1">
