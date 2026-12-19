@@ -14,7 +14,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 13**: /de-thi/imc/imc-2023-ngay-2/ (5 bài, kèm lời giải) |
 | 2022 | IMC_2022_Day_1_Questions.pdf, IMC_2022_Day_2_Questions.pdf | IMC_2022_Day_1_Solutions.pdf, IMC_2022_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 14**: /de-thi/imc/imc-2022-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 15**: /de-thi/imc/imc-2022-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
 | 2021 | IMC_2021_Day_1_Questions.pdf, IMC_2021_Day_2_Questions.pdf | IMC_2021_Day_1_Solutions.pdf (5 trang), IMC_2021_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 16**: /de-thi/imc/imc-2021-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 17**: /de-thi/imc/imc-2021-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
-| 2020 | IMC_2020_Day_1_Questions.pdf, IMC_2020_Day_2_Questions.pdf | IMC_2020_Day_1_Solutions.pdf (5 trang), IMC_2020_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 18**: /de-thi/imc/imc-2020-ngay-1/ (4 bài, kèm lời giải) |
+| 2020 | IMC_2020_Day_1_Questions.pdf, IMC_2020_Day_2_Questions.pdf | IMC_2020_Day_1_Solutions.pdf (5 trang), IMC_2020_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 18**: /de-thi/imc/imc-2020-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 19**: /de-thi/imc/imc-2020-ngay-2/ (4 bài, bài 5–8, kèm lời giải). **IMC 2020 hoàn thành.** |
 
 ## Đợt 6 (đã làm)
 
@@ -221,6 +221,24 @@ Ghi chú đối chiếu:
 - Ở lời giải 2 của bài 4, trong bước quy nạp bản gốc viết $$(p_{2n+1}(x) - p_{2n+1}(1-x))' = (2n+1)p_{2n}(x) + c_{2n} + (p_{2n}(1-x) + c_{2n})$$, thiếu hệ số $$2n+1$$ ở $$p_{2n}(1-x)$$; kết quả $$2c_{2n}$$ vẫn đúng. Bản số hóa giữ nguyên.
 - Bài 1 có ba lời giải; bài 3 có hai lời giải, một “in elementary terms” và một “in the language of Banach spaces”; bài 4 có hai lời giải. Tất cả được giữ lại.
 
+## Đợt 19 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2020, ngày 2, 27/7/2020 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 2 năm 2020 có 4 bài, đánh số từ 5 đến 8. Đề có tiêu đề “IMC 2020 Online”, ngày thi 27/7/2020.
+- File đề bài và file lời giải đều không có hình.
+- Trong bản gốc, tên người đề xuất được in ở cuối mỗi bài, không có chữ “proposed by”; bản số hóa đặt các dòng này ở đầu phần lời giải theo mẫu “Người đề xuất / Proposed by” như các trang IMC trước.
+- Ở lời giải 3 của bài 6, bản gốc viết “p = 2 does not satisfies the condition”; bản tiếng Anh giữ nguyên.
+- Ở nhận xét của bài 7, bản gốc viết “let H1 an H2 be the stabilizer subgroups”; bản tiếng Anh giữ nguyên.
+- Ở đồng nhất thức (2) của lời giải 2 bài 8, tổng đầu tiên trong bản gốc là Σ (−1)^k C(n, j) với chỉ số j thay vì k; bản số hóa giữ nguyên như in.
+- Trong nhận xét của bài 5, công thức đạo hàm bậc hai của arctan f(x) được chép theo bản gốc, kể cả bước trung gian.
+- Bài 6 có ba lời giải, trong đó lời giải 2 và lời giải 3 là phác thảo; bài 7 có hai lời giải và một nhận xét; bài 8 có hai lời giải. Tất cả được giữ lại.
+- IMC 2020 hoàn thành. Đến đợt 19 đã có 7 năm IMC đầy đủ (2020–2026), 14 đề.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2020, ngày 2 (kèm lời giải), sau đó IMC 2019 ngày 1.
+- IMC 2019, ngày 1 (kèm lời giải), sau đó IMC 2019 ngày 2.

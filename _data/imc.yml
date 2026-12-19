@@ -143,3 +143,14 @@ exams:
     problems: 4
     summary: "4 bài: đếm các từ độ dài n trên bảng chữ cái a, b, c, d có số chẵn chữ a và số chẵn chữ b, hệ thức trace(ABAB) − trace(A²B²) = n(n − 1)/2 khi AB − BA + I có hạng 1, xấp xỉ một khối đa diện lồi đối xứng bằng một khối đa diện có số đỉnh bị chặn, bất đẳng thức p(1 − t) ≥ p(t) cho đa thức thỏa mãn p(x + 1) − p(x) = x¹⁰⁰. Kèm lời giải."
     summary_en: "4 problems: counting words of length n over a, b, c, d with an even number of a's and an even number of b's, the relation trace(ABAB) − trace(A²B²) = n(n − 1)/2 when AB − BA + I has rank 1, approximating a symmetric convex polytope by a polytope with a bounded number of vertices, the inequality p(1 − t) ≥ p(t) for a polynomial with p(x + 1) − p(x) = x¹⁰⁰. With solutions."
+  - slug: imc-2020-ngay-2
+    url: /de-thi/imc/imc-2020-ngay-2/
+    year: 2020
+    day: 2
+    badge: "IMC 2020 · Ngày 2 · 27/7/2020"
+    badge_en: "IMC 2020 · Day 2 · 27 July 2020"
+    title: "IMC 2020, ngày thi thứ hai (27/7/2020)"
+    title_en: "IMC 2020, Day 2 (27 July 2020)"
+    problems: 4
+    summary: "4 bài (bài 5–8): tìm các hàm dương khả vi liên tục hai lần thỏa mãn f″f ≥ 2(f′)², các số nguyên tố p sao cho a³ − 3a + 1 chia hết cho p với đúng một a, hai nhóm con chỉ số n có giao chỉ số n(n − 1) thì liên hợp, giới hạn của (1/log log n) Σ (−1)ᵏ C(n, k) log k. Kèm lời giải."
+    summary_en: "4 problems (Problems 5–8): finding the positive twice continuously differentiable functions with f″f ≥ 2(f′)², the primes p for which a³ − 3a + 1 is divisible by p for exactly one a, two subgroups of index n whose intersection has index n(n − 1) are conjugate, the limit of (1/log log n) Σ (−1)ᵏ C(n, k) log k. With solutions."
