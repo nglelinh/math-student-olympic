@@ -10,7 +10,7 @@ Thư mục Google Drive "OLP_Toán_Tổng hợp" do chủ kho cung cấp ngày 1
 |---|---|---|
 | 2023 | Ky-yeu-OSV-2023.pdf (145 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 29, Huế, 2–8/4/2023. Đối chiếu thêm OSV23_DaisoB.pdf (đề Đại số Bảng B) và DapAn2023-GT.pdf (đáp án Giải tích) |
 | 2022 | 2022_OSV_Ky_yeu.pdf (197 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 28, năm 2022 |
-| 2019 | OTSV2019_Ky_yeu.pdf | |
+| 2019 | OTSV2019_Ky_yeu.pdf (122 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 27, Khánh Hòa, 1–7/4/2019 |
 | 2018 | OTSV2018_Ky_yeu.pdf | |
 | 2017 | OTSV2017_Ky_Yeu.pdf | |
 | 2016 | OTSV2016_Ky_yeu.pdf | |
@@ -29,7 +29,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 |---|---|---|---|---|
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
 | 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
-| 2019 | chưa | chưa | chưa | chưa |
+| 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | chưa | chưa |
 | 2018 | chưa | chưa | chưa | chưa |
 | 2017 | chưa | chưa | chưa | chưa |
 | 2016 | chưa | chưa | chưa | chưa |
@@ -101,3 +101,20 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Giải tích A và B, Bài 4: đã kiểm tra bằng sympy công thức của f′(x), điểm x_0 và hai công thức chiều dài ngắn nhất. Đã ghi rõ x_0 ≤ p/2 hay x_0 > p/2 trong từng trường hợp.
 
 **Đề thi chính thức bậc đại học của Kỷ yếu 2022 đã hoàn thành** (Đại số A, B, Giải tích A, B). Tiếp theo: Kỷ yếu OSV 2019, Đại số Bảng A và Bảng B.
+
+## Đợt OSV VN 5 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2019, Đại số Bảng A | 5 | không có hình; bảng thời gian công đoạn của Bài 2 dựng bằng bảng HTML |
+| OSV 2019, Đại số Bảng B | 5 | không có hình; bảng thời gian công đoạn của Bài 2 dựng bằng bảng HTML |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Đại số A và B, Bài 4(b): kỷ yếu ghi tổng 10² + 9² + 7² + 4² = 264. Tổng đúng là 246; đếm vét cạn bằng máy cũng được 246. Đã sửa thành 246.
+- Đại số B, Bài 5(a), Cách 1: khai triển định thức trong kỷ yếu ghi + a₂b₁c₃ − a₂b₃c₁, dấu của hai số hạng này bị đảo. Đã sửa thành − a₂b₁c₃ + a₂b₃c₁. Vì vậy danh sách ba tích bằng 1 và ba tích bằng 0 khi det A = 3 cũng được sửa lại. Khi det A = 3 thì mọi phần tử của A bằng 1, nhưng khi đó det A = 0, mâu thuẫn.
+- Đại số A và B, Bài 4(a), Cách 1: tổng ghi 1 + 4 + 9 + 16; đã viết đủ số hạng đầu là 0 + 1 + 4 + 9 + 16 = 30.
+- Đại số A và B, Bài 3(b): kỷ yếu có thêm Cách b3 với các chỉ số không khớp bài toán (B′₀, …, B′₉, f₁, …, f₁₀, giả sử k ≤ 8). Cách này không được đưa vào trang; hai cách còn lại đã đủ để giải.
+- Đại số A, Bài 1: det A = (a − b)²((a + b)² − 4) và kết luận về hạng đã kiểm tra bằng sympy. Bài 2: nghiệm x₁ = … = x₅ = 4 đã kiểm tra lại. Đại số B, Bài 1: hạng bằng 2 đã kiểm tra lại.
+
+Tiếp theo: Kỷ yếu 2019, Giải tích Bảng A và Bảng B.

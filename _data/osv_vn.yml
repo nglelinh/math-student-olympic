@@ -80,3 +80,23 @@ exams:
     problems: 5
     summary: "5 bài: dãy tổng các nghịch đảo giai thừa, hàm nhận giá trị sin bình phương hoặc trừ sin bình phương tùy x hữu tỉ hay vô tỉ, dãy điểm mà đạo hàm dần về 0, chiều dài ngắn nhất của thang tựa lên giá đỡ, tích phân của hàm Lipschitz trên đoạn [-1, 1]. Kèm hướng dẫn giải."
     summary_en: "5 problems: a sequence of sums of reciprocal factorials, a function equal to sine squared or minus sine squared depending on whether x is rational, a sequence of points where the derivative tends to 0, the shortest ladder resting on a support, integrals of Lipschitz functions on [-1, 1]. With solutions."
+  - slug: osv-2019-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2019-dai-so-bang-a/
+    year: 2019
+    badge: "Kỳ thi lần thứ 27 · 2019 · Khánh Hòa"
+    badge_en: "27th competition · 2019 · Khánh Hòa"
+    title: "OSV 2019, Đại số Bảng A"
+    title_en: "OSV 2019, Algebra Division A"
+    problems: 5
+    summary: "5 bài: hạng của một ma trận cấp 4 phụ thuộc tham số, kế hoạch sản xuất của một nhà máy, độc lập tuyến tính của các đa thức Bernstein và đạo hàm của chúng, đếm các dãy răng cưa, hai ma trận cùng hạng thỏa mãn A = A²B. Kèm hướng dẫn giải."
+    summary_en: "5 problems: rank of a 4 by 4 matrix depending on parameters, a factory production plan, linear independence of Bernstein polynomials and their derivatives, counting zigzag sequences, two matrices of equal rank satisfying A = A²B. With solutions."
+  - slug: osv-2019-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2019-dai-so-bang-b/
+    year: 2019
+    badge: "Kỳ thi lần thứ 27 · 2019 · Khánh Hòa"
+    badge_en: "27th competition · 2019 · Khánh Hòa"
+    title: "OSV 2019, Đại số Bảng B"
+    title_en: "OSV 2019, Algebra Division B"
+    problems: 5
+    summary: "5 bài: hạng của một ma trận cấp 4, kế hoạch sản xuất của một nhà máy, độc lập tuyến tính của các đa thức Bernstein và đạo hàm của chúng, đếm các dãy răng cưa, định thức và giá trị riêng của ma trận 0-1 cấp 3. Kèm hướng dẫn giải."
+    summary_en: "5 problems: rank of a 4 by 4 matrix, a factory production plan, linear independence of Bernstein polynomials and their derivatives, counting zigzag sequences, determinants and eigenvalues of 3 by 3 matrices with entries 0 and 1. With solutions."
