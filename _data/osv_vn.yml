@@ -120,3 +120,23 @@ exams:
     problems: 5
     summary: "5 bài: dãy truy hồi với hàm logarit, đạo hàm của ln(1 + x²) cos(1/x) và tính liên tục của đạo hàm tại 0, chi phí thấp nhất với hàm sản xuất Cobb-Douglas, bất đẳng thức tích phân cho hàm khả vi liên tục, điều kiện để x f(x) dần về 0. Kèm hướng dẫn giải."
     summary_en: "5 problems: a recurrence involving a logarithm, the derivative of ln(1 + x²) cos(1/x) and its continuity at 0, minimal cost for a Cobb-Douglas production function, an integral inequality for a continuously differentiable function, a condition for x f(x) to tend to 0. With solutions."
+  - slug: osv-2018-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2018-dai-so-bang-a/
+    year: 2018
+    badge: "Kỳ thi lần thứ 26 · 2018 · Quảng Bình"
+    badge_en: "26th competition · 2018 · Quảng Bình"
+    title: "OSV 2018, Đại số Bảng A"
+    title_en: "OSV 2018, Algebra Division A"
+    problems: 5
+    summary: "5 bài: lũy thừa và hạng của lũy thừa một ma trận cấp 3, mô hình di cư giữa nông thôn và đô thị, số căn bậc hai của một ma trận cấp 3, giá trị riêng của ma trận dương, nối 6 điểm trên đường tròn bằng các dây cung. Kèm hướng dẫn giải."
+    summary_en: "5 problems: powers of a 3 by 3 matrix and the ranks of its powers, a migration model between rural and urban areas, the number of square roots of a 3 by 3 matrix, eigenvalues of positive matrices, joining 6 points on a circle by chords. With solutions."
+  - slug: osv-2018-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2018-dai-so-bang-b/
+    year: 2018
+    badge: "Kỳ thi lần thứ 26 · 2018 · Quảng Bình"
+    badge_en: "26th competition · 2018 · Quảng Bình"
+    title: "OSV 2018, Đại số Bảng B"
+    title_en: "OSV 2018, Algebra Division B"
+    problems: 5
+    summary: "5 bài: định thức của một ma trận cấp n, mô hình di cư giữa nông thôn và đô thị, hai hệ phương trình có cùng tập nghiệm, giá trị riêng của ma trận dương, nối 6 điểm trên đường tròn bằng các dây cung. Kèm hướng dẫn giải."
+    summary_en: "5 problems: determinant of an n by n matrix, a migration model between rural and urban areas, two linear systems with the same solution set, eigenvalues of positive matrices, joining 6 points on a circle by chords. With solutions."

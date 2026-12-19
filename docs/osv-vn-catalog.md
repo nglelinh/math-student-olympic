@@ -11,7 +11,7 @@ Thư mục Google Drive "OLP_Toán_Tổng hợp" do chủ kho cung cấp ngày 1
 | 2023 | Ky-yeu-OSV-2023.pdf (145 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 29, Huế, 2–8/4/2023. Đối chiếu thêm OSV23_DaisoB.pdf (đề Đại số Bảng B) và DapAn2023-GT.pdf (đáp án Giải tích) |
 | 2022 | 2022_OSV_Ky_yeu.pdf (197 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 28, năm 2022 |
 | 2019 | OTSV2019_Ky_yeu.pdf (122 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 27, Khánh Hòa, 1–7/4/2019 |
-| 2018 | OTSV2018_Ky_yeu.pdf | |
+| 2018 | OTSV2018_Ky_yeu.pdf (160 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 26, Quảng Bình, 9–15/4/2018 |
 | 2017 | OTSV2017_Ky_Yeu.pdf | |
 | 2016 | OTSV2016_Ky_yeu.pdf | |
 | 2015 | OTSV2015_Ky_yeu.pdf | |
@@ -30,7 +30,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
 | 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
 | 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 6) | đã số hóa (đợt OSV VN 6) |
-| 2018 | chưa | chưa | chưa | chưa |
+| 2018 | đã số hóa (đợt OSV VN 7) | đã số hóa (đợt OSV VN 7) | chưa | chưa |
 | 2017 | chưa | chưa | chưa | chưa |
 | 2016 | chưa | chưa | chưa | chưa |
 | 2015 | chưa | chưa | chưa | chưa |
@@ -139,3 +139,21 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Hai ví dụ của Bài 5(2) đều giảm, x f(x) → 0 và tích phân phân kỳ; đã kiểm tra lại.
 
 Tiếp theo: Kỷ yếu OSV 2018, Đại số Bảng A và Bảng B.
+
+## Đợt OSV VN 7 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2018, Đại số Bảng A | 5 | 2 (một hình bổ sung cho Bài 5(a), bản VI và bản EN) |
+| OSV 2018, Đại số Bảng B | 5 | dùng lại 2 hình trên |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Đại số Bảng B, Bài 3(b), Cách 1: kỷ yếu viết (A + A² + A³) = (E + A + A²)Ax = 0, thiếu x ở vế trái; đã viết lại (A + A² + A³)x = (E + A + A²)Ax = 0. Cùng chỗ đó, kỷ yếu ghi E + A + A² = (E − A)⁻¹. Vì A⁴ = 0 nên (E − A)⁻¹ = E + A + A² + A³. Trang chỉ giữ điều cần dùng là E + A + A² khả nghịch, và giải thích vì A + A² lũy linh.
+- Đại số Bảng A và B, Bài 2(a): trong lời giải có chỗ ghi Aⁿ và 1/4ⁿ thay cho Aᵏ và 1/4ᵏ, và lưu ý ghi "quy nạp theo n". Đã đổi về k cho thống nhất. P⁻¹ và công thức xₖ, yₖ đúng, đã kiểm tra lại.
+- Đại số Bảng A và B, Bài 2(b): đề hỏi dân số đô thị có vượt quá 80% hay không, tức yₖ > 4xₖ, nhưng lời giải chỉ xét trường hợp bằng nhau yₖ = 4xₖ. Trang thêm lập luận từ công thức ở ý (a): khi x = y thì yₖ − 4xₖ = −(4·4ᵏ + 5)x/(3·4ᵏ) < 0, nên không bao giờ vượt quá.
+- Đại số Bảng A và B, Bài 4(c): dòng |t||x| = |tx| =< A|x| có dấu thừa; đã viết ≤. Câu "B|x| − |x| = y > 0" được viết rõ là véc tơ không âm và khác véc tơ không. Phần kết luận (vì sao giá trị riêng có mô đun lớn nhất là số thực dương) được viết thêm một đoạn ngắn.
+- Đại số Bảng A, Bài 1; Bảng B, Bài 1 và Bài 3(a): các ma trận lũy thừa, hạng, định thức |A₄| = a⁴ − 14a² và |A₂₀₁₈| = a²⁰¹⁸ − 2 737 280 785 a²⁰¹⁶ đã kiểm tra bằng sympy và đúng.
+- Bài 5(a) của cả hai bảng: 5 cách nối, đúng bằng số phân hoạch không cắt nhau của 6 điểm. Hình vẽ năm cách này không có trong kỷ yếu, được thêm làm hình bổ sung.
+
+Tiếp theo: Kỷ yếu OSV 2018, Giải tích Bảng A và Bảng B.
