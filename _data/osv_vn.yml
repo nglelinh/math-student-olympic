@@ -40,3 +40,23 @@ exams:
     problems: 5
     summary: "5 bài: dãy tích hữu hạn và sự hội tụ, hàm số kiểu Thomae và giá trị nhỏ nhất, đường đi của thuyền qua sông, tích phân của f nhân hàm liên tục triệt tiêu tại hai đầu mút, đồ thị của một hàm và đạo hàm cùng diện tích phần gạch chéo. Kèm hướng dẫn giải."
     summary_en: "5 problems: a finite-product sequence and its convergence, a Thomae-type function and its minimum value, the path of a boat crossing a river, integrals of f times continuous functions vanishing at the endpoints, the graphs of a function and its derivative with a shaded area. With solutions."
+  - slug: osv-2022-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2022-dai-so-bang-a/
+    year: 2022
+    badge: "Kỳ thi lần thứ 28 · 2022"
+    badge_en: "28th competition · 2022"
+    title: "OSV 2022, Đại số Bảng A"
+    title_en: "OSV 2022, Algebra Division A"
+    problems: 5
+    summary: "5 bài: định thức và hạng của một ma trận cấp n, tỉ lệ nguyên liệu trong một sản phẩm, tổng các hệ số của đa thức hệ số nguyên có một nghiệm hữu tỉ, căn bậc hai của ma trận cấp 2, đếm các ma trận Olympic. Kèm hướng dẫn giải."
+    summary_en: "5 problems: determinant and rank of an n by n matrix, proportions of raw materials in a product, the sum of coefficients of an integer polynomial with a rational root, square roots of 2 by 2 matrices, counting Olympic matrices. With solutions."
+  - slug: osv-2022-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2022-dai-so-bang-b/
+    year: 2022
+    badge: "Kỳ thi lần thứ 28 · 2022"
+    badge_en: "28th competition · 2022"
+    title: "OSV 2022, Đại số Bảng B"
+    title_en: "OSV 2022, Algebra Division B"
+    problems: 5
+    summary: "5 bài: định thức và ma trận nghịch đảo của một ma trận cấp 3, tỉ lệ nguyên liệu trong một sản phẩm, dạng Jordan của một ma trận cấp 3, căn bậc hai của ma trận cấp 2, điền các ô trống để được ma trận Olympic và đếm các ma trận Olympic cấp 2. Kèm hướng dẫn giải."
+    summary_en: "5 problems: determinant and inverse of a 3 by 3 matrix, proportions of raw materials in a product, Jordan form of a 3 by 3 matrix, square roots of 2 by 2 matrices, filling blank entries to obtain an Olympic matrix and counting 2 by 2 Olympic matrices. With solutions."

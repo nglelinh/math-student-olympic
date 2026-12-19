@@ -9,7 +9,7 @@ Thư mục Google Drive "OLP_Toán_Tổng hợp" do chủ kho cung cấp ngày 1
 | Năm | Tệp | Ghi chú |
 |---|---|---|
 | 2023 | Ky-yeu-OSV-2023.pdf (145 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 29, Huế, 2–8/4/2023. Đối chiếu thêm OSV23_DaisoB.pdf (đề Đại số Bảng B) và DapAn2023-GT.pdf (đáp án Giải tích) |
-| 2022 | 2022_OSV_Ky_yeu.pdf | |
+| 2022 | 2022_OSV_Ky_yeu.pdf (197 trang, PDF LaTeX có lớp chữ) | Kỳ thi lần thứ 28, năm 2022 |
 | 2019 | OTSV2019_Ky_yeu.pdf | |
 | 2018 | OTSV2018_Ky_yeu.pdf | |
 | 2017 | OTSV2017_Ky_Yeu.pdf | |
@@ -28,7 +28,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 | Năm | Đại số A | Đại số B | Giải tích A | Giải tích B |
 |---|---|---|---|---|
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
-| 2022 | chưa | chưa | chưa | chưa |
+| 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | chưa | chưa |
 | 2019 | chưa | chưa | chưa | chưa |
 | 2018 | chưa | chưa | chưa | chưa |
 | 2017 | chưa | chưa | chưa | chưa |
@@ -69,3 +69,18 @@ Ghi chú đối chiếu (đã sửa trên trang):
 - Giải tích A, Bài 5(c): bước cuối ghi f′(c)/f(c) = f′(c)/f(c) ≥ M, chưa nói vì sao suy ra f(c)^2 ≤ f′(c). Đã viết rõ: vì −1/2 < x_0 − 1/2 < 0 nên f′(c)/f(c) > M, và vì f(c) ≤ M nên f′(c)/f(c) ≥ f(c).
 
 **Đề thi chính thức bậc đại học của Kỷ yếu 2023 đã hoàn thành** (Đại số A, B, Giải tích A, B). Tiếp theo: đề thi chính thức bậc đại học của Kỷ yếu 2022, để phủ đề chính thức của cả 8 năm trước; các bài đề xuất trong kỷ yếu để sau.
+
+## Đợt OSV VN 3 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2022, Đại số Bảng A | 5 | không có hình; bảng tỉ lệ thành tố của Bài 2 dựng bằng bảng HTML |
+| OSV 2022, Đại số Bảng B | 5 | không có hình; bảng tỉ lệ thành tố của Bài 2 dựng bằng bảng HTML |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Đại số A và B, Bài 4(b): từ (a + d)c = 0, kỷ yếu suy ra ngay c = 0 mà chưa giải thích. Đã thêm bước: từ (a + d)b = 1 suy ra a + d ≠ 0, do đó c = 0.
+- Đại số A, Bài 1(a): định thức ghi bằng ký hiệu |D_n| trong kỷ yếu; trên trang dùng det D_n. Kết quả 2n! khi n lẻ, 0 khi n chẵn đã kiểm tra lại.
+- Đại số B, Bài 1: det A = −2abc và ma trận nghịch đảo đã kiểm tra bằng sympy. Bài 3: Q đã kiểm tra thỏa mãn Q⁻¹AQ. Bài 5(b): chỉ có một cách điền, khớp với kỷ yếu.
+
+Tiếp theo: Kỷ yếu 2022, Giải tích Bảng A và Bảng B.
