@@ -99,3 +99,14 @@ exams:
     problems: 4
     summary: "4 bài: tích phân của một hàm dương thỏa mãn f(x)f(1 − x) = 1, các ma trận thực chỉ có giá trị riêng thực thỏa mãn A + Aᵏ = Aᵀ, số cách con bọ chét quay lại điểm 0 sau p − 1 phút theo môđun p, tô màu các bộ ba phân biệt với số màu nằm giữa hai bội của log log n. Kèm lời giải."
     summary_en: "4 problems: the integral of a positive function with f(x)f(1 − x) = 1, real matrices with only real eigenvalues satisfying A + Aᵏ = Aᵀ, the number of ways a flea returns to 0 after p − 1 minutes modulo p, colouring distinct triples with a number of colours between two multiples of log log n. With solutions."
+  - slug: imc-2022-ngay-2
+    url: /de-thi/imc/imc-2022-ngay-2/
+    year: 2022
+    day: 2
+    badge: "IMC 2022 · Ngày 2 · 4/8/2022"
+    badge_en: "IMC 2022 · Day 2 · 4 August 2022"
+    title: "IMC 2022, ngày thi thứ hai (4/8/2022)"
+    title_en: "IMC 2022, Day 2 (4 August 2022)"
+    problems: 4
+    summary: "4 bài: đếm tam giác đơn sắc trong một đa giác đều 43 đỉnh được tô hai màu, hoán vị của 1, …, p − 1 với tổng tích hai số liên tiếp đồng dư 2 theo môđun p, các ma trận lũy đẳng phản giao hoán từng đôi một, kỳ vọng số đỉnh của giao hai bao lồi của các điểm đỏ và xanh trên đường tròn. Kèm lời giải."
+    summary_en: "4 problems: counting monochromatic triangles in a two-coloured regular 43-gon, a permutation of 1, …, p − 1 whose sum of products of consecutive terms is congruent to 2 modulo p, pairwise anticommuting idempotent matrices, the expected number of vertices of the intersection of the convex hulls of red and blue points on a circle. With solutions."

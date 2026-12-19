@@ -150,4 +150,23 @@ Ghi chú đối chiếu:
 
 ## Đề xuất đợt tiếp theo
 
-- IMC 2022, ngày 2 (kèm lời giải), sau đó IMC 2021 ngày 1.
+## Đợt 15 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2022, ngày 2, 4/8/2022 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 2 năm 2022 có 4 bài, đánh số từ 5 đến 8; bản số hóa giữ cách đánh số này.
+- File đề bài và file lời giải đều không có hình.
+- Ở lời giải bài 5, bản gốc viết “Solution. 1 Define a cherry”; bản số hóa bỏ số “1” thừa. Bản gốc cũng viết “the number such polychromatic cherries”; bản tiếng Anh giữ nguyên.
+- Ở bài 6 và bài 8, dòng “Hint:” trong bản gốc để trống; bản số hóa giữ dòng gợi ý trống như bản gốc.
+- Ở lời giải 1 của bài 8, bản gốc viết “the point \(X_{i,1}\) is blue” và “or if \(i = k + 1\)”; chỉ số có vẻ bị đảo so với ký hiệu \(X_{j,i}\), bản số hóa giữ nguyên.
+- Ở lời giải 2 của bài 8, bản gốc viết “lineraity”; bản tiếng Anh giữ nguyên.
+- Ở lời giải 3 của bài 8, bản gốc viết xác suất của (ii) là \(1 - (x^k + (1-x)^{n-k})\), trong đó số mũ \(n-k\) có vẻ phải là \(k\); các bước tính tiếp theo dùng số mũ \(k\). Bản số hóa giữ nguyên như bản gốc.
+- Bài 6 và bài 7 mỗi bài có hai lời giải; bài 8 có ba lời giải; bài 7 có một nhận xét. Tất cả được giữ lại.
+
+## Đề xuất đợt tiếp theo
+
+- IMC 2021, ngày 1 (kèm lời giải), sau đó IMC 2021 ngày 2.
