@@ -85,3 +85,27 @@ chapters:
     problems: 12
     summary: "12 bài (1 hình SVG): hàm liên tục nhận giá trị vô tỷ, định lý Viète, trị riêng ma trận chẵn, xếp hình tròn trong tam giác đều, phương trình tích phân, tích phân truy hồi, bất đẳng thức lồi, chuỗi kép, định thức dịch chuyển, PTVP cấp 2, phương trình hàm và vết tích hai ma trận xác định dương. Kèm lời giải."
     summary_en: "12 problems (1 SVG figure): continuous irrational-valued function, Vieta's formulas, eigenvalues of even integer matrices, circle packing in an equilateral triangle, integral equation, recursive integral, convexity inequality, double series, shifted determinant, second-order ODE, functional equation, and trace of a product of positive-definite matrices. With solutions."
+  - slug: spbpu-tech-2006
+    url: /tuyen-tap/spbpu-yanovich/spbpu-tech-2006/
+    section: "2.3"
+    year: 2006
+    badge: "Mục 2.3 · Liên trường KT 2006"
+    badge_en: "Section 2.3 · SPb Tech 2006"
+    title: "Olympic Toán sinh viên các trường kỹ thuật Saint Petersburg năm 2006"
+    title_en: "Saint Petersburg Technical Universities Student Olympiad 2006"
+    title_ru: "Олимпиада среди студентов технических вузов Санкт-Петербурга, 2006"
+    problems: 12
+    summary: "12 bài: phương trình tích phân, giới hạn kẹp, phân tích ma trận đường chéo, giao hoán tử ma trận, cực trị parabol và elip, lũy thừa (E - A)^{-2006}, chuỗi mũ nhân đôi, truy hồi đạo hàm arctan x, L'Hôpital, bất đẳng thức tích phân đơn điệu và phương trình Euler. Kèm lời giải."
+    summary_en: "12 problems: integral equation, squeeze-theorem limit, diagonal matrix decomposition, commutator trace, parabola and ellipse extrema, negative power (E - A)^{-2006}, dyadic exponential series, recurrence for derivatives of arctan x, L'Hôpital's rule, monotone integral inequality, and Euler ODE. With solutions."
+  - slug: spbpu-tech-2007
+    url: /tuyen-tap/spbpu-yanovich/spbpu-tech-2007/
+    section: "2.4"
+    year: 2007
+    badge: "Mục 2.4 · Liên trường KT 2007"
+    badge_en: "Section 2.4 · SPb Tech 2007"
+    title: "Olympic Toán sinh viên các trường kỹ thuật Saint Petersburg năm 2007"
+    title_en: "Saint Petersburg Technical Universities Student Olympiad 2007"
+    title_ru: "Олимпиада среди студентов технических вузов Санкт-Петербурга, 2007"
+    problems: 12
+    summary: "12 bài: tổng giai thừa rút gọn, phương trình chuỗi lũy thừa, hệ PTVP, đặc trưng hàm bậc hai, dãy hai chỉ số, định thức a_i a_j + kδ_ij, hiệu hai đa thức tăng, phương trình hàm bậc ba, tam giác tiếp tuyến parabol, bất đẳng thức Grönwall, hệ nghiệm nghịch đảo và nghiệm bậc ba trên đường tròn đơn vị. Kèm lời giải."
+    summary_en: "12 problems: telescoping factorial sum, power-series equation, ODE system, quadratic characterization, doubly indexed recurrence, determinant of a_i a_j + kδ_ij, difference of increasing polynomials, third-order functional equation, parabola tangent triangle, Grönwall's inequality, reciprocal fundamental solutions, and cubic roots on the unit circle. With solutions."
