@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 165" width="540" height="165" role="img" aria-label="Ba đồ thị cặp nghiệm của phương trình y'' + q(x)y = 0">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve1 { stroke: #0f766e; stroke-width: 2; fill: none; stroke-linecap: round; }
+    .curve2 { stroke: #b45309; stroke-width: 2; fill: none; stroke-linecap: round; }
+    .lbl { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; fill: #1e293b; text-anchor: middle; }
+  </style>
+
+  <!-- Panel (a): two increasing convex curves tangent to each other -->
+  <g transform="translate(20, 15)">
+    <line class="axis" x1="15" y1="115" x2="145" y2="115"/>
+    <line class="axis" x1="25" y1="125" x2="25" y2="12"/>
+    <path class="curve1" d="M 35 102 Q 95 96 128 32"/>
+    <path class="curve2" d="M 52 84 Q 96 86 120 38"/>
+    <text class="lbl" x="80" y="142">a)</text>
+  </g>
+
+  <!-- Panel (b): two convex (U-shaped) curves intersecting transversely -->
+  <g transform="translate(195, 15)">
+    <line class="axis" x1="15" y1="115" x2="145" y2="115"/>
+    <line class="axis" x1="25" y1="125" x2="25" y2="12"/>
+    <path class="curve1" d="M 15 48 Q 48 112 82 48"/>
+    <path class="curve2" d="M 52 48 Q 92 122 132 54"/>
+    <text class="lbl" x="80" y="142">b)</text>
+  </g>
+
+  <!-- Panel (c): one convex-up and one concave-down curve intersecting transversely -->
+  <g transform="translate(370, 15)">
+    <line class="axis" x1="15" y1="115" x2="145" y2="115"/>
+    <line class="axis" x1="25" y1="125" x2="25" y2="12"/>
+    <path class="curve1" d="M 38 30 Q 52 96 128 102"/>
+    <path class="curve2" d="M 38 106 Q 52 34 128 28"/>
+    <text class="lbl" x="80" y="142">c)</text>
+  </g>
+</svg>

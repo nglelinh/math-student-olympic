@@ -109,3 +109,15 @@ chapters:
     problems: 12
     summary: "12 bài: tổng giai thừa rút gọn, phương trình chuỗi lũy thừa, hệ PTVP, đặc trưng hàm bậc hai, dãy hai chỉ số, định thức a_i a_j + kδ_ij, hiệu hai đa thức tăng, phương trình hàm bậc ba, tam giác tiếp tuyến parabol, bất đẳng thức Grönwall, hệ nghiệm nghịch đảo và nghiệm bậc ba trên đường tròn đơn vị. Kèm lời giải."
     summary_en: "12 problems: telescoping factorial sum, power-series equation, ODE system, quadratic characterization, doubly indexed recurrence, determinant of a_i a_j + kδ_ij, difference of increasing polynomials, third-order functional equation, parabola tangent triangle, Grönwall's inequality, reciprocal fundamental solutions, and cubic roots on the unit circle. With solutions."
+  - slug: spbpu-tech-2008
+    url: /tuyen-tap/spbpu-yanovich/spbpu-tech-2008/
+    section: "2.5"
+    year: 2008
+    badge: "Mục 2.5 · Liên trường KT 2008"
+    badge_en: "Section 2.5 · SPb Tech 2008"
+    title: "Olympic Toán sinh viên các trường kỹ thuật Saint Petersburg năm 2008"
+    title_en: "Saint Petersburg Technical Universities Student Olympiad 2008"
+    title_ru: "Олимпиада среди студентов технических вузов Санкт-Петербурга, 2008"
+    problems: 12
+    summary: "12 bài (1 hình SVG): định thức nhân 2008^{i-k}, tích phân đối xứng, tổng chuỗi x^{4n}/(4n)!, quỹ tích tâm đường tròn tiếp xúc, đồ thị nghiệm PTVP cấp 2, PTVP không giải theo đạo hàm, chia hết đa thức, định lý Gauss–Lucas, điền đường chéo ma trận khả nghịch, tích phân hai lớp logarit, chuỗi điều hòa có tham số và bất đẳng thức hai phép chiếu phản giao hoán. Kèm lời giải."
+    summary_en: "12 problems (1 SVG figure): determinant scaling by 2008^{i-k}, symmetric integral, series for x^{4n}/(4n)!, locus of circle centers, ODE solution graphs, Clairaut-type ODE, polynomial divisibility, Gauss–Lucas theorem, invertible diagonal completion, double logarithmic integral, parameterized harmonic series, and anticommuting Hermitian projections. With solutions."

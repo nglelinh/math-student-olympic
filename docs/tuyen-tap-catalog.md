@@ -70,8 +70,20 @@ Ghi chú đối chiếu:
 - Ở **Liên trường KT 2006, bài 10**: bản PDF gốc đổi biến nhầm `x + y = ±2√(a²+b²)` thành `z/a + t/b = ±2√(a²+b²)` nên bị hoán đổi `a, b` trong kết quả; phép đúng là `az + bt = ±2√(a²+b²)`, cho `x = 2a²/√(a²+b²), y = 2b²/√(a²+b²)`. Đã hiệu đính trong cả bản VI và EN.
 - Ở **Liên trường KT 2007, bài 2**: đề in trên trang 57 là `e^{x²}(5x + 1)` trong khi lời giải trang 59 dùng `e^{x²}(5x + 4)` (ra `x = 3, -1/2`); bản số hóa giải đúng theo đề bài gốc (`x₁ = 0, x₂ = 5/2`) và kèm chú thích.
 
+## Đợt 5 (đã làm)
+
+| Phần | Số bài | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| Liên trường KT 2008 (Mục 2.5) | 12 | 1 (`spbpu-tech-2008-p5-ode-graphs.svg`) | `/tuyen-tap/spbpu-yanovich/spbpu-tech-2008/` |
+
+Hoàn tất **100% Phần 1 và Phần 2** sách Yanovich: 10 đề (103 bài kèm lời giải, song ngữ Việt–Anh) và 2 hình vector SVG.
+
+Ghi chú đối chiếu:
+
+- Ở **Liên trường KT 2008, bài 12**: bản PDF gốc ghi công thức chuẩn Frobenius `||A||² = Σ|a_ij|²` nhưng lại khẳng định `||A|| = ||B|| = ||A+B|| = 1` (điều này chỉ đúng với chuẩn toán tử/phổ khi ma trận khác không). Bản số hóa chứng minh trực tiếp bằng `X*QX = ||QX||² ∈ [0, 1]` nên chặt chẽ cho mọi hạng ma trận, kể cả `A = 0` hoặc `B = 0`.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 5: Liên trường kỹ thuật Saint Petersburg 2008 (Mục 2.5 — hoàn tất toàn bộ Phần 2 sách Yanovich).
+- Đợt 6: Phần 3–4 sách Yanovich hoặc chuyển sang tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).

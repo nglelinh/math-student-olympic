@@ -318,7 +318,7 @@ One root is $$z = -1$$. Moreover, $$0 \leqslant \lvert a \rvert = \lvert z_1 + z
     <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-tech-2006/' | relative_url }}">&larr; SPb Tech 2006</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/' | relative_url }}">Back to SPbPU Index &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-tech-2008/' | relative_url }}">SPb Tech 2008 &rarr;</a>
   </div>
 </nav>
 
