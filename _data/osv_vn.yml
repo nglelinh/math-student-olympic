@@ -1,5 +1,85 @@
 # Đề thi Olympic Toán sinh viên Việt Nam đã số hóa trong mục /de-thi/olympic-sinh-vien-viet-nam/. Thứ tự ở đây là thứ tự hiển thị.
 exams:
+  - slug: osv-2025-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2025-dai-so-bang-a/
+    year: 2025
+    badge: "Kỳ thi lần thứ 31 · 2025 · TP. Hồ Chí Minh"
+    badge_en: "31st competition · 2025 · Ho Chi Minh City"
+    title: "OSV 2025, Đại số Bảng A"
+    title_en: "OSV 2025, Algebra Division A"
+    problems: 5
+    summary: "5 bài: hạng, định thức và hệ phương trình tuyến tính của ma trận cấp 4 phụ thuộc tham số, bài toán chuỗi Markov hai công ty bánh mỳ, điền các số 1–9 vào bảng 3×3, đa thức hợp P(Q(x)) và S(T(x)) có nghiệm lập thành cấp số cộng, ma trận tốt cấp 2025 thỏa mãn vết A² = 8100. Kèm hướng dẫn giải."
+    summary_en: "5 problems: rank, determinant, and linear system for a 4 by 4 matrix depending on a parameter, a Markov chain model for two bread companies, filling digits 1–9 into a 3 by 3 grid, composed polynomials P(Q(x)) and S(T(x)) with roots in arithmetic progression, good matrices of order 2025 with Tr(A²) = 8100. With solutions."
+  - slug: osv-2025-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2025-dai-so-bang-b/
+    year: 2025
+    badge: "Kỳ thi lần thứ 31 · 2025 · TP. Hồ Chí Minh"
+    badge_en: "31st competition · 2025 · Ho Chi Minh City"
+    title: "OSV 2025, Đại số Bảng B"
+    title_en: "OSV 2025, Algebra Division B"
+    problems: 5
+    summary: "5 bài: hệ phương trình sản lượng của bốn xí nghiệp nước sạch, hạng, định thức và hệ phương trình của ma trận cấp 4 phụ thuộc tham số, bài toán chuỗi Markov hai công ty bánh mỳ, điền các số 1–9 vào bảng 3×3, đa thức hợp P(Q(x)) và S(T(x)) có nghiệm lập thành cấp số cộng. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a linear system for the outputs of four clean-water plants, rank, determinant, and linear system for a 4 by 4 matrix depending on a parameter, a Markov chain model for two bread companies, filling digits 1–9 into a 3 by 3 grid, composed polynomials P(Q(x)) and S(T(x)) with roots in arithmetic progression. With solutions."
+  - slug: osv-2025-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2025-giai-tich-bang-a/
+    year: 2025
+    badge: "Kỳ thi lần thứ 31 · 2025 · TP. Hồ Chí Minh"
+    badge_en: "31st competition · 2025 · Ho Chi Minh City"
+    title: "OSV 2025, Giải tích Bảng A"
+    title_en: "OSV 2025, Analysis Division A"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn dương của dãy tích hữu hạn chứa π/(k+1)², tính đơn điệu của trung bình lũy thừa ba số, dãy đường tròn lồng nhau và các đa giác đều ngoại tiếp (hằng số Kepler–Bouwkamp), tập không điểm của đạo hàm f'(x), định lý giá trị trung bình tích phân cho tích f(a1)…f(an). Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and positive limit of a finite-product sequence involving π/(k+1)², monotonicity of a power mean of three numbers, nested circles and circumscribed regular polygons (Kepler–Bouwkamp constant), zero sets of the derivative f'(x), an integral mean value theorem for products f(a1)…f(an). With solutions."
+  - slug: osv-2025-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2025-giai-tich-bang-b/
+    year: 2025
+    badge: "Kỳ thi lần thứ 31 · 2025 · TP. Hồ Chí Minh"
+    badge_en: "31st competition · 2025 · Ho Chi Minh City"
+    title: "OSV 2025, Giải tích Bảng B"
+    title_en: "OSV 2025, Analysis Division B"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn dương của dãy tích hữu hạn chứa π/(k+1)², tính đơn điệu của trung bình lũy thừa hai số, dãy đường tròn lồng nhau và các đa giác đều ngoại tiếp (hằng số Kepler–Bouwkamp), tập không điểm của hàm liên tục f(x), định lý giá trị trung bình tích phân cho f và f². Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and positive limit of a finite-product sequence involving π/(k+1)², monotonicity of a power mean of two numbers, nested circles and circumscribed regular polygons (Kepler–Bouwkamp constant), zero sets of a continuous function f(x), integral mean value theorems for f and f². With solutions."
+  - slug: osv-2024-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2024-dai-so-bang-a/
+    year: 2024
+    badge: "Kỳ thi lần thứ 30 · 2024 · Đà Nẵng"
+    badge_en: "30th competition · 2024 · Đà Nẵng"
+    title: "OSV 2024, Đại số Bảng A"
+    title_en: "OSV 2024, Algebra Division A"
+    problems: 5
+    summary: "5 bài: hạng, định thức và số chiều không gian nghiệm của một ma trận cấp 4 phụ thuộc tham số, mô hình muỗi di chuyển giữa 4 phòng, đa thức thỏa mãn (x − 1)P(x + 1) = (x + 2)P(x), định thức tuần hoàn cấp 3 và phương trình nghiệm nguyên, cặp ma trận tốt thỏa mãn AB − BA = B²A. Kèm hướng dẫn giải."
+    summary_en: "5 problems: rank, determinant, and nullity of a 4 by 4 matrix depending on a parameter, a mosquito migration model across 4 rooms, polynomials satisfying (x − 1)P(x + 1) = (x + 2)P(x), a 3 by 3 circulant determinant and an integer equation, good matrix pairs satisfying AB − BA = B²A. With solutions."
+  - slug: osv-2024-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2024-dai-so-bang-b/
+    year: 2024
+    badge: "Kỳ thi lần thứ 30 · 2024 · Đà Nẵng"
+    badge_en: "30th competition · 2024 · Đà Nẵng"
+    title: "OSV 2024, Đại số Bảng B"
+    title_en: "OSV 2024, Algebra Division B"
+    problems: 5
+    summary: "5 bài: hạng, định thức và số chiều không gian nghiệm của một ma trận cấp 4 phụ thuộc tham số, chéo hóa và ma trận đồng dạng với định thức 1, mô hình muỗi di chuyển giữa 4 phòng, đếm cách chọn gạch không kề nhau trên tường 3 và 4 hàng, định thức tuần hoàn cấp 3 và phương trình nghiệm nguyên. Kèm hướng dẫn giải."
+    summary_en: "5 problems: rank, determinant, and nullity of a 4 by 4 matrix depending on a parameter, diagonalization and similarity via a matrix of determinant 1, a mosquito migration model across 4 rooms, counting non-adjacent bricks in 3-row and 4-row walls, a 3 by 3 circulant determinant and an integer equation. With solutions."
+  - slug: osv-2024-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2024-giai-tich-bang-a/
+    year: 2024
+    badge: "Kỳ thi lần thứ 30 · 2024 · Đà Nẵng"
+    badge_en: "30th competition · 2024 · Đà Nẵng"
+    title: "OSV 2024, Giải tích Bảng A"
+    title_en: "OSV 2024, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy tổng riêng đan dấu của nghịch đảo giai thừa và tính vô tỉ của giới hạn, tính liên tục và khả vi cấp một/cấp hai của hàm ghép nối, khoảng cách ngắn nhất giữa parabol y = 3x² và đường thẳng y = 2x − 1, bất đẳng thức Landau kiểu SAT cho hàm có |f''| ≤ 1, giới hạn tại vô cực của hàm bình phương khả tích trên [0, +∞). Kèm hướng dẫn giải."
+    summary_en: "5 problems: partial sums of an alternating reciprocal-factorial series and irrationality of its limit, continuity and first/second differentiability of a piecewise function, minimum distance between the parabola y = 3x² and the line y = 2x − 1, a Landau-type SAT inequality for functions with |f''| ≤ 1, limit at infinity of square-integrable functions on [0, +∞). With solutions."
+  - slug: osv-2024-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2024-giai-tich-bang-b/
+    year: 2024
+    badge: "Kỳ thi lần thứ 30 · 2024 · Đà Nẵng"
+    badge_en: "30th competition · 2024 · Đà Nẵng"
+    title: "OSV 2024, Giải tích Bảng B"
+    title_en: "OSV 2024, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy tổng riêng đan dấu của nghịch đảo giai thừa và sự hội tụ, tính liên tục và khả vi cấp một/cấp hai của hàm ghép nối, khoảng cách ngắn nhất giữa parabol y = 3x² và đường thẳng y = 2x − 1, bất đẳng thức |f(x)| ≥ 2024|f'(x)| trên (0, 1) với f(1) = 0, diện tích miền dưới đồ thị cos⁴x/(sin⁴x + cos⁴x) và đường thẳng chia đôi diện tích. Kèm hướng dẫn giải."
+    summary_en: "5 problems: partial sums of an alternating reciprocal-factorial series and convergence, continuity and first/second differentiability of a piecewise function, minimum distance between the parabola y = 3x² and the line y = 2x − 1, the inequality |f(x)| ≥ 2024|f'(x)| on (0, 1) with f(1) = 0, area under cos⁴x/(sin⁴x + cos⁴x) and a line bisecting the area. With solutions."
   - slug: osv-2023-dai-so-bang-a
     url: /de-thi/olympic-sinh-vien-viet-nam/osv-2023-dai-so-bang-a/
     year: 2023
@@ -168,8 +248,8 @@ exams:
     title: "OSV 2017, Đại số Bảng A"
     title_en: "OSV 2017, Algebra Division A"
     problems: 4
-    summary: "4 bài: dãy số cho bởi định thức ma trận ba đường chéo, lưu lượng xe trên một hệ thống đường một chiều, đếm cách chặt cây quanh một mảnh vườn, bậc nhỏ nhất của đa thức đổi dấu theo một dãy điểm. Kèm hướng dẫn giải."
-    summary_en: "4 problems: a sequence given by the determinant of a tridiagonal matrix, traffic flow on a one-way road network, counting ways to cut trees around a garden, the smallest degree of a polynomial with sign conditions at a sequence of points. With solutions."
+    summary: "4 bài: định thức tam đường chéo cấp n và công thức 2^{n+1} - 1, hệ thống giao thông đường một chiều, đếm cách chặt cây xoan quanh mảnh vườn hình chữ nhật, bậc nhỏ nhất của đa thức đổi dấu xen kẽ tại n điểm. Kèm hướng dẫn giải."
+    summary_en: "4 problems: an n by n tridiagonal determinant equal to 2^{n+1} - 1, a one-way traffic network flow system, counting ways to cut down chinaberry trees around a rectangular garden, the smallest degree of a polynomial alternating in sign at n points. With solutions."
   - slug: osv-2017-dai-so-bang-b
     url: /de-thi/olympic-sinh-vien-viet-nam/osv-2017-dai-so-bang-b/
     year: 2017
@@ -178,5 +258,25 @@ exams:
     title: "OSV 2017, Đại số Bảng B"
     title_en: "OSV 2017, Algebra Division B"
     problems: 4
-    summary: "4 bài: dãy số cho bởi định thức ma trận ba đường chéo, giải và biện luận hệ phương trình tuyến tính có tham số, đếm cách chặt cây quanh một mảnh vườn, các đa thức bậc 100 chia hết cho đạo hàm của nó. Kèm hướng dẫn giải."
-    summary_en: "4 problems: a sequence given by the determinant of a tridiagonal matrix, solving and discussing a linear system with a parameter, counting ways to cut trees around a garden, the degree-100 polynomials divisible by their derivative. With solutions."
+    summary: "4 bài: định thức tam đường chéo cấp n và công thức 2^{n+1} - 1, giải và biện luận hệ phương trình tuyến tính 3 ẩn theo tham số m, đếm cách chặt cây xoan quanh mảnh vườn hình chữ nhật, đa thức bậc 100 chia hết cho đạo hàm của nó. Kèm hướng dẫn giải."
+    summary_en: "4 problems: an n by n tridiagonal determinant equal to 2^{n+1} - 1, solving and discussing a 3-variable linear system with parameter m, counting ways to cut down chinaberry trees around a rectangular garden, degree-100 polynomials divisible by their derivative. With solutions."
+  - slug: osv-2017-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2017-giai-tich-bang-a/
+    year: 2017
+    badge: "Kỳ thi lần thứ 25 · 2017 · Phú Yên"
+    badge_en: "25th competition · 2017 · Phú Yên"
+    title: "OSV 2017, Giải tích Bảng A"
+    title_en: "OSV 2017, Analysis Division A"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn của dãy truy hồi bậc hai, giới hạn dưới của f'(x)/f(x)^2017 khi x ra vô cùng, tích phân của f và x²f cùng khoảng mở có |f(x)| > 4, đường bay tiết kiệm năng lượng nhất của chim từ đảo vào tổ, bất đẳng thức khai triển Taylor cho (x + y)^α. Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and limit of a quadratic recurrence, liminf of f'(x)/f(x)^2017 as x tends to infinity, integrals of f and x²f and an open interval where |f(x)| > 4, the least-energy flight path of a bird from an island to its nest, a Taylor-expansion inequality for (x + y)^α. With solutions."
+  - slug: osv-2017-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2017-giai-tich-bang-b/
+    year: 2017
+    badge: "Kỳ thi lần thứ 25 · 2017 · Phú Yên"
+    badge_en: "25th competition · 2017 · Phú Yên"
+    title: "OSV 2017, Giải tích Bảng B"
+    title_en: "OSV 2017, Analysis Division B"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn của dãy truy hồi bậc hai, tính liên tục và không khả vi tại 0 của hàm ghép nối với a^x + x^a, tích phân căn lồng nhau, đường bay tiết kiệm năng lượng nhất của chim từ đảo vào tổ, bất đẳng thức khai triển Taylor cho (1 + x)^α. Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and limit of a quadratic recurrence, continuity and non-differentiability at 0 of a piecewise function with a^x + x^a, a nested square-root integral, the least-energy flight path of a bird from an island to its nest, a Taylor-expansion inequality for (1 + x)^α. With solutions."
