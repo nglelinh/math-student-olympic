@@ -572,3 +572,157 @@ exams:
     problems: 6
     summary: "6 bài: phân tích 1 + x + ⋯ + xʳ⁺ˢ thành tích hai đa thức monic hệ số không âm, tính đơn điệu và tốc độ hội tụ của dãy Archimedes tính π, số điểm lớn nhất trên mặt cầu đơn vị Rⁿ có khoảng cách đôi một > √2, ma trận phức có mọi định thức con chính bằng 0 thì lũy linh và tam giác hóa trên bằng hoán vị, không tồn tại hàm f(0) > 0 thỏa f(x + y) ≥ f(x) + yf(f(x)), bất đẳng thức cho tích ∏ sin(2ᵏϑ). Kèm lời giải."
     summary_en: "6 problems: factoring 1 + x + ⋯ + xʳ⁺ˢ into non-negative monic polynomials, monotonicity and rate of convergence of the Archimedes sequence, maximum points on the unit sphere in Rⁿ with pairwise distances > √2, complex matrices with all principal minors zero are nilpotent and strictly upper-triangularizable by permutation, nonexistence of f with f(0) > 0 and f(x + y) ≥ f(x) + yf(f(x)), sharp bound on ∏ sin(2ᵏϑ). With solutions."
+  - slug: imc-2000-ngay-1
+    url: /de-thi/imc/imc-2000-ngay-1/
+    year: 2000
+    day: 1
+    badge: "IMC 2000 · Ngày 1 · 26–31/7/2000"
+    badge_en: "IMC 2000 · Day 1 · 26–31 July 2000"
+    title: "IMC 2000, ngày thi thứ nhất (London, 26–31/7/2000)"
+    title_en: "IMC 2000, Day 1 (London, July 26–31, 2000)"
+    problems: 6
+    summary: "6 bài: điểm bất động của hàm đơn điệu trên [0, 1], các cặp số phức (w, z) phân biệt thỏa p(w) = p(z) và q(w) = q(z) với p(x) = x⁵ + x và q(x) = x⁵ + x², chứng minh (AB − BA)² = 0 khi rank(AB − BA) = 1, bất đẳng thức cho dãy giảm dương và chuỗi ∑ m⁻¹/² (∑ xᵢ²)¹/², ba phần tử lũy đẳng có tổng bằng 0 trong vành đặc số 0, giới hạn aₙ − bₙ = 0 với dãy truy hồi aₙ₊₁ = aₙ + 1/f(aₙ) và bₙ = F⁻¹(n). Kèm lời giải."
+    summary_en: "6 problems: fixed points of monotone self-maps of [0, 1], distinct complex pairs (w, z) with p(w) = p(z) and q(w) = q(z) for p(x) = x⁵ + x and q(x) = x⁵ + x², proving (AB − BA)² = 0 when rank(AB − BA) = 1, an inequality for positive decreasing sequences, three idempotents summing to 0 in a characteristic-zero ring, showing aₙ − bₙ → 0 for aₙ₊₁ = aₙ + 1/f(aₙ) and bₙ = F⁻¹(n). With solutions."
+  - slug: imc-2000-ngay-2
+    url: /de-thi/imc/imc-2000-ngay-2/
+    year: 2000
+    day: 2
+    badge: "IMC 2000 · Ngày 2 · 26–31/7/2000"
+    badge_en: "IMC 2000 · Day 2 · 26–31 July 2000"
+    title: "IMC 2000, ngày thi thứ hai (London, 26–31/7/2000)"
+    title_en: "IMC 2000, Day 2 (London, July 26–31, 2000)"
+    problems: 6
+    summary: "6 bài: phân hoạch hình lập phương đơn vị d chiều thành n hình lập phương nhỏ khi n đủ lớn, tập cực tiểu địa phương của hàm liên tục không đơn điệu đâu cả trù mật trong [0, 1], đa thức phức bậc n nhận giá trị 0 hoặc 1 tại ít nhất n + 1 điểm, tỉ số diện tích hai hình phẳng giới hạn bởi đa thức bậc 6 tiếp xúc đường thẳng tại 3 điểm, phương trình hàm f(x)f(yf(x)) = f(x + y) trên R⁺, tính lũy linh đồng thời của p(e^(AB)) và p(e^(BA)). Kèm lời giải."
+    summary_en: "6 problems: dissecting a d-dimensional unit cube into n smaller cubes for all sufficiently large n, density of local minima of a continuous nowhere monotone function on [0, 1], a degree-n complex polynomial taking values 0 or 1 at least n + 1 times, ratio of areas cut off by a degree-6 polynomial tangent to a line at 3 points, functional equation f(x)f(yf(x)) = f(x + y) on R⁺, simultaneous nilpotency of p(e^(AB)) and p(e^(BA)). With solutions."
+  - slug: imc-1999-ngay-1
+    url: /de-thi/imc/imc-1999-ngay-1/
+    year: 1999
+    day: 1
+    badge: "IMC 1999 · Ngày 1 · 29/7–2/8/1999"
+    badge_en: "IMC 1999 · Day 1 · 29 July–2 August 1999"
+    title: "IMC 1999, ngày thi thứ nhất (Keszthely, 29/7–2/8/1999)"
+    title_en: "IMC 1999, Day 1 (Keszthely, July 29–August 2, 1999)"
+    problems: 6
+    summary: "6 bài: tồn tại ma trận thực A thỏa A³ = A + I và chứng minh det A > 0, không tồn tại song ánh π : N → N sao cho ∑ π(n)/n² < ∞, hàm thỏa |∑ 3ᵏ(f(x + ky) − f(x − ky))| ≤ 1 là hàm hằng, phương trình hàm đơn điệu ngặt f(x²/f(x)) ≡ x, chu trình luân phiên hàng–cột từ 2n điểm đánh dấu trên lưới n × n, hằng số cₚ cho bất đẳng thức |f(y) − f(x)| ≤ cₚ(f′(x))^(1/p)|y − x| với 1 < p < ∞ và p = 1. Kèm lời giải."
+    summary_en: "6 problems: existence and positive determinant of real matrices with A³ = A + I, divergence of ∑ π(n)/n² for any bijection π : N → N, constancy of f satisfying |∑ 3ᵏ(f(x + ky) − f(x − ky))| ≤ 1, strictly monotonic solutions of f(x²/f(x)) ≡ x, alternating row–column cycle among 2n marked grid points in an n × n grid, optimal constant cₚ in |f(y) − f(x)| ≤ cₚ(f′(x))^(1/p)|y − x| for 1 < p < ∞ and p = 1. With solutions."
+  - slug: imc-1999-ngay-2
+    url: /de-thi/imc/imc-1999-ngay-2/
+    year: 1999
+    day: 2
+    badge: "IMC 1999 · Ngày 2 · 29/7–2/8/1999"
+    badge_en: "IMC 1999 · Day 2 · 29 July–2 August 1999"
+    title: "IMC 1999, ngày thi thứ hai (Keszthely, 29/7–2/8/1999)"
+    title_en: "IMC 1999, Day 2 (Keszthely, July 29–August 2, 1999)"
+    problems: 6
+    summary: "6 bài: vành thỏa x² = 0 mọi x thì abc + abc = 0, xác suất tổng n lần gieo xúc xắc chia hết cho 5, bất đẳng thức ∑ xᵢ ≤ n/3 khi xᵢ ≥ −1 và ∑ xᵢ³ = 0, không tồn tại hàm dương thỏa f²(x) ≥ f(x + y)(f(x) + y), mọi từ trên 3 chữ cái với quan hệ uu ~ u đều tương đương từ dài tối đa 8, tồn tại hệ số Fourier |f(r)| ≥ |A|/2 với r ≠ 0 khi |A| ≤ (1/100) ln n. Kèm lời giải."
+    summary_en: "6 problems: rings with x² = 0 satisfy abc + abc = 0, probability that n die rolls sum to a multiple of 5, proving ∑ xᵢ ≤ n/3 given xᵢ ≥ −1 and ∑ xᵢ³ = 0, nonexistence of positive f with f²(x) ≥ f(x + y)(f(x) + y), reducing every 3-letter word to length at most 8 under uu ~ u, existence of a nonzero Fourier coefficient with |f(r)| ≥ |A|/2 for |A| ≤ (1/100) ln n. With solutions."
+  - slug: imc-1998-ngay-1
+    url: /de-thi/imc/imc-1998-ngay-1/
+    year: 1998
+    day: 1
+    badge: "IMC 1998 · Ngày 1 · 29/7–3/8/1998"
+    badge_en: "IMC 1998 · Day 1 · 29 July–3 August 1998"
+    title: "IMC 1998, ngày thi thứ nhất (Blagoevgrad, 29/7–3/8/1998)"
+    title_en: "IMC 1998, Day 1 (Blagoevgrad, July 29–August 3, 1998)"
+    problems: 6
+    summary: "6 bài: số chiều không gian tự đồng cấu giữ bất biến hai không gian con lồng nhau U₁ ⊆ U₂ trong R¹⁰, sinh nhóm đối xứng Sₙ từ một hoán vị khác đồng nhất với n = 3, 4, 5, tích phân và giới hạn của dãy lặp f(x) = 2x(1 − x), tồn tại ξ ∈ (0, 1) sao cho f(ξ)f′(ξ) + f″(ξ) = 0, bất đẳng thức (n − 1)(P′)² ≥ nPP″ cho đa thức toàn nghiệm thực, cực đại tích phân ∫₀¹ f(x) dx khi xf(y) + yf(x) ≤ 1. Kèm lời giải."
+    summary_en: "6 problems: dimension of endomorphisms preserving nested subspaces U₁ ⊆ U₂ of R¹⁰, generating Sₙ from a non-identity permutation and one partner for n = 3, 4, 5, exact integral and limit for iterates of f(x) = 2x(1 − x), existence of ξ ∈ (0, 1) with f(ξ)f′(ξ) + f″(ξ) = 0, inequality (n − 1)(P′)² ≥ nPP″ for real-rooted polynomials, maximizing ∫₀¹ f(x) dx under xf(y) + yf(x) ≤ 1. With solutions."
+  - slug: imc-1998-ngay-2
+    url: /de-thi/imc/imc-1998-ngay-2/
+    year: 1998
+    day: 2
+    badge: "IMC 1998 · Ngày 2 · 29/7–3/8/1998"
+    badge_en: "IMC 1998 · Day 2 · 29 July–3 August 1998"
+    title: "IMC 1998, ngày thi thứ hai (Blagoevgrad, 29/7–3/8/1998)"
+    title_en: "IMC 1998, Day 2 (Blagoevgrad, July 29–August 3, 1998)"
+    problems: 6
+    summary: "6 bài: phiếm hàm tuyến tính triệt tiêu trên giao các hạt nhân của f₁, …, fₖ là tổ hợp tuyến tính của chúng, cực đại |f″(x)| trên [−1, 1] của đa thức bậc 3 bị chặn tại ±1 và ±1/2, tập điểm n-tuần hoàn của ánh xạ lều không đối xứng là khác rỗng và hữu hạn, đếm các hàm không hằng không giảm thỏa f(k) = f(f(k + 1)), tập điểm thuộc ít nhất hai mặt cầu tiếp xúc từng đôi là đếm được, tính khả vi của hàm bằng 0 ngoài một dãy điểm theo sự hội tụ của ∑ bₙ. Kèm lời giải."
+    summary_en: "6 problems: a linear functional vanishing on ⋂ ker(fᵢ) is a linear combination of the fᵢ, maximizing |f″(x)| on [−1, 1] for cubics bounded at ±1 and ±1/2, nonemptiness and finiteness of n-periodic points of an asymmetric tent map, counting non-constant non-decreasing maps with f(k) = f(f(k + 1)), countability of points shared by at least two spheres in a family with pairwise intersections of size ≤ 1, differentiability of a spike function in terms of ∑ bₙ. With solutions."
+  - slug: imc-1997-ngay-1
+    url: /de-thi/imc/imc-1997-ngay-1/
+    year: 1997
+    day: 1
+    badge: "IMC 1997 · Ngày 1 · 1/8/1997"
+    badge_en: "IMC 1997 · Day 1 · 1 August 1997"
+    title: "IMC 1997, ngày thi thứ nhất (1/8/1997, Plovdiv)"
+    title_en: "IMC 1997, Day 1 (1 August 1997, Plovdiv)"
+    problems: 6
+    summary: "6 bài: giới hạn (1/n) Σ ln(k/n + εₙ), tính hội tụ của hai cách hoán vị chuỗi hội tụ, ma trận thực thỏa mãn A² + B² = AB có BA − AB khả nghịch thì 3 | n, biểu diễn tích vô hạn Π (1 + 1/nᵢ) với nᵢ² ≤ nᵢ₊₁ và tính hữu tỉ, chuẩn ℓᵖ của x + y trên siêu phẳng R₀ⁿ, họ tập con hữu hạn giao nhau từng đôi có tập đại diện hữu hạn hay không. Kèm lời giải."
+    summary_en: "6 problems: limit of (1/n) Σ ln(k/n + εₙ), convergence of two rearrangements of a convergent series, real matrices with A² + B² = AB and invertible BA − AB imply 3 | n, unique infinite product Π (1 + 1/nᵢ) with nᵢ² ≤ nᵢ₊₁ and rationality, ℓᵖ-norm inequality on the hyperplane R₀ⁿ, finite hitting sets for pairwise intersecting families of finite subsets. With solutions."
+  - slug: imc-1997-ngay-2
+    url: /de-thi/imc/imc-1997-ngay-2/
+    year: 1997
+    day: 2
+    badge: "IMC 1997 · Ngày 2 · 2/8/1997"
+    badge_en: "IMC 1997 · Day 2 · 2 August 1997"
+    title: "IMC 1997, ngày thi thứ hai (2/8/1997, Plovdiv)"
+    title_en: "IMC 1997, Day 2 (2 August 1997, Plovdiv)"
+    problems: 6
+    summary: "6 bài: tính bị chặn của (√f / f′)′ gần 0 với hàm C³ và phản ví dụ C², đẳng thức det M · det H = det A cho ma trận khối, điều kiện α > 0 để Σ (−1)ⁿ⁻¹ sin(log n)/nᵅ hội tụ, biểu diễn phiếm hàm tuyến tính trên Mₙ qua vết, phân tích song ánh tùy ý thành tích hai phép đối hợp, hàm liên tục cắt trục hoành vô hạn lần và tại tập không đếm được. Kèm lời giải."
+    summary_en: "6 problems: boundedness of (√f / f′)′ near 0 for C³ functions and a C² counterexample, block-matrix identity det M · det H = det A, convergence of Σ (−1)ⁿ⁻¹ sin(log n)/nᵅ iff α > 0, trace representation of linear functionals on Mₙ, factoring any bijection into two involutions, continuous functions crossing the axis infinitely and uncountably often. With solutions."
+  - slug: imc-1996-ngay-1
+    url: /de-thi/imc/imc-1996-ngay-1/
+    year: 1996
+    day: 1
+    badge: "IMC 1996 · Ngày 1 · 2/8/1996"
+    badge_en: "IMC 1996 · Day 1 · 2 August 1996"
+    title: "IMC 1996, ngày thi thứ nhất (2/8/1996, Plovdiv)"
+    title_en: "IMC 1996, Day 1 (2 August 1996, Plovdiv)"
+    problems: 6
+    summary: "6 bài: định thức ma trận Toeplitz đối xứng từ cấp số cộng, tích phân ∫₋π^π sin(nx)/((1 + 2ˣ)sin x) dx, chéo hóa phép đối hợp và số tối đa các phép đối hợp giao hoán, ước lượng lim sup |aₙ|^(1/n) cho dãy truy hồi aₙ = (1/n) Σ aₖaₙ₋ₖ, giới hạn n ∫₀¹ f(x)ⁿ dx với hàm lõm, so sánh độ đo trên và độ đo dưới của tập phẳng. Kèm lời giải."
+    summary_en: "6 problems: determinant of a symmetric Toeplitz matrix from an arithmetic progression, definite integral ∫₋π^π sin(nx)/((1 + 2ˣ)sin x) dx, diagonalizability and maximum number of commuting involutions, bounds on lim sup |aₙ|^(1/n) for aₙ = (1/n) Σ aₖaₙ₋ₖ, limit of n ∫₀¹ f(x)ⁿ dx for concave functions, comparing upper and lower content of planar sets. With solutions."
+  - slug: imc-1996-ngay-2
+    url: /de-thi/imc/imc-1996-ngay-2/
+    year: 1996
+    day: 2
+    badge: "IMC 1996 · Ngày 2 · 3/8/1996"
+    badge_en: "IMC 1996 · Day 2 · 3 August 1996"
+    title: "IMC 1996, ngày thi thứ hai (3/8/1996, Plovdiv)"
+    title_en: "IMC 1996, Day 2 (3 August 1996, Plovdiv)"
+    problems: 6
+    summary: "6 bài: hội tụ của dãy lặp xₙ₊₁ = f(xₙ) trên [0, 1] khi xₙ₊₁ − xₙ → 0, tính hữu tỉ của cosh θ khi cosh kθ và cosh(k + 1)θ hữu tỉ, nhóm con giao hoán không hữu hạn sinh trong GL₂(R), cung dài π/2 chạm biên quanh elip John, giới hạn và tốc độ hội tụ của Σ nx/(n² + x)², bất đẳng thức Carleman và tính tối ưu của hằng số e. Kèm lời giải."
+    summary_en: "6 problems: convergence of iterates xₙ₊₁ = f(xₙ) on [0, 1] iff xₙ₊₁ − xₙ → 0, rationality of cosh θ from cosh kθ and cosh(k + 1)θ, a non-finitely-generated abelian subgroup of GL₂(R), every arc of length π/2 meets the boundary around John's ellipse, limit and O(1/x) rate for Σ nx/(n² + x)², Carleman's inequality and sharpness of e. With solutions."
+  - slug: imc-1995-ngay-1
+    url: /de-thi/imc/imc-1995-ngay-1/
+    year: 1995
+    day: 1
+    badge: "IMC 1995 · Ngày 1 · Plovdiv"
+    badge_en: "IMC 1995 · Day 1 · Plovdiv"
+    title: "IMC 1995, ngày thi thứ nhất (Plovdiv)"
+    title_en: "IMC 1995, Day 1 (Plovdiv)"
+    problems: 6
+    summary: "6 bài: hạng và giá trị riêng của hai ma trận dịch cột YX⁻¹ và X⁻¹Y, bất đẳng thức tích phân cho f², giới hạn của f(x)/f′(x) khi x → 0⁺, tính đơn ánh và miền giá trị của tích phân 1/ln t từ x đến x², hai ma trận có n + 1 tổ hợp tuyến tính lũy linh, bất đẳng thức (x − y)² ≤ Kₚ(4 − (x + y)²). Kèm lời giải."
+    summary_en: "6 problems: rank and eigenvalues of shifted matrices YX⁻¹ and X⁻¹Y, an integral inequality for f², the limit of f(x)/f′(x) as x → 0⁺, injectivity and range of the integral of 1/ln t from x to x², two matrices with n + 1 nilpotent linear combinations, the inequality (x − y)² ≤ Kₚ(4 − (x + y)²). With solutions."
+  - slug: imc-1995-ngay-2
+    url: /de-thi/imc/imc-1995-ngay-2/
+    year: 1995
+    day: 2
+    badge: "IMC 1995 · Ngày 2 · Plovdiv"
+    badge_en: "IMC 1995 · Day 2 · Plovdiv"
+    title: "IMC 1995, ngày thi thứ hai (Plovdiv)"
+    title_en: "IMC 1995, Day 2 (Plovdiv)"
+    problems: 6
+    summary: "6 bài: ma trận 3 × 3 thỏa mãn Au ⊥ u biểu diễn qua tích có hướng, tổng chuỗi bₙ2ⁿ từ dãy căn lồng nhau, nghiệm của 2zP′(z) − nP(z) trên đường tròn đơn vị, xấp xỉ đều hàm lẻ liên tục bằng tổ hợp x²ᵏ⁺¹, số không điểm của tổng cos(n^(3/2)x), dãy hàm trực chuẩn bị chặn đều không có dãy con hội tụ điểm. Kèm lời giải."
+    summary_en: "6 problems: a 3 × 3 matrix with Au ⊥ u represented as a cross product, the sum of bₙ2ⁿ for a nested-radical recurrence, roots of 2zP′(z) − nP(z) on the unit circle, uniform approximation of odd continuous functions by combinations of x²ᵏ⁺¹, zeros of a sum of cos(n^(3/2)x), a uniformly bounded orthonormal sequence with no pointwise convergent subsequence. With solutions."
+  - slug: imc-1994-ngay-1
+    url: /de-thi/imc/imc-1994-ngay-1/
+    year: 1994
+    day: 1
+    badge: "IMC 1994 · Ngày 1 · 29/7/1994"
+    badge_en: "IMC 1994 · Day 1 · 29 July 1994"
+    title: "IMC 1994, ngày thi thứ nhất (29/7/1994)"
+    title_en: "IMC 1994, Day 1 (29 July 1994)"
+    problems: 6
+    summary: "6 bài: số phần tử bằng 0 trong nghịch đảo của ma trận dương đối xứng, khoảng cách giữa hai tiệm cận đứng của nghiệm bất phương trình f′ + f² ≥ −1, chọn n số vô tỉ không có tổ hợp hữu tỉ không âm là số hữu tỉ, hai toán tử thỏa mãn FG − GF = αF, giới hạn tích phân f(x)g(nx) với g tuần hoàn, số điểm nguyên trên đồ thị hàm lồi với |f′| < 1. Kèm lời giải."
+    summary_en: "6 problems: number of zeros in the inverse of a symmetric positive matrix, gap between vertical asymptotes under f′ + f² ≥ −1, choosing n irrationals with no nontrivial nonnegative rational combination being rational, two operators satisfying FG − GF = αF, limit of the integral of f(x)g(nx) for periodic g, integer points on a convex curve with |f′| < 1. With solutions."
+  - slug: imc-1994-ngay-2
+    url: /de-thi/imc/imc-1994-ngay-2/
+    year: 1994
+    day: 2
+    badge: "IMC 1994 · Ngày 2 · 30/7/1994"
+    badge_en: "IMC 1994 · Day 2 · 30 July 1994"
+    title: "IMC 1994, ngày thi thứ hai (30/7/1994)"
+    title_en: "IMC 1994, Day 2 (30 July 1994)"
+    problems: 6
+    summary: "6 bài: hàm C¹ thỏa mãn f(a) = 0 và |f′(x)| ≤ λ|f(x)|, cực trị toàn cục và địa phương của (x² − y²)e^(−x²−y²), định lý kiểu Rolle cho phương trình f⁽ⁿ⁺¹⁾(c) = f(c), số chiều của tâm hóa tử của ma trận đường chéo, sắp xếp lại k vectơ có tổng bằng 0 để chặn chuẩn tổng riêng, giới hạn của (ln² N / N) ∑ 1/(ln k · ln(N − k)). Kèm lời giải."
+    summary_en: "6 problems: a C¹ function with f(a) = 0 and |f′(x)| ≤ λ|f(x)|, global and local extrema of (x² − y²)e^(−x²−y²), a Rolle-type theorem for f⁽ⁿ⁺¹⁾(c) = f(c), dimension of the centralizer of a diagonal matrix, reordering k zero-sum vectors to bound partial-sum norms, limit of (ln² N / N) ∑ 1/(ln k · ln(N − k)). With solutions."
