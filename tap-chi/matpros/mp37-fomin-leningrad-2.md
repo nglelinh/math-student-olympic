@@ -493,7 +493,7 @@ Ta định nghĩa dãy $$(a_n)$$ như sau. Mười hai số hạng đầu của 
 
 Việc kiểm tra xem dãy $$(a_n)$$ xác định như vậy có phải là $$U$$-ngẫu nhiên hay không — tức là với mọi cấp số cộng không hằng gồm các số tự nhiên $$(d_k)$$, trong dãy $$a_{d_k}$$ mật độ của chữ số $$1$$ bằng $$1/2$$ — được dành lại cho những bạn đọc kiên trì.
 
-*Gợi ý.* Thứ nhất, có thể coi rằng cấp số cộng $$D = (d_k)$$ với công sai $$s$$ bắt đầu ngay từ đầu, tức là số hạng đầu tiên của nó không vượt quá $$s$$. Điều này không ảnh hưởng đến sự tồn tại và giá trị của giới hạn tương ứng. Thứ hai, với mọi $$k$$ bắt đầu từ $$s + 1$$, xét đoạn thứ $$k$$ của dãy $$(a_n)$$ định nghĩa ở trên và ký hiệu nó là $$J_k$$. Rõ ràng số chữ số $$0$$ trong các số hạng của $$J_k$$ có chỉ số thuộc $$D$$ trùng với số chữ số $$1$$ trong các số hạng của $$J_k$$ có chỉ số thuộc $$D$$, vì cả hai số đó đều bằng $$\frac{|J_k|}{2s}$$ (bản gốc ghi $$|J_k|/s$$ — *ND*).
+*Gợi ý.* Thứ nhất, có thể coi rằng cấp số cộng $$D = (d_k)$$ với công sai $$s$$ bắt đầu ngay từ đầu, tức là số hạng đầu tiên của nó không vượt quá $$s$$. Điều này không ảnh hưởng đến sự tồn tại và giá trị của giới hạn tương ứng. Thứ hai, với mọi $$k$$ bắt đầu từ $$s + 1$$, xét đoạn thứ $$k$$ của dãy $$(a_n)$$ định nghĩa ở trên và ký hiệu nó là $$J_k$$. Rõ ràng số chữ số $$0$$ trong các số hạng của $$J_k$$ có chỉ số thuộc $$D$$ trùng với số chữ số $$1$$ trong các số hạng của $$J_k$$ có chỉ số thuộc $$D$$, vì cả hai số đó đều bằng $$\frac{\vert J_k\vert}{2s}$$ (bản gốc ghi $$\vert J_k\vert/s$$ — *ND*).
 
 *Bài tập.* Định nghĩa $$(a_n)$$ là dãy tăng gồm tất cả các số tự nhiên có trọng số nhị phân lẻ (trọng số nhị phân của một số tự nhiên là số chữ số khác $$0$$ trong biểu diễn nhị phân của nó). Dãy này có phải là $$U$$-ngẫu nhiên không? *(D. V. Fomin)*
 
@@ -531,7 +531,7 @@ Chia bất đẳng thức này cho $$m_1 + m_2 + m_3 + \ldots + m_{2k-1}$$, ta n
 
 **(d)** Ta bắt đầu bằng vài định nghĩa hữu ích.
 
-Định nghĩa mật độ của tập hữu hạn $$B \subset \mathbb{N}$$ trong tập hữu hạn $$A \subset \mathbb{N}$$ là thương $$|B \cap A| / |A|$$.
+Định nghĩa mật độ của tập hữu hạn $$B \subset \mathbb{N}$$ trong tập hữu hạn $$A \subset \mathbb{N}$$ là thương $$\vert B \cap A\vert / \vert A\vert$$.
 
 Bây giờ định nghĩa *mật độ tiệm cận* của tập $$B \subset \mathbb{N}$$ trong tập $$A \subset \mathbb{N}$$ là giới hạn của mật độ $$B \cap \mathbb{N}_n$$ trong $$A \cap \mathbb{N}_n$$:
 

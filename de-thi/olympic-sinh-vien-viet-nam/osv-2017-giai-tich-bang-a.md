@@ -144,7 +144,7 @@ tức là $$-1 \leqslant u_{n+1} < 0$$.
 
 Kết luận: $$-1 \leqslant u_n \leqslant 0$$ với mọi $$n \geqslant 2$$ (từ đó, nếu dãy $$(u_n)$$ có giới hạn hữu hạn thì giới hạn không dương).
 
-**Bước 2.** Chứng minh $$\bigl|u_n - (1 - \sqrt{3})\bigr| \leqslant (\sqrt{3}/2)^{n-2}\bigl|u_2 - (1 - \sqrt{3})\bigr|$$ khi $$n \geqslant 2$$.
+**Bước 2.** Chứng minh $$\bigl\vert u_n - (1 - \sqrt{3})\bigr\vert \leqslant (\sqrt{3}/2)^{n-2}\bigl\vert u_2 - (1 - \sqrt{3})\bigr\vert$$ khi $$n \geqslant 2$$.
 
 Ký hiệu $$a = 1 - \sqrt{3}$$. Khi đó $$a$$ là nghiệm âm của phương trình $$a = a^2/2 - 1$$. Ta có
 
@@ -170,7 +170,7 @@ với mọi $$n \geqslant 2$$.
 
 **Bước 3.** Kết luận.
 
-Do $$\sqrt{3}/2 < 1$$ nên $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ khi $$n \to \infty$$. Suy ra $$|u_{n+1} - a| \to 0$$ khi $$n \to \infty$$; tức là, dãy $$(u_n)$$ hội tụ về $$a = 1 - \sqrt{3}$$.
+Do $$\sqrt{3}/2 < 1$$ nên $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ khi $$n \to \infty$$. Suy ra $$\vert u_{n+1} - a\vert \to 0$$ khi $$n \to \infty$$; tức là, dãy $$(u_n)$$ hội tụ về $$a = 1 - \sqrt{3}$$.
 
 </details>
 
@@ -236,7 +236,7 @@ Giải hệ (theo $$c$$ và $$d$$) thu được $$c = 12$$, $$d = -6$$. Vậy, m
 
 **2.** Chỉ ra sự tồn tại của $$\emptyset \ne (a, b) \subset [0, 1]$$.
 
-Vì $$f$$ liên tục nên giả sử phản chứng sẽ đưa đến bất đẳng thức $$|f(x)| \leqslant 4$$ với mọi $$x \in [0, 1]$$. Khi đó
+Vì $$f$$ liên tục nên giả sử phản chứng sẽ đưa đến bất đẳng thức $$\vert f(x)\vert \leqslant 4$$ với mọi $$x \in [0, 1]$$. Khi đó
 
 $$
 \begin{aligned}

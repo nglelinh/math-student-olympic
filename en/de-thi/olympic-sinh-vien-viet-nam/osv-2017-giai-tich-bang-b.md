@@ -137,7 +137,7 @@ $$
 
 that is, $$-1 < u_{n+1} < 0$$. By induction, $$-1 < u_n < 0$$ for all $$n \geqslant 2$$.
 
-**Step 2.** Prove that $$\bigl|u_n - (1 - \sqrt{3})\bigr| \leqslant (\sqrt{3}/2)^{n-2}\bigl|u_2 - (1 - \sqrt{3})\bigr|$$ for $$n \geqslant 2$$.
+**Step 2.** Prove that $$\bigl\vert u_n - (1 - \sqrt{3})\bigr\vert \leqslant (\sqrt{3}/2)^{n-2}\bigl\vert u_2 - (1 - \sqrt{3})\bigr\vert$$ for $$n \geqslant 2$$.
 
 Set $$a = 1 - \sqrt{3}$$. For every $$n \geqslant 1$$,
 
@@ -161,7 +161,7 @@ for all $$n \geqslant 2$$.
 
 **Step 3.** Conclusion.
 
-Since $$\sqrt{3}/2 < 1$$, we have $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ as $$n \to \infty$$. Hence $$|u_{n+1} - a| \to 0$$ as $$n \to \infty$$, meaning that $$(u_n)$$ converges to $$a = 1 - \sqrt{3}$$.
+Since $$\sqrt{3}/2 < 1$$, we have $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ as $$n \to \infty$$. Hence $$\vert u_{n+1} - a\vert \to 0$$ as $$n \to \infty$$, meaning that $$(u_n)$$ converges to $$a = 1 - \sqrt{3}$$.
 
 </details>
 

@@ -357,7 +357,7 @@ $$
 [x_2 - r_2, x_2 + r_2] \subset O_2 \cap (x_1 - r_1, x_1 + r_1).
 $$
 
-Repeating this inductively yields a nested sequence of closed intervals $$[x_n - r_n, x_n + r_n]$$ with $$r_n \in (0, 2^{-n})$$. For all $$m \geqslant n \geqslant 1$$ we have $$|x_n - x_m| \leqslant r_n < 2^{-n}$$, so $$(x_n)_n$$ is Cauchy and converges to some $$x_\infty \in \bigcap_{n \geqslant 1} [x_n - r_n, x_n + r_n] \subset \bigcap_{n \geqslant 1} O_n$$, a contradiction.
+Repeating this inductively yields a nested sequence of closed intervals $$[x_n - r_n, x_n + r_n]$$ with $$r_n \in (0, 2^{-n})$$. For all $$m \geqslant n \geqslant 1$$ we have $$\vert x_n - x_m\vert \leqslant r_n < 2^{-n}$$, so $$(x_n)_n$$ is Cauchy and converges to some $$x_\infty \in \bigcap_{n \geqslant 1} [x_n - r_n, x_n + r_n] \subset \bigcap_{n \geqslant 1} O_n$$, a contradiction.
 
 </details>
 

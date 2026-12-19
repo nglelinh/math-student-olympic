@@ -131,7 +131,7 @@ b) Below is a chain of reasoning leading to a contradiction. Find the wrong step
 <details markdown="1">
 <summary>Problem 2017-1</summary>
 
-*Example:* $$X_1$$ is the annulus ($$\{z \in \mathbb{C} \mid 1 \leqslant |z| \leqslant 2\}$$) with two hairs (line segments) sticking outward from the outer circle. The set $$X_2$$ is the same annulus in the plane with two hairs placed differently: one sticking outward from the outer circle, and the second sticking inward from the inner circle.
+*Example:* $$X_1$$ is the annulus ($$\{z \in \mathbb{C} \mid 1 \leqslant \vert z\vert \leqslant 2\}$$) with two hairs (line segments) sticking outward from the outer circle. The set $$X_2$$ is the same annulus in the plane with two hairs placed differently: one sticking outward from the outer circle, and the second sticking inward from the inner circle.
 </details>
 
 <details markdown="1">
@@ -244,7 +244,7 @@ See the papers: K. S. Sarkaria, "A generalized van Kampen — Flores theorem"[^1
 <details markdown="1">
 <summary>Problem 2018-6</summary>
 
-If two carts can swap places, then at some moment the vector joining their centers is parallel to $$a$$ and longer than $$|a|$$, and lies entirely in $$K$$, which means the translate of $$K$$ by $$a$$ intersects $$K$$.
+If two carts can swap places, then at some moment the vector joining their centers is parallel to $$a$$ and longer than $$\vert a\vert$$, and lies entirely in $$K$$, which means the translate of $$K$$ by $$a$$ intersects $$K$$.
 </details>
 
 <details markdown="1">

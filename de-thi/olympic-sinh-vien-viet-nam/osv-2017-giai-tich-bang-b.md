@@ -137,7 +137,7 @@ $$
 
 tức là $$-1 < u_{n+1} < 0$$. Theo nguyên lý quy nạp, $$-1 < u_n < 0$$ với mọi $$n \geqslant 2$$.
 
-**Bước 2.** Chứng minh $$\bigl|u_n - (1 - \sqrt{3})\bigr| \leqslant (\sqrt{3}/2)^{n-2}\bigl|u_2 - (1 - \sqrt{3})\bigr|$$ khi $$n \geqslant 2$$.
+**Bước 2.** Chứng minh $$\bigl\vert u_n - (1 - \sqrt{3})\bigr\vert \leqslant (\sqrt{3}/2)^{n-2}\bigl\vert u_2 - (1 - \sqrt{3})\bigr\vert$$ khi $$n \geqslant 2$$.
 
 Ký hiệu $$a = 1 - \sqrt{3}$$. Ta có
 
@@ -163,7 +163,7 @@ với mọi $$n \geqslant 2$$.
 
 **Bước 3.** Kết luận.
 
-Do $$\sqrt{3}/2 < 1$$ nên $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ khi $$n \to \infty$$. Suy ra $$|u_{n+1} - a| \to 0$$ khi $$n \to \infty$$; tức là, dãy $$(u_n)$$ hội tụ về $$a = 1 - \sqrt{3}$$.
+Do $$\sqrt{3}/2 < 1$$ nên $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ khi $$n \to \infty$$. Suy ra $$\vert u_{n+1} - a\vert \to 0$$ khi $$n \to \infty$$; tức là, dãy $$(u_n)$$ hội tụ về $$a = 1 - \sqrt{3}$$.
 
 </details>
 
