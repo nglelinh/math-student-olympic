@@ -185,13 +185,13 @@ We show that this representation is irreducible. Since $$\operatorname{char} \ma
 Now we show that the condition that $$\lvert G\rvert $$ is divisible by 5 is necessary for the existence of an irreducible representation $$\rho : G \to \mathrm{GL}_4(\mathbb{F}_2)$$. We have
 
 $$
-|\mathrm{GL}_4(\mathbb{F}_2)| = (2^4 - 1)(2^4 - 2)(2^4 - 4)(2^4 - 8) = 15 \cdot 14 \cdot 12 \cdot 8 = 2^6 \cdot 3^2 \cdot 5 \cdot 7.
+\vert\mathrm{GL}_4(\mathbb{F}_2)\vert = (2^4 - 1)(2^4 - 2)(2^4 - 4)(2^4 - 8) = 15 \cdot 14 \cdot 12 \cdot 8 = 2^6 \cdot 3^2 \cdot 5 \cdot 7.
 $$
 
 Since $$G$$ is abelian, its image under $$\rho$$ is also abelian. Hence, if an operator $$\varphi$$ lies in the image of $$\rho$$, then the set of vectors fixed by $$\varphi$$ is an invariant subspace (with respect to the whole image of $$\rho$$). Note that
 
 $$
-|\mathrm{GL}_3(\mathbb{F}_2)| = (2^3 - 1)(2^3 - 2)(2^3 - 4) = 2^3 \cdot 3 \cdot 7.
+\vert\mathrm{GL}_3(\mathbb{F}_2)\vert = (2^3 - 1)(2^3 - 2)(2^3 - 4) = 2^3 \cdot 3 \cdot 7.
 $$
 
 Hence $$\mathrm{GL}_3(\mathbb{F}_2)$$ has an element of order 7. Since a cyclic group of order 7 in $$\mathrm{GL}_4(\mathbb{F}_2)$$ is a Sylow subgroup, every element of order 7 of $$\mathrm{GL}_4(\mathbb{F}_2)$$ is conjugate to an element of $$\mathrm{GL}_3(\mathbb{F}_2)$$, that is, has a fixed vector. By what was said above, this contradicts the irreducibility of $$\rho$$. Hence the image of $$\rho$$ contains no element of order 7.

@@ -77,7 +77,7 @@ is at least $$2n$$.
 **Problem 2001-4.** Prove that for every real function $$f$$ continuous on $$[0, 1]$$, there exists a number $$a$$ such that
 
 $$
-\int_0^1 \frac{dx}{|f(x) - a|} = \infty .
+\int_0^1 \frac{dx}{\vert f(x) - a\vert} = \infty .
 $$
 
 *(S. Konyagin)*
@@ -133,7 +133,7 @@ has a finite integral over $$[0, +\infty)$$.
 **Problem 2006-6.** Let $$f$$ be an infinitely differentiable function on $$\mathbb{R}^2$$. Let $$U$$ be an open disc such that
 
 $$
-\iint_{U \times U} \frac{|f(x) - f(y)|}{|x - y|^3}\, dx\, dy < \infty, \qquad \text{where} \quad \frac{|f(x) - f(y)|}{|x - y|^3} := 0 \ \text{when} \ x = y.
+\iint_{U \times U} \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3}\, dx\, dy < \infty, \qquad \text{where} \quad \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3} := 0 \ \text{when} \ x = y.
 $$
 
 Prove that $$f$$ is constant on $$U$$.
@@ -159,7 +159,7 @@ Prove that $$f$$ is constant on $$U$$.
 **Problem 2007-3.** Prove that for every real $$n \times n$$ matrix $$A = (a_{ij})$$ the following inequality holds:
 
 $$
-|\det(I + A)| \leqslant \exp\left(\operatorname{trace} A + \frac{1}{2}\sum_{i,j=1}^{n} a_{ij}^2\right).
+\vert\det(I + A)\vert \leqslant \exp\left(\operatorname{trace} A + \frac{1}{2}\sum_{i,j=1}^{n} a_{ij}^2\right).
 $$
 
 *(Carleman's inequality)*
@@ -187,7 +187,7 @@ The authors thank A. Moskvin, R. Avdeev and S. Konyagin for providing their solu
 Introduce the function $$g(T) := \int_0^T f(t)\, dt$$. Then the assumption implies $$0 \leqslant g(t) \leqslant t$$ for all $$t > 0$$. For $$M > 0$$
 
 $$
-\int_0^M \frac{f(t)\, dt}{1 + t^2} = \int_0^M \frac{g'(t)\, dt}{1 + t^2} = \int_0^M \frac{dg(t)}{1 + t^2} = \left.\frac{g(t)}{1 + t^2}\right|_0^M + \int_0^M \frac{2tg(t)\, dt}{(1 + t^2)^2} .
+\int_0^M \frac{f(t)\, dt}{1 + t^2} = \int_0^M \frac{g'(t)\, dt}{1 + t^2} = \int_0^M \frac{dg(t)}{1 + t^2} = \left.\frac{g(t)}{1 + t^2}\right\vert_0^M + \int_0^M \frac{2tg(t)\, dt}{(1 + t^2)^2} .
 $$
 
 Let us estimate this integral. The first term in the last expression tends to 0 as $$M \to \infty$$. The integrand of the second term is positive and bounded by an integrable function on $$[0, +\infty)$$:
@@ -274,7 +274,7 @@ $$
 where $$\varrho$$ is a non-negative smooth function with support in $$U$$ and integral equal to 1. It remains only to note that for fixed $$\varepsilon > 0$$ and $$\delta < \varepsilon$$, the integrals of $$\vert x - y\vert ^{-3}\vert f_\delta(x) - f_\delta(y)\vert $$ over $$(1 - \varepsilon)U \times (1 - \varepsilon)U$$ are finite (then the functions $$f_\delta$$ are constant in $$(1 - \varepsilon)U$$, so their limit $$f$$ equals some constant almost everywhere). This is clear from the estimate
 
 $$
-\iint_{(1-\varepsilon)U \times (1-\varepsilon)U} \frac{|f_\delta(x) - f_\delta(y)|}{|x - y|^3}\, dx\, dy \leqslant \iint_{U \times U} \frac{|f(x) - f(y)|}{|x - y|^3}\, dx\, dy,
+\iint_{(1-\varepsilon)U \times (1-\varepsilon)U} \frac{\vert f_\delta(x) - f_\delta(y)\vert}{\vert x - y\vert^3}\, dx\, dy \leqslant \iint_{U \times U} \frac{\vert f(x) - f(y)\vert}{\vert x - y\vert^3}\, dx\, dy,
 $$
 
 obtained directly from the definition of $$f_\delta$$, noting that $$x + \delta u,\, y + \delta u \in U$$ when $$x, y \in (1 - \varepsilon)U$$, $$u \in U$$, $$\delta < \varepsilon$$.
@@ -610,7 +610,7 @@ $$
 *Hint.* The set of points of continuity of a function $$f$$ is
 
 $$
-\bigcap_{n=1}^{\infty} \bigcup_{k=1}^{\infty} \left\{x : |f(y_1) - f(y_2)| < \frac{1}{n} \ \text{when} \ x - \frac{1}{k} < y_1 < y_2 < x + \frac{1}{k}\right\}.
+\bigcap_{n=1}^{\infty} \bigcup_{k=1}^{\infty} \left\{x : \vert f(y_1) - f(y_2)\vert < \frac{1}{n} \ \text{when} \ x - \frac{1}{k} < y_1 < y_2 < x + \frac{1}{k}\right\}.
 $$
 
 (b) The derivative of every differentiable function has a point of continuity.

@@ -50,7 +50,7 @@ d) Tìm $$c(2)$$.
 **Bài 2.** Với ma trận vuông thực $$B$$ cấp $$d$$, đặt
 
 $$
-\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{|Bx|}{|x|}.
+\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{\vert Bx\vert}{\vert x\vert}.
 $$
 
 Bất đẳng thức

@@ -274,7 +274,7 @@ $$
 and
 
 $$
-\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{|a|^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt
+\int_0^A x^2 e^{a(n-1)x} \, dx < \frac{1}{\vert a\vert^3 (n - 1)^3} \int_0^{\infty} t^2 e^{-t} \, dt
 $$
 
 we get (i′) in the case $$a < 0$$.

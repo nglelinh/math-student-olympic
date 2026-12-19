@@ -48,7 +48,7 @@ $$
 **Bài 4.** Cho $$\alpha$$ là số vô tỷ. Chứng minh rằng tồn tại vô hạn phân số tối giản $$\dfrac{p}{q}$$ ($$p \in \mathbb{Z}, q \in \mathbb{N}$$) thỏa mãn
 
 $$
-\left|\alpha - \frac{p}{q}\right| < \frac{1}{q^2}.
+\left\vert\alpha - \frac{p}{q}\right\vert < \frac{1}{q^2}.
 $$
 </div>
 
@@ -307,7 +307,7 @@ $$
 **Bài 2.** Hàm số $$f(x, y)$$ được xác định bởi bảng giá trị sau:
 
 $$
-\begin{array}{c|ccccc}
+\begin{array}{c\vert ccccc}
 x \backslash y & 0 & 1 & 2 & 3 & 4 \\ \hline
 4 & 5 & 4 & 3 & 2 & 1 \\
 3 & 4 & 5 & 4 & 3 & 2 \\

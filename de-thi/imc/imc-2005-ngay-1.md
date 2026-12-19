@@ -34,7 +34,7 @@ S_n = \{(x_1, x_2, \ldots, x_n) : \forall i\ x_i \in \{0, 1, 2\}\}
 $$
 
 $$
-A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ |\{x_i, x_{i+1}, x_{i+2}\}| \neq 1\}
+A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ \vert\{x_i, x_{i+1}, x_{i+2}\}\vert \neq 1\}
 $$
 
 và
@@ -52,7 +52,7 @@ Chứng minh rằng $$\vert A_{n+1}\vert = 3 \cdot \vert B_n\vert$$.
 **Bài 3.** Cho $$f : \mathbb{R} \to [0, \infty)$$ là một hàm khả vi liên tục. Chứng minh rằng
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} |f'(x)| \left(\int_0^1 f(x)\,dx\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} \vert f'(x)\vert \left(\int_0^1 f(x)\,dx\right)^2.
 $$
 </div>
 
@@ -70,7 +70,7 @@ và
 **Bài 5.** Cho $$f : (0, \infty) \to \mathbb{R}$$ là một hàm khả vi liên tục hai lần sao cho
 
 $$
-|f''(x) + 2x f'(x) + (x^2 + 1) f(x)| \le 1
+\vert f''(x) + 2x f'(x) + (x^2 + 1) f(x)\vert \le 1
 $$
 
 với mọi $$x$$. Chứng minh rằng $$\lim_{x \to \infty} f(x) = 0$$.
@@ -223,7 +223,7 @@ $$
 Khi đó
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f |f'| \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f \vert f'\vert \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
 $$
 </details>
 
@@ -301,13 +301,13 @@ Ta chứng minh rằng nếu $$h$$ là một hàm khả vi liên tục sao cho $
 Gọi $$M$$ là một chặn trên của $$\vert h'(x) + x h(x)\vert$$ và đặt $$p(x) = h(x) e^{x^2/2}$$. (Hàm $$e^{-x^2/2}$$ là một nghiệm của phương trình vi phân $$u'(x) + x u(x) = 0$$.) Khi đó
 
 $$
-|p'(x)| = |h'(x) + x h(x)| e^{x^2/2} \le M e^{x^2/2}
+\vert p'(x)\vert = \vert h'(x) + x h(x)\vert e^{x^2/2} \le M e^{x^2/2}
 $$
 
 và
 
 $$
-|h(x)| = \frac{|p(x)|}{e^{x^2/2}} = \frac{\left|p(0) + \int_0^x p'\right|}{e^{x^2/2}} \le \frac{|p(0)| + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
+\vert h(x)\vert = \frac{\vert p(x)\vert}{e^{x^2/2}} = \frac{\left\vert p(0) + \int_0^x p'\right\vert}{e^{x^2/2}} \le \frac{\vert p(0)\vert + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
 $$
 
 Vì $$\lim_{x \to \infty} e^{x^2/2} = \infty$$ và $$\lim_{x \to \infty} \frac{\int_0^x e^{t^2/2}\,dt}{e^{x^2/2}} = 0$$ (theo quy tắc L'Hôpital), suy ra $$\lim_{x \to \infty} h(x) = 0$$.

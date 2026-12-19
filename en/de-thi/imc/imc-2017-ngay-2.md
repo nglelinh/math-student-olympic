@@ -89,17 +89,17 @@ Since $$\lim_{x \to +\infty} f(x) = L$$, there exists a $$K_1 \geqslant 0$$ such
 
 $$
 \begin{aligned}
-\left|\int_0^1 f(nx)\,dx - L\right| &= \left|\frac{1}{n} \int_0^n f(x)\,dx - L\right| = \left|\frac{1}{n} \int_0^n (f - L)\right| \\
-&\leqslant \frac{1}{n} \int_0^n |f - L| = \frac{1}{n} \left(\int_0^{K_1} |f - L| + \int_{K_1}^n |f - L|\right) \\
-&< \frac{1}{n} \left(\int_0^{K_1} |f - L| + \int_{K_1}^n \frac{\varepsilon}{2}\right) \\
-&= \frac{1}{n} \int_0^{K_1} |f - L| + \frac{n - K_1}{n} \cdot \frac{\varepsilon}{2} < \frac{1}{n} \int_0^{K_1} |f - L| + \frac{\varepsilon}{2}.
+\left\vert\int_0^1 f(nx)\,dx - L\right\vert &= \left\vert\frac{1}{n} \int_0^n f(x)\,dx - L\right\vert = \left\vert\frac{1}{n} \int_0^n (f - L)\right\vert \\
+&\leqslant \frac{1}{n} \int_0^n \vert f - L\vert = \frac{1}{n} \left(\int_0^{K_1} \vert f - L\vert + \int_{K_1}^n \vert f - L\vert\right) \\
+&< \frac{1}{n} \left(\int_0^{K_1} \vert f - L\vert + \int_{K_1}^n \frac{\varepsilon}{2}\right) \\
+&= \frac{1}{n} \int_0^{K_1} \vert f - L\vert + \frac{n - K_1}{n} \cdot \frac{\varepsilon}{2} < \frac{1}{n} \int_0^{K_1} \vert f - L\vert + \frac{\varepsilon}{2}.
 \end{aligned}
 $$
 
 If $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} \vert f - L\vert$$ then the first term is at most $$\frac{\varepsilon}{2}$$. Then for $$n \geqslant K := \max(K_1, K_2)$$ we have
 
 $$
-\left|\int_0^1 f(nx)\,dx - L\right| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
+\left\vert\int_0^1 f(nx)\,dx - L\right\vert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
 $$
 
 *Case 2:* $$L = +\infty$$. Take an arbitrary real $$M$$; we need a $$K \geqslant 0$$ such that $$\int_0^1 f(nx)\,dx > M$$ for every $$n \geqslant K$$.
@@ -276,13 +276,13 @@ for any fixed $$x, y \in [0, 1)$$ and $$\lambda \in (0, 1)$$. Hence $$g$$ is con
 In fact, let us work on the space $$C([0, 1 - \varepsilon])$$ with any fixed $$\varepsilon \in (0, 1)$$, $$\|\cdot\|$$ being the supremum norm on $$[0, 1 - \varepsilon]$$. Then for a fixed function $$h$$ and $$\|\phi - h\| < \delta$$ we have
 
 $$
-\sup_{x \in [0, 1 - \varepsilon]} |\Phi(h)(x) - \Phi(\phi)(x)| = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left|1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right| \leqslant C(e^\delta - 1) < 2C\delta
+\sup_{x \in [0, 1 - \varepsilon]} \vert\Phi(h)(x) - \Phi(\phi)(x)\vert = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left\vert1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right\vert \leqslant C(e^\delta - 1) < 2C\delta
 $$
 
 for $$\delta > 0$$ small enough. Hence $$\Phi$$ is continuous on $$C([0, 1 - \varepsilon])$$. Let us assume for contradiction that $$\Phi(g) \neq g$$. Hence there exist $$\eta > 0$$ and $$x_0 \in [0, 1 - \varepsilon]$$ such that $$\vert\Phi(g)(x_0) - g(x_0)\vert > \eta$$. There exists $$\delta > 0$$ such that $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ whenever $$\|\phi - g\| < \delta$$. Take $$n_0$$ so large that $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ for all $$n \geqslant n_0$$. Hence $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. On the other hand, we have
 
 $$
-|f_{n+1}(x_0) - \Phi(g)(x_0)| \geqslant |\Phi(g)(x_0) - g(x_0)| - |g(x_0) - f_{n+1}(x_0)| > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,
+\vert f_{n+1}(x_0) - \Phi(g)(x_0)\vert \geqslant \vert\Phi(g)(x_0) - g(x_0)\vert - \vert g(x_0) - f_{n+1}(x_0)\vert > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,
 $$
 
 contradiction. So $$\Phi(g) = g$$.

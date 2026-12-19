@@ -138,7 +138,7 @@ $$
 trong đó
 
 $$
-D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle|\ \begin{array}{c} a_1 \ge a_2 \ge \dots \ge a_n \ge 0, \\ b_1 \ge b_2 \ge \dots \ge b_n \ge 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
+D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle\vert\ \begin{array}{c} a_1 \ge a_2 \ge \dots \ge a_n \ge 0, \\ b_1 \ge b_2 \ge \dots \ge b_n \ge 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
 $$
 
 ($$\lambda_{2n-1}$$ là độ đo Lebesgue trên siêu phẳng).
@@ -174,7 +174,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 14.** Cho $$p(t) = \sum_{k=1}^{N} c_k e^{i \lambda_k t}$$, $$\lambda_k \in \mathbb{R}$$, là một đa thức mũ. Giả sử biết rằng trên đoạn $$[0, 1]$$ ta có $$|p(t)| \le 1$$ ở mọi nơi trừ một tập hợp có độ đo $$\mu \ll 1$$. Hãy ước lượng $$\max_{[0, 1]} |p|$$ càng tốt càng tốt (trong ước lượng chỉ được chứa $$\mu$$ và $$N$$!).
+**Bài 14.** Cho $$p(t) = \sum_{k=1}^{N} c_k e^{i \lambda_k t}$$, $$\lambda_k \in \mathbb{R}$$, là một đa thức mũ. Giả sử biết rằng trên đoạn $$[0, 1]$$ ta có $$\vert p(t)\vert \le 1$$ ở mọi nơi trừ một tập hợp có độ đo $$\mu \ll 1$$. Hãy ước lượng $$\max_{[0, 1]} \vert p\vert$$ càng tốt càng tốt (trong ước lượng chỉ được chứa $$\mu$$ và $$N$$!).
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -189,14 +189,14 @@ $$
 **Bài 16.** Có tồn tại ánh xạ liên tục $$\gamma : [0, 1] \to \mathbb{R}^n$$ sao cho
 
 $$
-|\gamma(x) - \gamma(y)| \ge \sqrt{|x - y|} \quad \text{với mọi } x, y \in [0, 1]
+\vert\gamma(x) - \gamma(y)\vert \ge \sqrt{\vert x - y\vert} \quad \text{với mọi } x, y \in [0, 1]
 $$
 
 hay không?
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 17.** Chứng minh rằng với mọi $$n \in \mathbb{N}$$ và $$\varepsilon > 0$$, tồn tại $$N = N(n, \varepsilon)$$ sao cho nếu một đường gấp khúc có các đỉnh $$x_1, \dots, x_N$$ trong không gian $$\mathbb{R}^n$$ thỏa mãn $$|x_i - x_{i+1}| \le 1$$ với mọi $$i$$, thì có ít nhất một đỉnh $$x_k$$ có khoảng cách tới bao lồi của tập $$\{x_i \mid i \ne k\}$$ nhỏ hơn $$\varepsilon$$.
+**Bài 17.** Chứng minh rằng với mọi $$n \in \mathbb{N}$$ và $$\varepsilon > 0$$, tồn tại $$N = N(n, \varepsilon)$$ sao cho nếu một đường gấp khúc có các đỉnh $$x_1, \dots, x_N$$ trong không gian $$\mathbb{R}^n$$ thỏa mãn $$\vert x_i - x_{i+1}\vert \le 1$$ với mọi $$i$$, thì có ít nhất một đỉnh $$x_k$$ có khoảng cách tới bao lồi của tập $$\{x_i \mid i \ne k\}$$ nhỏ hơn $$\varepsilon$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -271,7 +271,7 @@ trong đó $$n \in \mathbb{N}$$, còn $$p_1, p_0$$ là các hàm liên tục tu�
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 24.** Với hai trường vectơ trơn $$f(x)$$ và $$g(x)$$ trong $$\mathbb{R}^n$$ ($$n \ge 1$$), định nghĩa “tích” (móc Lie) của chúng là $$[f, g] = g_x f - f_x g$$ ($$f_x$$ và $$g_x$$ là các ma trận Jacobi). Ta gọi một quỹ đạo $$x(\cdot)$$ của một trường vectơ là *$$\varepsilon$$-nằm ngang* nếu tồn tại vectơ $$c$$ sao cho $$|x(t) - c| < \varepsilon$$ với mọi $$t \in \mathbb{R}^1$$, và là *$$\varepsilon$$-thẳng đứng* nếu độ đo của khoảng tồn tại cực đại của nó nhỏ hơn $$\varepsilon$$. Chứng minh rằng với mọi $$\varepsilon > 0$$, tồn tại các trường vectơ giải tích $$f$$ và $$g$$ trong $$\mathbb{R}^n$$ sao cho mọi quỹ đạo của chúng đều $$\varepsilon$$-nằm ngang, trong khi mọi quỹ đạo của trường vectơ:
+**Bài 24.** Với hai trường vectơ trơn $$f(x)$$ và $$g(x)$$ trong $$\mathbb{R}^n$$ ($$n \ge 1$$), định nghĩa “tích” (móc Lie) của chúng là $$[f, g] = g_x f - f_x g$$ ($$f_x$$ và $$g_x$$ là các ma trận Jacobi). Ta gọi một quỹ đạo $$x(\cdot)$$ của một trường vectơ là *$$\varepsilon$$-nằm ngang* nếu tồn tại vectơ $$c$$ sao cho $$\vert x(t) - c\vert < \varepsilon$$ với mọi $$t \in \mathbb{R}^1$$, và là *$$\varepsilon$$-thẳng đứng* nếu độ đo của khoảng tồn tại cực đại của nó nhỏ hơn $$\varepsilon$$. Chứng minh rằng với mọi $$\varepsilon > 0$$, tồn tại các trường vectơ giải tích $$f$$ và $$g$$ trong $$\mathbb{R}^n$$ sao cho mọi quỹ đạo của chúng đều $$\varepsilon$$-nằm ngang, trong khi mọi quỹ đạo của trường vectơ:
 
 a) $$f + g$$,
 

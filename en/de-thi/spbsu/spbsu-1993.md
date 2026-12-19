@@ -138,7 +138,7 @@ $$
 where
 
 $$
-D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle|\ \begin{array}{c} a_1 \ge a_2 \ge \dots \ge a_n \ge 0, \\ b_1 \ge b_2 \ge \dots \ge b_n \ge 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
+D = \left\{(a_1, \dots, a_n, b_1, \dots, b_n)\ \middle\vert\ \begin{array}{c} a_1 \ge a_2 \ge \dots \ge a_n \ge 0, \\ b_1 \ge b_2 \ge \dots \ge b_n \ge 0, \\ \sum a_i + \sum b_i = 1 \end{array}\right\}
 $$
 
 ($$\lambda_{2n-1}$$ is Lebesgue measure on the hyperplane).
@@ -174,7 +174,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 14.** Let $$p(t) = \sum_{k=1}^{N} c_k e^{i \lambda_k t}$$, $$\lambda_k \in \mathbb{R}$$, be an exponential polynomial. Suppose that on $$[0, 1]$$ we have $$|p(t)| \le 1$$ everywhere except on a set of measure $$\mu \ll 1$$. Estimate $$\max_{[0, 1]} |p|$$ as sharply as possible (the bound may depend only on $$\mu$$ and $$N$$!).
+**Problem 14.** Let $$p(t) = \sum_{k=1}^{N} c_k e^{i \lambda_k t}$$, $$\lambda_k \in \mathbb{R}$$, be an exponential polynomial. Suppose that on $$[0, 1]$$ we have $$\vert p(t)\vert \le 1$$ everywhere except on a set of measure $$\mu \ll 1$$. Estimate $$\max_{[0, 1]} \vert p\vert$$ as sharply as possible (the bound may depend only on $$\mu$$ and $$N$$!).
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -189,12 +189,12 @@ $$
 **Problem 16.** Does there exist a continuous map $$\gamma : [0, 1] \to \mathbb{R}^n$$ such that
 
 $$
-|\gamma(x) - \gamma(y)| \ge \sqrt{|x - y|} \quad \text{for all } x, y \in [0, 1]?
+\vert\gamma(x) - \gamma(y)\vert \ge \sqrt{\vert x - y\vert} \quad \text{for all } x, y \in [0, 1]?
 $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 17.** Prove that for any $$n \in \mathbb{N}$$ and $$\varepsilon > 0$$, there exists $$N = N(n, \varepsilon)$$ such that if a polygonal chain with vertices $$x_1, \dots, x_N$$ in $$\mathbb{R}^n$$ satisfies $$|x_i - x_{i+1}| \le 1$$ for all $$i$$, then for at least one vertex $$x_k$$ its distance to the convex hull of $$\{x_i \mid i \ne k\}$$ is less than $$\varepsilon$$.
+**Problem 17.** Prove that for any $$n \in \mathbb{N}$$ and $$\varepsilon > 0$$, there exists $$N = N(n, \varepsilon)$$ such that if a polygonal chain with vertices $$x_1, \dots, x_N$$ in $$\mathbb{R}^n$$ satisfies $$\vert x_i - x_{i+1}\vert \le 1$$ for all $$i$$, then for at least one vertex $$x_k$$ its distance to the convex hull of $$\{x_i \mid i \ne k\}$$ is less than $$\varepsilon$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -269,7 +269,7 @@ where $$n \in \mathbb{N}$$ and $$p_1, p_0$$ are continuous $$\omega$$-periodic f
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 24.** For two smooth vector fields $$f(x)$$ and $$g(x)$$ in $$\mathbb{R}^n$$ ($$n \ge 1$$), define their “product” (Lie bracket) by $$[f, g] = g_x f - f_x g$$ (where $$f_x$$ and $$g_x$$ are Jacobian matrices). Call a trajectory $$x(\cdot)$$ of a vector field *$$\varepsilon$$-horizontal* if there exists a vector $$c$$ such that $$|x(t) - c| < \varepsilon$$ for all $$t \in \mathbb{R}^1$$, and *$$\varepsilon$$-vertical* if the measure of its maximal interval of existence is less than $$\varepsilon$$. Prove that for every $$\varepsilon > 0$$, there exist analytic vector fields $$f$$ and $$g$$ in $$\mathbb{R}^n$$ whose trajectories are all $$\varepsilon$$-horizontal, while all trajectories of:
+**Problem 24.** For two smooth vector fields $$f(x)$$ and $$g(x)$$ in $$\mathbb{R}^n$$ ($$n \ge 1$$), define their “product” (Lie bracket) by $$[f, g] = g_x f - f_x g$$ (where $$f_x$$ and $$g_x$$ are Jacobian matrices). Call a trajectory $$x(\cdot)$$ of a vector field *$$\varepsilon$$-horizontal* if there exists a vector $$c$$ such that $$\vert x(t) - c\vert < \varepsilon$$ for all $$t \in \mathbb{R}^1$$, and *$$\varepsilon$$-vertical* if the measure of its maximal interval of existence is less than $$\varepsilon$$. Prove that for every $$\varepsilon > 0$$, there exist analytic vector fields $$f$$ and $$g$$ in $$\mathbb{R}^n$$ whose trajectories are all $$\varepsilon$$-horizontal, while all trajectories of:
 
 a) $$f + g$$,
 

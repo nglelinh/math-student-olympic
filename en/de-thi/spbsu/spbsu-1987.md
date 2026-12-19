@@ -107,7 +107,7 @@ holds.
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 6.** *(A. L. Volberg).* Let $$\overline{D} = \{z : |z| \le 1\}$$, and let $$(p_1, p_2)$$ and $$(q_1, q_2)$$ be two pairs of polynomials such that the polynomials in each pair have no common zeros in $$\overline{D}$$.
+**Problem 6.** *(A. L. Volberg).* Let $$\overline{D} = \{z : \vert z\vert \le 1\}$$, and let $$(p_1, p_2)$$ and $$(q_1, q_2)$$ be two pairs of polynomials such that the polynomials in each pair have no common zeros in $$\overline{D}$$.
 
 1) Prove that there exist polynomials $$x_1, x_2$$ such that $$p_1 x_1 + p_2 x_2$$ and $$q_1 x_1 + q_2 x_2$$ have no zeros in $$\overline{D}$$.
 
@@ -256,7 +256,7 @@ Set $$\delta_1 = \frac{1}{4}$$. Define $$\Gamma_2$$ as the three-segment polygon
 **Problem 16.** *(A. V. Osipov).* Let $$u \in C^2([0, 1])$$ satisfy $$u(0) = u(1) = 0$$. Then
 
 $$
-\int_0^1 \left|\frac{u''(t)}{u(t)}\right| dt > 4
+\int_0^1 \left\vert\frac{u''(t)}{u(t)}\right\vert dt > 4
 $$
 
 (if the integral diverges, the inequality is considered satisfied). Show that this bound is sharp, i.e., the right-hand side cannot be replaced by $$4 + \varepsilon$$.

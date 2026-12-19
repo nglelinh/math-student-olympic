@@ -89,17 +89,17 @@ Vì $$\lim_{x \to +\infty} f(x) = L$$, tồn tại $$K_1 \geqslant 0$$ sao cho $
 
 $$
 \begin{aligned}
-\left|\int_0^1 f(nx)\,dx - L\right| &= \left|\frac{1}{n} \int_0^n f(x)\,dx - L\right| = \left|\frac{1}{n} \int_0^n (f - L)\right| \\
-&\leqslant \frac{1}{n} \int_0^n |f - L| = \frac{1}{n} \left(\int_0^{K_1} |f - L| + \int_{K_1}^n |f - L|\right) \\
-&< \frac{1}{n} \left(\int_0^{K_1} |f - L| + \int_{K_1}^n \frac{\varepsilon}{2}\right) \\
-&= \frac{1}{n} \int_0^{K_1} |f - L| + \frac{n - K_1}{n} \cdot \frac{\varepsilon}{2} < \frac{1}{n} \int_0^{K_1} |f - L| + \frac{\varepsilon}{2}.
+\left\vert\int_0^1 f(nx)\,dx - L\right\vert &= \left\vert\frac{1}{n} \int_0^n f(x)\,dx - L\right\vert = \left\vert\frac{1}{n} \int_0^n (f - L)\right\vert \\
+&\leqslant \frac{1}{n} \int_0^n \vert f - L\vert = \frac{1}{n} \left(\int_0^{K_1} \vert f - L\vert + \int_{K_1}^n \vert f - L\vert\right) \\
+&< \frac{1}{n} \left(\int_0^{K_1} \vert f - L\vert + \int_{K_1}^n \frac{\varepsilon}{2}\right) \\
+&= \frac{1}{n} \int_0^{K_1} \vert f - L\vert + \frac{n - K_1}{n} \cdot \frac{\varepsilon}{2} < \frac{1}{n} \int_0^{K_1} \vert f - L\vert + \frac{\varepsilon}{2}.
 \end{aligned}
 $$
 
 Nếu $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} \vert f - L\vert$$ thì số hạng đầu tiên không vượt quá $$\frac{\varepsilon}{2}$$. Vậy với $$n \geqslant K := \max(K_1, K_2)$$ ta có
 
 $$
-\left|\int_0^1 f(nx)\,dx - L\right| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
+\left\vert\int_0^1 f(nx)\,dx - L\right\vert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
 $$
 
 *Trường hợp 2:* $$L = +\infty$$. Lấy số thực $$M$$ tùy ý; ta cần tìm $$K \geqslant 0$$ sao cho $$\int_0^1 f(nx)\,dx > M$$ với mọi $$n \geqslant K$$.
@@ -276,13 +276,13 @@ với mọi $$x, y \in [0, 1)$$ và $$\lambda \in (0, 1)$$. Do đó $$g$$ lồi,
 Thật vậy, xét không gian $$C([0, 1 - \varepsilon])$$ với $$\varepsilon \in (0, 1)$$ cố định và chuẩn supremum $$\|\cdot\|$$ trên $$[0, 1 - \varepsilon]$$. Với hàm $$h$$ cố định và $$\|\phi - h\| < \delta$$ ta có
 
 $$
-\sup_{x \in [0, 1 - \varepsilon]} |\Phi(h)(x) - \Phi(\phi)(x)| = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left|1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right| \leqslant C(e^\delta - 1) < 2C\delta
+\sup_{x \in [0, 1 - \varepsilon]} \vert\Phi(h)(x) - \Phi(\phi)(x)\vert = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left\vert1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right\vert \leqslant C(e^\delta - 1) < 2C\delta
 $$
 
 khi $$\delta > 0$$ đủ nhỏ. Do đó $$\Phi$$ liên tục trên $$C([0, 1 - \varepsilon])$$. Giả sử phản chứng $$\Phi(g) \neq g$$. Khi đó tồn tại $$\eta > 0$$ và $$x_0 \in [0, 1 - \varepsilon]$$ sao cho $$\vert\Phi(g)(x_0) - g(x_0)\vert > \eta$$. Chọn $$\delta > 0$$ sao cho $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ mỗi khi $$\|\phi - g\| < \delta$$. Lấy $$n_0$$ đủ lớn để $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ với mọi $$n \geqslant n_0$$. Khi đó $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. Mặt khác,
 
 $$
-|f_{n+1}(x_0) - \Phi(g)(x_0)| \geqslant |\Phi(g)(x_0) - g(x_0)| - |g(x_0) - f_{n+1}(x_0)| > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,
+\vert f_{n+1}(x_0) - \Phi(g)(x_0)\vert \geqslant \vert\Phi(g)(x_0) - g(x_0)\vert - \vert g(x_0) - f_{n+1}(x_0)\vert > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,
 $$
 
 mâu thuẫn. Vậy $$\Phi(g) = g$$.

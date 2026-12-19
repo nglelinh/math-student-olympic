@@ -26,13 +26,13 @@ permalink: /de-thi/imc/imc-2005-ngay-2/
 **Bài 1.** Cho $$f(x) = x^2 + bx + c$$, trong đó $$b$$ và $$c$$ là các số thực, và đặt
 
 $$
-M = \{x \in \mathbb{R} : |f(x)| < 1\}.
+M = \{x \in \mathbb{R} : \vert f(x)\vert < 1\}.
 $$
 
 Rõ ràng tập $$M$$ hoặc rỗng hoặc gồm các khoảng mở rời nhau. Ký hiệu tổng độ dài của các khoảng đó là $$\vert M\vert$$. Chứng minh rằng
 
 $$
-|M| \le 2\sqrt{2}.
+\vert M\vert \le 2\sqrt{2}.
 $$
 </div>
 
@@ -59,7 +59,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 5.** Tìm tất cả các số $$r > 0$$ sao cho với mọi hàm khả vi $$f : \mathbb{R}^2 \to \mathbb{R}$$ thỏa mãn $$|\operatorname{grad} f(0, 0)| = 1$$ và $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$ với mọi $$u, v \in \mathbb{R}^2$$, giá trị lớn nhất của $$f$$ trên hình tròn $$\{u \in \mathbb{R}^2 : |u| \le r\}$$ đạt được tại đúng một điểm.
+**Bài 5.** Tìm tất cả các số $$r > 0$$ sao cho với mọi hàm khả vi $$f : \mathbb{R}^2 \to \mathbb{R}$$ thỏa mãn $$\vert\operatorname{grad} f(0, 0)\vert = 1$$ và $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert \le \vert u - v\vert$$ với mọi $$u, v \in \mathbb{R}^2$$, giá trị lớn nhất của $$f$$ trên hình tròn $$\{u \in \mathbb{R}^2 : \vert u\vert \le r\}$$ đạt được tại đúng một điểm.
 
 ($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ là vectơ gradient của $$f$$ tại điểm $$u$$. Với vectơ $$u = (a, b)$$, $$\vert u\vert = \sqrt{a^2 + b^2}$$.)
 </div>
@@ -84,7 +84,7 @@ Nếu $$d \ge 1$$ thì $$f(x) \ge 1$$ với mọi $$x$$, $$M = \varnothing$$ và
 Nếu $$-1 < d < 1$$ thì $$f(x) > -1$$ với mọi $$x$$,
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left|x + \frac{b}{2}\right| < \sqrt{1 - d}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left\vert x + \frac{b}{2}\right\vert < \sqrt{1 - d}
 $$
 
 do đó
@@ -96,25 +96,25 @@ $$
 và
 
 $$
-|M| = 2\sqrt{1 - d} < 2\sqrt{2}.
+\vert M\vert = 2\sqrt{1 - d} < 2\sqrt{2}.
 $$
 
 Nếu $$d \le -1$$ thì
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{|d| - 1} < \left|x + \frac{b}{2}\right| < \sqrt{|d| + 1}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{\vert d\vert - 1} < \left\vert x + \frac{b}{2}\right\vert < \sqrt{\vert d\vert + 1}
 $$
 
 do đó
 
 $$
-M = \left(-\frac{b}{2} - \sqrt{|d| + 1}, -\frac{b}{2} - \sqrt{|d| - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{|d| - 1}, -\frac{b}{2} + \sqrt{|d| + 1}\right)
+M = \left(-\frac{b}{2} - \sqrt{\vert d\vert + 1}, -\frac{b}{2} - \sqrt{\vert d\vert - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{\vert d\vert - 1}, -\frac{b}{2} + \sqrt{\vert d\vert + 1}\right)
 $$
 
 và
 
 $$
-|M| = 2\left(\sqrt{|d| + 1} - \sqrt{|d| - 1}\right) = 2\frac{(|d| + 1) - (|d| - 1)}{\sqrt{|d| + 1} + \sqrt{|d| - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
+\vert M\vert = 2\left(\sqrt{\vert d\vert + 1} - \sqrt{\vert d\vert - 1}\right) = 2\frac{(\vert d\vert + 1) - (\vert d\vert - 1)}{\sqrt{\vert d\vert + 1} + \sqrt{\vert d\vert - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
 $$
 </details>
 

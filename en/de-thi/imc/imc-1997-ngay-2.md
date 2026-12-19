@@ -110,13 +110,13 @@ $$
 and
 
 $$
-2(f'(x))^2 \sqrt{f(x)} = 2(4c^2 x^2 + O(x^3)) |x| \sqrt{c + O(x)}.
+2(f'(x))^2 \sqrt{f(x)} = 2(4c^2 x^2 + O(x^3)) \vert x\vert \sqrt{c + O(x)}.
 $$
 
 $$g$$ is bounded because
 
 $$
-\frac{2(f'(x))^2 \sqrt{f(x)}}{|x|^3} \xrightarrow[x \to 0]{} 8c^{5/2} \neq 0
+\frac{2(f'(x))^2 \sqrt{f(x)}}{\vert x\vert^3} \xrightarrow[x \to 0]{} 8c^{5/2} \neq 0
 $$
 
 and $$f'(x)^2 - 2f(x)f''(x) = O(x^3)$$.

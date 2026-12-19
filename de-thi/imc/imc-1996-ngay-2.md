@@ -64,7 +64,7 @@ $$
 (ii) Chứng minh rằng tồn tại một hằng số dương $$c$$ sao cho với mọi $$x \in [1, \infty)$$, ta có
 
 $$
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| \leqslant \frac{c}{x}.
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert \leqslant \frac{c}{x}.
 $$
 </div>
 
@@ -208,8 +208,8 @@ Sự hội tụ đúng vì $$h \sum_{n=1}^{\infty} f(nh)$$ là tổng Riemann c�
 
 $$
 \begin{aligned}
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| &= \left| \sum_{n=1}^{\infty} \left( hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right) - \int_0^{\frac{h}{2}} f(t) \, dt \right| \\
-&\leqslant \sum_{n=1}^{\infty} \left| hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right| + \int_0^{\frac{h}{2}} f(t) \, dt.
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert &= \left\vert \sum_{n=1}^{\infty} \left( hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right) - \int_0^{\frac{h}{2}} f(t) \, dt \right\vert \\
+&\leqslant \sum_{n=1}^{\infty} \left\vert hf(nh) - \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} f(t) \, dt \right\vert + \int_0^{\frac{h}{2}} f(t) \, dt.
 \end{aligned}
 \tag{1}
 $$
@@ -229,7 +229,7 @@ $$
 Từ (1), (2) và (3) (với $$b = \frac{h}{2}$$ và $$(b - t)^2 \leqslant \frac{h^2}{4}$$), ta thu được
 
 $$
-\left| \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right| \leqslant \sum_{n=1}^{\infty} h^2 \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} |f''(t)| \, dt + O(h^2) = h^2 \int_{\frac{h}{2}}^{\infty} |f''(t)| \, dt + O(h^2) = O(h^2) = O(x^{-1}).
+\left\vert \sum_{n=1}^{\infty} \frac{nx}{(n^2 + x)^2} - \frac{1}{2} \right\vert \leqslant \sum_{n=1}^{\infty} h^2 \int_{nh - \frac{h}{2}}^{nh + \frac{h}{2}} \vert f''(t)\vert \, dt + O(h^2) = h^2 \int_{\frac{h}{2}}^{\infty} \vert f''(t)\vert \, dt + O(h^2) = O(h^2) = O(x^{-1}).
 $$
 </details>
 

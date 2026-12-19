@@ -30,7 +30,7 @@ permalink: /de-thi/imc/imc-2017-ngay-1/
 **Bài 2.** Cho $$f : \mathbb{R} \to (0, \infty)$$ là một hàm khả vi, và giả sử tồn tại một hằng số $$L > 0$$ sao cho
 
 $$
-|f'(x) - f'(y)| \leqslant L|x - y|
+\vert f'(x) - f'(y)\vert \leqslant L\vert x - y\vert
 $$
 
 với mọi $$x, y$$. Chứng minh rằng
@@ -139,7 +139,7 @@ $$
 Nếu $$d < 0$$ thì áp dụng $$f'(x + t) \leqslant d + Lt = -\vert d\vert + Lt$$ và lặp lại lập luận tương tự:
 
 $$
-f(x) > f(x) - f\bigl(x + \tfrac{|d|}{L}\bigr) = \int_0^{|d|/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{|d|/L} (|d| - Lt)\,dt = \frac{d^2}{2L}.
+f(x) > f(x) - f\bigl(x + \tfrac{\vert d\vert}{L}\bigr) = \int_0^{\vert d\vert/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{\vert d\vert/L} (\vert d\vert - Lt)\,dt = \frac{d^2}{2L}.
 $$
 </details>
 
@@ -243,7 +243,7 @@ Do đó tồn tại $$b \in M$$ sao cho $$f(b) \neq 0$$ và $$f(\eta b) \neq 0$$
 Đếm hai lần các phần tử của $$M \setminus \{1\}$$, từ Khẳng định ta suy ra
 
 $$
-|A|(|A| - 1) \geqslant |M \setminus \{1\}| = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
+\vert A\vert(\vert A\vert - 1) \geqslant \vert M \setminus \{1\}\vert = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
 $$
 
 suy ra $$\vert A\vert > k - 1$$, tức là $$\vert A\vert \geqslant k$$.

@@ -111,7 +111,7 @@ b) any continuous function $$S \to \mathbb{R}$$ is constant.
 **Problem 10.** For $$q > 1$$, put
 
 $$
-F(t) = \int_{x_1(t)}^{x_2(t)} \frac{x\,dx}{\sqrt{1 + tx - |x|^q}},
+F(t) = \int_{x_1(t)}^{x_2(t)} \frac{x\,dx}{\sqrt{1 + tx - \vert x\vert^q}},
 $$
 
 where $$x_1$$ and $$x_2$$ are the roots of the denominator. Clearly, $$x_{1,2}(0) = \mp 1$$ and $$F(0) = 0$$.

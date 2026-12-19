@@ -174,7 +174,7 @@ $$
 It intersects the parabola again at ordinate $$y_1 = -\dfrac{2p^2}{y_0} - y_0$$. The enclosed area is
 
 $$
-S(y_0) = \int_{y_0}^{y_1} \left(x(y) - \frac{y^2}{2p}\right) dy = \frac{(y_1 - y_0)^3}{12p} = \frac{2}{3p}\left(\frac{p^2}{|y_0|} + |y_0|\right)^3.
+S(y_0) = \int_{y_0}^{y_1} \left(x(y) - \frac{y^2}{2p}\right) dy = \frac{(y_1 - y_0)^3}{12p} = \frac{2}{3p}\left(\frac{p^2}{\vert y_0\vert} + \vert y_0\vert\right)^3.
 $$
 
 By AM–GM, $$\dfrac{p^2}{\vert y_0\vert} + \vert y_0\vert \geqslant 2p$$, with equality if and only if $$\vert y_0\vert = p$$, i.e. $$M_0 = \left(\dfrac{p}{2},\, \pm p\right)$$ (minimum area $$\dfrac{16}{3}p^2$$).

@@ -34,7 +34,7 @@ S_n = \{(x_1, x_2, \ldots, x_n) : \forall i\ x_i \in \{0, 1, 2\}\}
 $$
 
 $$
-A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ |\{x_i, x_{i+1}, x_{i+2}\}| \neq 1\}
+A_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 2\ \vert\{x_i, x_{i+1}, x_{i+2}\}\vert \neq 1\}
 $$
 
 and
@@ -52,7 +52,7 @@ Prove that $$\vert A_{n+1}\vert = 3 \cdot \vert B_n\vert$$.
 **Problem 3.** Let $$f : \mathbb{R} \to [0, \infty)$$ be a continuously differentiable function. Prove that
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} |f'(x)| \left(\int_0^1 f(x)\,dx\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0)\int_0^1 f(x)\,dx \le \max_{0 \le x \le 1} \vert f'(x)\vert \left(\int_0^1 f(x)\,dx\right)^2.
 $$
 </div>
 
@@ -70,7 +70,7 @@ and
 **Problem 5.** Let $$f : (0, \infty) \to \mathbb{R}$$ be a twice continuously differentiable function such that
 
 $$
-|f''(x) + 2x f'(x) + (x^2 + 1) f(x)| \le 1
+\vert f''(x) + 2x f'(x) + (x^2 + 1) f(x)\vert \le 1
 $$
 
 for all $$x$$. Prove that $$\lim_{x \to \infty} f(x) = 0$$.
@@ -223,7 +223,7 @@ $$
 Then
 
 $$
-\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f |f'| \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
+\int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx = \int_0^1 2(-F) f f' \le \int_0^1 2(-F) f \vert f'\vert \le M \int_0^1 2(-F) f = M \cdot [-F^2]_0^1 = M \left(\int_0^1 f\right)^2.
 $$
 </details>
 
@@ -301,13 +301,13 @@ We prove that if $$h$$ is a continuously differentiable function such that $$h'(
 Let $$M$$ be an upper bound for $$\vert h'(x) + x h(x)\vert$$ and let $$p(x) = h(x) e^{x^2/2}$$. (The function $$e^{-x^2/2}$$ is a solution of the differential equation $$u'(x) + x u(x) = 0$$.) Then
 
 $$
-|p'(x)| = |h'(x) + x h(x)| e^{x^2/2} \le M e^{x^2/2}
+\vert p'(x)\vert = \vert h'(x) + x h(x)\vert e^{x^2/2} \le M e^{x^2/2}
 $$
 
 and
 
 $$
-|h(x)| = \frac{|p(x)|}{e^{x^2/2}} = \frac{\left|p(0) + \int_0^x p'\right|}{e^{x^2/2}} \le \frac{|p(0)| + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
+\vert h(x)\vert = \frac{\vert p(x)\vert}{e^{x^2/2}} = \frac{\left\vert p(0) + \int_0^x p'\right\vert}{e^{x^2/2}} \le \frac{\vert p(0)\vert + M \int_0^x e^{x^2/2}\,dx}{e^{x^2/2}}.
 $$
 
 Since $$\lim_{x \to \infty} e^{x^2/2} = \infty$$ and $$\lim_{x \to \infty} \frac{\int_0^x e^{t^2/2}\,dt}{e^{x^2/2}} = 0$$ (by L'Hôpital's rule), this implies $$\lim_{x \to \infty} h(x) = 0$$.

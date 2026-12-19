@@ -23,7 +23,7 @@ permalink: /de-thi/imc/imc-2018-ngay-2/
 ## Đề thi
 
 <div class="textbook-statement" markdown="1">
-**Bài 6.** Cho $$k$$ là một số nguyên dương. Tìm số nguyên dương $$n$$ nhỏ nhất sao cho tồn tại $$k$$ vectơ khác không $$v_1, \ldots, v_k$$ trong $$\mathbb{R}^n$$ mà với mọi cặp chỉ số $$i, j$$ thỏa mãn $$|i - j| > 1$$, hai vectơ $$v_i$$ và $$v_j$$ trực giao.
+**Bài 6.** Cho $$k$$ là một số nguyên dương. Tìm số nguyên dương $$n$$ nhỏ nhất sao cho tồn tại $$k$$ vectơ khác không $$v_1, \ldots, v_k$$ trong $$\mathbb{R}^n$$ mà với mọi cặp chỉ số $$i, j$$ thỏa mãn $$\vert i - j\vert > 1$$, hai vectơ $$v_i$$ và $$v_j$$ trực giao.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -36,7 +36,7 @@ $$
 Chứng minh rằng chuỗi sau hội tụ:
 
 $$
-\sum_{n=0}^{\infty} |a_{n+1} - a_n|. \tag{1}
+\sum_{n=0}^{\infty} \vert a_{n+1} - a_n\vert. \tag{1}
 $$
 </div>
 
@@ -100,7 +100,7 @@ Cận dưới suy trực tiếp từ hệ thức truy hồi: $$a_n = \sqrt[3]{a_
 Bây giờ so sánh $$\vert a_{n+2} - a_{n+1}\vert$$ với $$\vert a_{n+1} - a_n\vert$$. Áp dụng $$x^3 - y^3 = (x - y)(x^2 + xy + y^2)$$, $$x^2 - y^2 = (x - y)(x + y)$$ và hệ thức truy hồi:
 
 $$
-(a_{n+2}^2 + a_{n+2} a_{n+1} + a_{n+1}^2) \cdot |a_{n+2} - a_{n+1}| = |a_{n+2}^3 - a_{n+1}^3| = |(a_{n+1}^2 - 8) - (a_n^2 - 8)| = |a_{n+1} + a_n| \cdot |a_{n+1} - a_n|.
+(a_{n+2}^2 + a_{n+2} a_{n+1} + a_{n+1}^2) \cdot \vert a_{n+2} - a_{n+1}\vert = \vert a_{n+2}^3 - a_{n+1}^3\vert = \vert(a_{n+1}^2 - 8) - (a_n^2 - 8)\vert = \vert a_{n+1} + a_n\vert \cdot \vert a_{n+1} - a_n\vert.
 $$
 
 Ở vế trái ta có
@@ -112,19 +112,19 @@ $$
 ở vế phải
 
 $$
-|a_{n+1} + a_n| \leqslant 4.
+\vert a_{n+1} + a_n\vert \leqslant 4.
 $$
 
 Do đó,
 
 $$
-|a_{n+2} - a_{n+1}| \leqslant \frac{4}{3 \cdot 4^{2/3}} |a_{n+1} - a_n| = \frac{\sqrt[3]{4}}{3} |a_{n+1} - a_n|.
+\vert a_{n+2} - a_{n+1}\vert \leqslant \frac{4}{3 \cdot 4^{2/3}} \vert a_{n+1} - a_n\vert = \frac{\sqrt[3]{4}}{3} \vert a_{n+1} - a_n\vert.
 $$
 
 Bằng quy nạp đơn giản suy ra
 
 $$
-|a_{n+1} - a_n| < \left(\frac{\sqrt[3]{4}}{3}\right)^{n-1} |a_2 - a_1|.
+\vert a_{n+1} - a_n\vert < \left(\frac{\sqrt[3]{4}}{3}\right)^{n-1} \vert a_2 - a_1\vert.
 $$
 
 Vì vậy chuỗi $$\sum_{n=0}^{\infty} \vert a_{n+1} - a_n\vert$$ bị chặn trên bởi một chuỗi cấp số nhân có công bội $$\dfrac{\sqrt[3]{4}}{3} < 1$$; do đó chuỗi hội tụ.

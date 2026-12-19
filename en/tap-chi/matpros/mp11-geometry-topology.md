@@ -25,7 +25,7 @@ Below are the problems of the olympiad in geometry and topology, together with a
 **Problem 2005-1.** Points $$O, A_1, \ldots, A_s$$ and numbers $$m_1, \ldots, m_s$$ are fixed in the plane. The *moment of inertia with respect to the line $$l$$* of the system $$A_1, \ldots, A_s$$, $$m_1, \ldots, m_s$$ is the number
 
 $$
-I(l) = m_1 |A_1 l|^2 + \cdots + m_s |A_s l|^2,
+I(l) = m_1 \vert A_1 l\vert^2 + \cdots + m_s \vert A_s l\vert^2,
 $$
 
 where $$\vert A_i l\vert $$ is the distance from the point $$A_i$$ to the line $$l$$. We consider the lines $$l$$ in the plane passing through the point $$O$$. Let $$I_+$$ and $$I_-$$ be the largest and smallest values of the moment of inertia $$I(l)$$ respectively (possibly $$I_+ = I_-$$). Take a line $$l_+$$ such that $$I(l_+) = I_+$$. Prove that
@@ -102,7 +102,7 @@ Recall [9, §22, 23] that if $$P$$ is a common point of two parametrized curves 
 **Problem 2006-4.** (a) Let $$\gamma(t)$$ be an infinitely differentiable plane curve and $$\alpha(t)$$ the line tangent to it at the point $$P = \gamma(0) = \alpha(0)$$. Suppose that the lengths of the velocity vectors of the curve $$\gamma(t)$$ and of the line $$\alpha(t)$$ equal 1 at every moment (that is, the curve $$\gamma(t)$$ and the line $$\alpha(t)$$ travel a distance $$\tau$$ in any time interval of length $$\tau$$). Prove that the magnitude $$\vert \gamma''(0)\vert $$ of the acceleration of the curve $$\gamma(t)$$ at the point $$P$$ equals
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)),
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)),
 $$
 
 where $$\rho$$ is the distance.
@@ -110,7 +110,7 @@ where $$\rho$$ is the distance.
 (b) Consider the upper half-plane model of Lobachevsky geometry [1, I.10.1], [7, §3], [6, §3]. Let $$\gamma(t)$$ be the curve given by the equation $$y = 1$$ (a horizontal Euclidean line) and $$\alpha(t)$$ the line tangent to $$\gamma(t)$$ (in the sense of Lobachevsky geometry) at the point $$\gamma(0) = \alpha(0) = (0, 1)$$. Suppose that both the curve $$\gamma(t)$$ and the line $$\alpha(t)$$ travel a distance $$\tau$$ (in the sense of Lobachevsky geometry) in any time interval of length $$\tau$$. Compute the quantity
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)),
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)),
 $$
 
 where $$\rho$$ is the distance in the Lobachevsky plane.
@@ -244,13 +244,13 @@ $$
 Noting that $$\alpha(0) = \gamma(0)$$ and $$\alpha'(0) = \gamma'(0)$$, we obtain
 
 $$
-\rho(\gamma(t), \alpha(t)) = |\gamma(t) - \alpha(t)| = \left|\frac{t^2}{2}\gamma''(0) + o(t^2)\right| = \frac{t^2}{2}|\gamma''(0)| + o(t^2).
+\rho(\gamma(t), \alpha(t)) = \vert\gamma(t) - \alpha(t)\vert = \left\vert\frac{t^2}{2}\gamma''(0) + o(t^2)\right\vert = \frac{t^2}{2}\vert\gamma''(0)\vert + o(t^2).
 $$
 
 This implies the required equality
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)) = |\gamma''(0)|.
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)) = \vert\gamma''(0)\vert.
 $$
 
 The answer to part (b): 1.
@@ -266,7 +266,7 @@ The lines of the Lobachevsky plane in the model under consideration are the Eucl
 If the points of the Lobachevsky plane are regarded as complex numbers with positive imaginary part, then the formula for the distance between the points $$z_1$$ and $$z_2$$ can be written in the following form [6, Problem 3.31]:
 
 $$
-\rho(z_1, z_2) = \ln \frac{|z_2 - \bar z_1| + |z_2 - z_1|}{|z_2 - \bar z_1| - |z_2 - z_1|}.
+\rho(z_1, z_2) = \ln \frac{\vert z_2 - \bar z_1\vert + \vert z_2 - z_1\vert}{\vert z_2 - \bar z_1\vert - \vert z_2 - z_1\vert}.
 $$
 
 Now we turn to the solution of part (b). In the coordinates $$(x, y)$$, the curve $$\gamma(t)$$ has the form $$\gamma(t) = (t, 1)$$. Indeed, the image of this parametrized curve is as required, and its parameter equals the arc length. The tangent line (in the Lobachevsky sense) $$\alpha(t)$$ (to the curve $$\gamma(t)$$) in the model under consideration is the semicircle $$x^2 + y^2 = 1$$, $$y > 0$$. Computing the arc length of this semicircle in the Lobachevsky metric, we find its parametrization:
@@ -278,13 +278,13 @@ $$
 Using the formula for the distance between points given above, one can write $$\rho(\gamma(t), \alpha(t))$$ explicitly in terms of $$t$$. Since we do not need the function itself but only its second derivative at zero, the computation can be simplified by expanding $$\alpha(t)$$ in a series in $$t$$ and discarding terms of order higher than 2. We obtain $$\alpha(t) = \left(t, 1 - \dfrac{t^2}{2}\right) + o(t^2)$$. Hence
 
 $$
-\rho(\gamma(t), \alpha(t)) = \left|\ln\left(1 - \frac{t^2}{2}\right)\right| + o(t^2) = \frac{t^2}{2} + o(t^2).
+\rho(\gamma(t), \alpha(t)) = \left\vert\ln\left(1 - \frac{t^2}{2}\right)\right\vert + o(t^2) = \frac{t^2}{2} + o(t^2).
 $$
 
 Finally we obtain the answer:
 
 $$
-\left.\frac{d^2}{dt^2}\right|_{t=0} \rho(\gamma(t), \alpha(t)) = 1.
+\left.\frac{d^2}{dt^2}\right\vert_{t=0} \rho(\gamma(t), \alpha(t)) = 1.
 $$
 
 **Remark.** The curvature of a curve in Euclidean space is usually defined as the magnitude of the acceleration vector when moving along this curve with a velocity of magnitude 1. So how can one define the curvature of a curve in a "non-Euclidean" space (that is, a space with a non-Euclidean Riemannian metric)? Here too one can define it as the length of the acceleration vector of a point moving along this curve with a velocity of magnitude 1. But to do this, one has to redefine differentiation itself in this space. It turns out that the acceleration vector cannot be defined as the vector whose coordinates are the second derivatives of the coordinates of the point with respect to time. For the definition of the "right", "covariant" differentiation, see [10], [1, I, §§ 28, 29], [12].

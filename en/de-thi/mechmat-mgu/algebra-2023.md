@@ -136,13 +136,13 @@ Consider the set of pairwise products $$S = H_1H_2$$. Let $$s = h_1h_2 \in S$$. 
 **Solution.** Consider a homomorphism $$\varphi : G \to (\{\pm 1\}, \cdot)$$. It can be interpreted as a one-dimensional complex character of the group $$G$$. Let $$\psi$$ be the character of the representation of $$G$$ on the group algebra $$\mathbb{C}G$$ by conjugations. It is easy to see that $$\psi(g) = \lvert Z(g)\rvert $$ is the order of the centralizer. Indeed, the matrix of this representation is the matrix of the permutation of the elements of the group by conjugation by the element $$g$$, and its trace is the number of elements fixed by this permutation. We use the fact that the size of the conjugacy class $$\lvert C(g)\rvert $$ equals $$\lvert C(g)\rvert  = \frac{\lvert G\rvert }{\lvert Z(g)\rvert }$$. We obtain
 
 $$
-\sum_{g \in G} \frac{1}{|C(g)|}\,\varphi(g) = \frac{1}{|G|}\sum_{g \in G} |Z(g)|\,\varphi(g) = \frac{1}{|G|}\sum_{g \in G} \psi(g)\,\varphi(g) \geqslant 0.
+\sum_{g \in G} \frac{1}{\vert C(g)\vert}\,\varphi(g) = \frac{1}{\vert G\vert}\sum_{g \in G} \vert Z(g)\vert\,\varphi(g) = \frac{1}{\vert G\vert}\sum_{g \in G} \psi(g)\,\varphi(g) \geqslant 0.
 $$
 
 The last inequality holds because the right-hand side equals the multiplicity of the irreducible representation with character $$\varphi$$ in the representation with character $$\psi$$. But the sum
 
 $$
-\sum_{g \in G} \frac{1}{|C(g)|}\,\varphi(g)
+\sum_{g \in G} \frac{1}{\vert C(g)\vert}\,\varphi(g)
 $$
 
 equals the number of conjugacy classes in the kernel minus the number of conjugacy classes not in the kernel.

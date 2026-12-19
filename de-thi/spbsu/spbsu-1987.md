@@ -105,7 +105,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 6.** *(A. L. Volberg).* Cho $$\overline{D} = \{z : |z| \le 1\}$$, còn $$(p_1, p_2)$$ và $$(q_1, q_2)$$ là hai cặp đa thức sao cho các đa thức trong mỗi cặp không có nghiệm chung trên $$\overline{D}$$.
+**Bài 6.** *(A. L. Volberg).* Cho $$\overline{D} = \{z : \vert z\vert \le 1\}$$, còn $$(p_1, p_2)$$ và $$(q_1, q_2)$$ là hai cặp đa thức sao cho các đa thức trong mỗi cặp không có nghiệm chung trên $$\overline{D}$$.
 
 1) Chứng minh rằng tồn tại các đa thức $$x_1, x_2$$ sao cho các đa thức $$p_1 x_1 + p_2 x_2$$ và $$q_1 x_1 + q_2 x_2$$ không có nghiệm trên $$\overline{D}$$.
 
@@ -254,7 +254,7 @@ trong đó $$(f \vee g)(x) = \max(f(x), g(x))$$.
 **Bài 16.** *(A. V. Osipov).* Cho hàm số $$u \in C^2([0, 1])$$ thỏa mãn $$u(0) = u(1) = 0$$. Khi đó
 
 $$
-\int_0^1 \left|\frac{u''(t)}{u(t)}\right| dt > 4
+\int_0^1 \left\vert\frac{u''(t)}{u(t)}\right\vert dt > 4
 $$
 
 (nếu tích phân phân kỳ, bất đẳng thức được coi là thỏa mãn). Chứng minh rằng đánh giá này là sắc nét, tức là không thể thay vế phải bởi $$4 + \varepsilon$$.

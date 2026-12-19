@@ -301,28 +301,28 @@ At least one of the last four index sets is not empty. If $$I(+, +) \neq \varnot
 Now let $$1 \leqslant p < \infty$$. Then using i) for every $$j \in I(+, -)$$ we get $$\vert x_j + y_j\vert = y_j - 1 + x_j + 1 \geqslant \vert y_j\vert - 1 + \max_i x_i$$. Hence
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{for every } k \in I(-, +) \text{ and } j \in I(+, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{for every } k \in I(-, +) \text{ and } j \in I(+, -).
 $$
 
 Similarly
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{for every } k \in I(+, -) \text{ and } j \in I(-, +);
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{for every } k \in I(+, -) \text{ and } j \in I(-, +);
 $$
 
 $$
-|x_j + y_j|^p \geqslant |y_j| + |x_j|^p \qquad \text{for every } j \in I(+, +) \cup I(-, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert + \vert x_j\vert^p \qquad \text{for every } j \in I(+, +) \cup I(-, -).
 $$
 
 Assume that $$\sum_{j \in I(+, -)} 1 \geqslant \sum_{j \in I(-, +)} 1$$. Then
 
 $$
 \begin{aligned}
-\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (|x_j + y_j|^p - |x_j|^p) + \left(\sum_{j \in I(+,-)} |x_j + y_j|^p - \sum_{k \in I(-,+)} |x_k|^p\right) \\
-&\quad + \left(\sum_{j \in I(-,+)} |x_j + y_j|^p - \sum_{k \in I(+,-)} |x_k|^p\right) \\
-&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} |y_j| + \sum_{j \in I(+,-)} (|y_j| - 1) \\
-&\quad + \left(\sum_{j \in I(-,+)} (|y_j| - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
-&= \sum_{i=1}^{n} |y_i| - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
+\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (\vert x_j + y_j\vert^p - \vert x_j\vert^p) + \left(\sum_{j \in I(+,-)} \vert x_j + y_j\vert^p - \sum_{k \in I(-,+)} \vert x_k\vert^p\right) \\
+&\quad + \left(\sum_{j \in I(-,+)} \vert x_j + y_j\vert^p - \sum_{k \in I(+,-)} \vert x_k\vert^p\right) \\
+&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} \vert y_j\vert + \sum_{j \in I(+,-)} (\vert y_j\vert - 1) \\
+&\quad + \left(\sum_{j \in I(-,+)} (\vert y_j\vert - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
+&= \sum_{i=1}^{n} \vert y_i\vert - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
 \end{aligned}
 $$
 

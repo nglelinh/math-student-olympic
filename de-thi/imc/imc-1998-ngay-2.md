@@ -30,13 +30,13 @@ permalink: /de-thi/imc/imc-1998-ngay-2/
 **Bài 2.** *(20 điểm)* Cho
 
 $$
-\mathcal{P} = \left\{f : f(x) = \sum_{k=0}^{3} a_k x^k,\; a_k \in \mathbb{R},\; |f(\pm 1)| \le 1,\; \left|f\left(\pm\frac{1}{2}\right)\right| \le 1\right\}.
+\mathcal{P} = \left\{f : f(x) = \sum_{k=0}^{3} a_k x^k,\; a_k \in \mathbb{R},\; \vert f(\pm 1)\vert \le 1,\; \left\vert f\left(\pm\frac{1}{2}\right)\right\vert \le 1\right\}.
 $$
 
 Hãy tính
 
 $$
-\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)|
+\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} \vert f''(x)\vert
 $$
 
 và tìm tất cả các đa thức $$f \in \mathcal{P}$$ đạt cận trên đúng nói trên.
@@ -120,13 +120,13 @@ $$
 Khi đó với mọi $$f \in \mathcal{P}$$,
 
 $$
-f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad |f''(x)| \le \sum_{k=0}^{3} |l_k''(x)|.
+f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad \vert f''(x)\vert \le \sum_{k=0}^{3} \vert l_k''(x)\vert.
 $$
 
 Vì $$f''$$ là hàm bậc nhất nên $$\max_{-1 \le x \le 1} \vert f''(x)\vert$$ đạt được tại $$x = -1$$ hoặc $$x = 1$$. Không mất tính tổng quát, giả sử đạt tại $$x = 1$$. Khi đó
 
 $$
-\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)| = \sum_{k=0}^{3} |l_k''(1)|.
+\sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} \vert f''(x)\vert = \sum_{k=0}^{3} \vert l_k''(1)\vert.
 $$
 
 Để dấu bằng xảy ra với đa thức cực trị $$f_*$$, ta cần $$f_*(x_k) = \operatorname{sign} l_k''(1)$$ với $$k = 0, 1, 2, 3$$. Dễ kiểm tra rằng $$\{l_k''(1)\}_{k=0}^{3}$$ đan dấu, nên $$f_*(x_k) = (-1)^{k-1}$$ ($$k = 0, \ldots, 3$$). Do đó $$f_*(x) = T_3(x) = 4x^3 - 3x$$ (đa thức Chebyshev loại một), và $$f_*''(1) = 24$$. Đa thức cực trị còn lại (ứng với $$x = -1$$) là $$-T_3(x)$$.
@@ -209,7 +209,7 @@ Vì $$c_n \to \infty$$, với mọi $$\varepsilon > 0$$ chỉ có hữu hạn đ
 Dễ xây dựng dãy $$(\beta_n)$$ thỏa mãn $$0 < \beta_n \le b_n$$, $$\beta_n \to 0$$ và $$\sum_{n=1}^{\infty} \beta_n = \infty$$. Chọn các điểm phân biệt $$a_1, a_2, \ldots \in (0, 1)$$ sao cho các khoảng $$I_n = (a_n - \beta_n,\, a_n + \beta_n)$$ phủ mỗi điểm của $$(0, 1)$$ vô số lần (điều này làm được vì tổng độ dài $$2\sum \beta_n = \infty$$). Khi đó với mọi $$x_0 \in (0, 1)$$ có $$f(x_0) = 0$$ và mọi $$\varepsilon > 0$$, tồn tại $$n$$ sao cho $$\beta_n < \varepsilon$$ và $$x_0 \in I_n$$, kéo theo
 
 $$
-\frac{|f(a_n) - f(x_0)|}{|a_n - x_0|} > \frac{b_n}{\beta_n} \ge 1.
+\frac{\vert f(a_n) - f(x_0)\vert}{\vert a_n - x_0\vert} > \frac{b_n}{\beta_n} \ge 1.
 $$
 
 Do đó $$f$$ không khả vi tại $$x_0$$.

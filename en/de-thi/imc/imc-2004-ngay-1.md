@@ -23,7 +23,7 @@ The Day 1 paper consists of 6 problems, numbered from 1 to 6 (20 points each). T
 ## Problems
 
 <div class="textbook-statement" markdown="1">
-**Problem 1.** Let $$S$$ be an infinite set of real numbers such that $$|s_1 + s_2 + \cdots + s_k| < 1$$ for every finite subset $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Show that $$S$$ is countable. *[20 points]*
+**Problem 1.** Let $$S$$ be an infinite set of real numbers such that $$\vert s_1 + s_2 + \cdots + s_k\vert < 1$$ for every finite subset $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Show that $$S$$ is countable. *[20 points]*
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -54,7 +54,7 @@ b) Let $$l_n$$ be the length of $$S_n$$. Find $$\lim_{n \to \infty} l_n$$. *[10 
 **Problem 5.** Let $$X$$ be a set of $$\binom{2k - 4}{k - 2} + 1$$ real numbers, $$k \ge 2$$. Prove that there exists a monotone sequence $$\{x_i\}_{i=1}^k \subseteq X$$ such that
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1|
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert
 $$
 
 for all $$i = 2, \ldots, k - 1$$. *[20 points]*
@@ -162,7 +162,7 @@ The given condition becomes $$\sum_{X \in S} f(X) = 0$$ for any sphere $$S$$ whi
 We have
 
 $$
-0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (|\mathcal{S}(A, B, C)| - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
+0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (\vert\mathcal{S}(A, B, C)\vert - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
 $$
 
 since the values of $$A, B, C$$ appear $$\vert\mathcal{S}(A, B, C)\vert$$ times each and the other values appear only once.
@@ -195,13 +195,13 @@ which easily leads to $$f(A) = f(B) = f(C) = f(D) = 0$$, contradicting the defin
 **Lemma.** Let $$k, l \ge 2$$, let $$X$$ be a set of $$\binom{k + l - 4}{k - 2} + 1$$ real numbers. Then either $$X$$ contains an increasing sequence $$\{x_i\}_{i=1}^k \subseteq X$$ of length $$k$$ and
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, k - 1,
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, k - 1,
 $$
 
 or $$X$$ contains a decreasing sequence $$\{x_i\}_{i=1}^l \subseteq X$$ of length $$l$$ and
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, l - 1.
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, l - 1.
 $$
 
 *Proof of the lemma.* We use induction on $$k + l$$. In case $$k = 2$$ or $$l = 2$$ the lemma is obviously true.
@@ -215,7 +215,7 @@ $$
 Since $$\binom{k + l - 4}{k - 2} = \binom{k + (l - 1) - 4}{k - 2} + \binom{(k - 1) + l - 4}{(k - 1) - 2}$$, we can see that either
 
 $$
-|X_m| \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{or} \qquad |X_M| \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
+\vert X_m\vert \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{or} \qquad \vert X_M\vert \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
 $$
 
 In the first case we apply the inductive assumption to $$X_m$$ and either obtain a decreasing sequence of length $$l$$ with the required properties (in this case the inductive step is made), or obtain an increasing sequence $$\{x_i\}_{i=1}^{k-1} \subseteq X_m$$ of length $$k - 1$$. Then we note that the sequence $$\{x_1, x_2, \ldots, x_{k-1}, M\} \subseteq X$$ has length $$k$$ and all the required properties.
@@ -236,11 +236,11 @@ Now we investigate the behavior near infinity. We have $$\operatorname{Re}(\log(
 
 $$
 \begin{aligned}
-\left|\sum (\log z)^{-4}\right| &\le \sum |\log z|^{-4} = \sum (\log |z| + 2\pi i n)^{-4} + O(1) \\
+\left\vert\sum (\log z)^{-4}\right\vert &\le \sum \vert\log z\vert^{-4} = \sum (\log \vert z\vert + 2\pi i n)^{-4} + O(1) \\
 &= \int_{-\infty}^{\infty} (c + 2\pi i x)^{-4}\,dx + O(1) \\
 &= c^{-4} \int_{-\infty}^{\infty} (1 + 2\pi i x / c)^{-4}\,dx + O(1) \\
 &= c^{-3} \int_{-\infty}^{\infty} (1 + 2\pi i t)^{-4}\,dt + O(1) \\
-&\le \alpha (\log |z|)^{-3}
+&\le \alpha (\log \vert z\vert)^{-3}
 \end{aligned}
 $$
 
@@ -267,7 +267,7 @@ Another way is to compute $$g(z) = \sum \frac{1}{(\log z)^2}$$ first. In the sam
 A more straightforward, though tedious way to find the constants is computing the first four terms of the Laurent series of $$f$$ around $$z = 1$$. For that branch of the logarithm which vanishes at $$1$$, for all $$\vert w\vert < \frac{1}{2}$$ we have
 
 $$
-\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(|w|^5);
+\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(\vert w\vert^5);
 $$
 
 after some computation, one can obtain

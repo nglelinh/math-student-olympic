@@ -50,7 +50,7 @@ d) Find $$c(2)$$.
 **Problem 2.** For a real $$d \times d$$ square matrix $$B$$, define
 
 $$
-\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{|Bx|}{|x|}.
+\|B\| = \sup_{x \in \mathbb{R}^d \setminus \{0\}} \frac{\vert Bx\vert}{\vert x\vert}.
 $$
 
 Is the inequality

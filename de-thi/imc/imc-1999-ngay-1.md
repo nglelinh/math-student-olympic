@@ -42,7 +42,7 @@ hay không? *(20 điểm)*
 **Bài 3.** Giả sử hàm $$f : \mathbb{R} \to \mathbb{R}$$ thỏa mãn bất đẳng thức
 
 $$
-\left| \sum_{k=1}^{n} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right| \le 1 \tag{1}
+\left\vert \sum_{k=1}^{n} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right\vert \le 1 \tag{1}
 $$
 
 với mọi số nguyên dương $$n$$ và mọi $$x, y \in \mathbb{R}$$. Chứng minh rằng $$f$$ là hàm hằng. *(20 điểm)*
@@ -57,10 +57,10 @@ với mọi số nguyên dương $$n$$ và mọi $$x, y \in \mathbb{R}$$. Chứn
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Bài 6.** a) Với mỗi $$1 < p < \infty$$, hãy tìm hằng số $$c_p < \infty$$ sao cho: với mọi hàm khả vi liên tục $$f : [-1, 1] \to \mathbb{R}$$ thỏa $$f(1) > f(-1)$$ và $$|f'(y)| \le 1$$ trên $$[-1, 1]$$, tồn tại $$x \in [-1, 1]$$ có $$f'(x) > 0$$ và
+**Bài 6.** a) Với mỗi $$1 < p < \infty$$, hãy tìm hằng số $$c_p < \infty$$ sao cho: với mọi hàm khả vi liên tục $$f : [-1, 1] \to \mathbb{R}$$ thỏa $$f(1) > f(-1)$$ và $$\vert f'(y)\vert \le 1$$ trên $$[-1, 1]$$, tồn tại $$x \in [-1, 1]$$ có $$f'(x) > 0$$ và
 
 $$
-|f(y) - f(x)| \le c_p (f'(x))^{1/p} |y - x| \qquad \forall y \in [-1, 1].
+\vert f(y) - f(x)\vert \le c_p (f'(x))^{1/p} \vert y - x\vert \qquad \forall y \in [-1, 1].
 $$
 
 *(10 điểm)*
@@ -113,19 +113,19 @@ $$
 **Lời giải.** Thay $$n$$ bởi $$n - 1$$ trong (1):
 
 $$
-\left| \sum_{k=1}^{n-1} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right| \le 1. \tag{2}
+\left\vert \sum_{k=1}^{n-1} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right\vert \le 1. \tag{2}
 $$
 
 Trừ (2) khỏi (1) và dùng bất đẳng thức tam giác:
 
 $$
-\bigl|3^n (f(x + ny) - f(x - ny))\bigr| \le 2 \implies |f(x + ny) - f(x - ny)| \le \frac{2}{3^n}. \tag{3}
+\bigl\vert3^n (f(x + ny) - f(x - ny))\bigr\vert \le 2 \implies \vert f(x + ny) - f(x - ny)\vert \le \frac{2}{3^n}. \tag{3}
 $$
 
 Với mọi $$u, v \in \mathbb{R}$$ và mọi $$n \in \mathbb{N}$$, chọn $$x = \frac{u + v}{2}$$ và $$y = \frac{v - u}{2n}$$ để có $$x - ny = u$$ và $$x + ny = v$$. Khi đó (3) cho ta
 
 $$
-|f(u) - f(v)| \le \frac{2}{3^n}.
+\vert f(u) - f(v)\vert \le \frac{2}{3^n}.
 $$
 
 Cho $$n \to \infty$$ ta được $$f(u) = f(v)$$, vậy $$f$$ là hàm hằng.
@@ -181,25 +181,25 @@ Gọi $$m$$ là chỉ số nhỏ nhất sao cho $$b_m = b_l$$ với một chỉ 
 **Lời giải.** a) Đặt $$g(x) = \max(0, f'(x))$$. Vì $$0 < \int_{-1}^{1} f'(x)\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (f'(x) - g(x))\,dx$$, ta suy ra
 
 $$
-\int_{-1}^{1} |f'(x)|\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
+\int_{-1}^{1} \vert f'(x)\vert\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
 $$
 
 Giả sử phản chứng không tồn tại $$x \in [-1, 1]$$ thỏa mãn với hằng số $$c$$. Với mỗi $$t > 0$$ và mỗi $$x$$ có $$g(x) > t$$, tồn tại đoạn $$I_x = [x, y]$$ (hoặc $$[y, x]$$) sao cho $$\vert f(y) - f(x)\vert > c g(x)^{1/p} \vert y - x\vert > c t^{1/p} \vert I_x\vert$$. Chọn các đoạn rời nhau $$I_{x_i}$$ phủ ít nhất $$\frac{1}{3}$$ độ đo của tập $$\{g > t\}$$, và đặt $$I = \bigcup_i I_{x_i}$$. Khi đó
 
 $$
-c t^{1/p} |I| \le \int_I |f'(x)|\,dx \le \int_{-1}^{1} |f'(x)|\,dx < 2 \int_{-1}^{1} g(x)\,dx,
+c t^{1/p} \vert I\vert \le \int_I \vert f'(x)\vert\,dx \le \int_{-1}^{1} \vert f'(x)\vert\,dx < 2 \int_{-1}^{1} g(x)\,dx,
 $$
 
 suy ra
 
 $$
-|\{g > t\}| \le 3|I| < \frac{6}{c} t^{-1/p} \int_{-1}^{1} g(x)\,dx.
+\vert\{g > t\}\vert \le 3\vert I\vert < \frac{6}{c} t^{-1/p} \int_{-1}^{1} g(x)\,dx.
 $$
 
 Lấy tích phân theo $$t \in (0, 1]$$:
 
 $$
-\int_{-1}^{1} g(x)\,dx = \int_{0}^{1} |\{g > t\}|\,dt < \frac{6}{c} \cdot \frac{p}{p - 1} \int_{-1}^{1} g(x)\,dx,
+\int_{-1}^{1} g(x)\,dx = \int_{0}^{1} \vert\{g > t\}\vert\,dt < \frac{6}{c} \cdot \frac{p}{p - 1} \int_{-1}^{1} g(x)\,dx,
 $$
 
 mâu thuẫn nếu chọn $$c_p = \frac{6p}{p - 1}$$.
@@ -213,7 +213,7 @@ $$
 Đặt $$f(x) = \int_0^x g(t)\,dt$$. Khi đó $$f(1) - f(-1) \ge -2\varepsilon + 2 \int_{\varepsilon}^{1} g(t)\,dt > 0$$. Nếu $$\varepsilon < x < 1$$, lấy $$y = -\varepsilon$$ thì
 
 $$
-|f(x) - f(y)| \ge 2\varepsilon - \int_{\varepsilon}^{x} g(t)\,dt \ge 2\varepsilon - \int_{\varepsilon}^{x} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = 2\varepsilon\left(\frac{x + \varepsilon}{2\varepsilon}\right)^{-\alpha} > \frac{g(x)|x - y|}{\alpha} = c f'(x)|x - y|.
+\vert f(x) - f(y)\vert \ge 2\varepsilon - \int_{\varepsilon}^{x} g(t)\,dt \ge 2\varepsilon - \int_{\varepsilon}^{x} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = 2\varepsilon\left(\frac{x + \varepsilon}{2\varepsilon}\right)^{-\alpha} > \frac{g(x)\vert x - y\vert}{\alpha} = c f'(x)\vert x - y\vert.
 $$
 
 Trường hợp $$-1 < x < -\varepsilon$$ xét đối xứng với $$y = \varepsilon$$.

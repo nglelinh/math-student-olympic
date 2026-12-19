@@ -45,7 +45,7 @@ The Second Day paper consists of 6 problems, numbered from 1 to 6 (20 points eac
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 4.** Let $$v_0$$ be the zero vector in $$\mathbb{R}^n$$ and let $$v_1, v_2, \ldots, v_{n+1} \in \mathbb{R}^n$$ be such that the Euclidean norm $$|v_i - v_j|$$ is rational for every $$0 \le i, j \le n + 1$$. Prove that $$v_1, \ldots, v_{n+1}$$ are linearly dependent over the rationals.
+**Problem 4.** Let $$v_0$$ be the zero vector in $$\mathbb{R}^n$$ and let $$v_1, v_2, \ldots, v_{n+1} \in \mathbb{R}^n$$ be such that the Euclidean norm $$\vert v_i - v_j\vert$$ is rational for every $$0 \le i, j \le n + 1$$. Prove that $$v_1, \ldots, v_{n+1}$$ are linearly dependent over the rationals.
 
 *(20 points)*
 </div>
@@ -98,7 +98,7 @@ Now assume that the statement is true for some $$n = k$$ and consider the case $
 Let $$f$$ be such a function. Then $$f$$ clearly satisfies $$\vert f(x) - f(y)\vert \le \vert x - y\vert$$ for all $$x, y$$; therefore, $$f$$ is continuous. Given $$x, y$$ with $$x < y$$, let $$a, b \in [x, y]$$ be such that $$f(a)$$ is the maximum and $$f(b)$$ is the minimum of $$f$$ on $$[x, y]$$. Then $$f([x, y]) = [f(b), f(a)]$$; hence
 
 $$
-y - x = f(a) - f(b) \le |a - b| \le y - x.
+y - x = f(a) - f(b) \le \vert a - b\vert \le y - x.
 $$
 
 This implies $$\{a, b\} = \{x, y\}$$, and therefore $$f$$ is a monotone function. Suppose $$f$$ is increasing. Then $$f(x) - f(y) = x - y$$ implies $$f(x) - x = f(y) - y$$, which says that $$f(x) = x + c$$ for some constant $$c$$. Similarly, the case of a decreasing function $$f$$ leads to $$f(x) = -x + c$$ for some constant $$c$$.
@@ -148,7 +148,7 @@ $$
 We shall prove that $$\lambda_j$$ is rational for all $$j$$. From
 
 $$
--2 \langle v_i, v_j \rangle = |v_i - v_j|^2 - |v_i|^2 - |v_j|^2
+-2 \langle v_i, v_j \rangle = \vert v_i - v_j\vert^2 - \vert v_i\vert^2 - \vert v_j\vert^2
 $$
 
 we get that $$\langle v_i, v_j \rangle$$ is rational for all $$i, j$$. Define $$A$$ to be the rational $$n \times n$$-matrix $$A_{ij} = \langle v_i, v_j \rangle$$, $$w \in \mathbb{Q}^n$$ to be the vector $$w_i = \langle v_i, v_{n+1} \rangle$$, and $$\lambda \in \mathbb{R}^n$$ to be the vector $$(\lambda_i)_i$$. Then,

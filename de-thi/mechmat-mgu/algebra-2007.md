@@ -69,7 +69,7 @@ permalink: /de-thi/mechmat-mgu/algebra-2007/
 **Lời giải 1.** *Điều kiện cần.* Giả sử $$P = P^2$$. Khi đó $$P$$ xác định phép chiếu lên không gian con $$\operatorname{Im} P$$ dọc theo không gian con $$\operatorname{Ker} P$$. Do đó $$\operatorname{rk} P = \dim \operatorname{Im} P$$ và hạn chế $$P\vert_{\operatorname{Im} P}$$ là toán tử đồng nhất trên không gian $$\operatorname{Im} P$$. Suy ra
 
 $$
-\operatorname{tr} P = \operatorname{tr}(P|_{\operatorname{Im} P}) = \dim \operatorname{Im} P = \operatorname{rk} P.
+\operatorname{tr} P = \operatorname{tr}(P\vert_{\operatorname{Im} P}) = \dim \operatorname{Im} P = \operatorname{rk} P.
 $$
 
 Cũng từ $$P = P^2$$ suy ra $$(E - P)^2 = E - P - P + P^2 = E - P$$, và do đó theo điều vừa chứng minh, đẳng thức thứ hai cũng đúng.

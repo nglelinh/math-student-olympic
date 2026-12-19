@@ -156,7 +156,7 @@ $$
 Với mọi $$n$$ sao cho $$2^{n-1} > n_0$$, ta có $$2^n - k > 2^{n-1} > n_0$$, nên
 
 $$
-|L_{2^{n-1}+k} - S| \leqslant |S_{2^{n-1}} - S| + |S_{2^n} - S| + |S_{2^n - k} - S| < 3\varepsilon.
+\vert L_{2^{n-1}+k} - S\vert \leqslant \vert S_{2^{n-1}} - S\vert + \vert S_{2^n} - S\vert + \vert S_{2^n - k} - S\vert < 3\varepsilon.
 $$
 
 Vậy chuỗi đã hoán vị hội tụ (về cùng tổng $$S$$).
@@ -303,34 +303,34 @@ $$
 Bây giờ xét $$1 \leqslant p < \infty$$. Sử dụng i), với mọi $$j \in I(+, -)$$ ta có
 
 $$
-|x_j + y_j| = y_j - 1 + x_j + 1 \geqslant |y_j| - 1 + \max_i x_i.
+\vert x_j + y_j\vert = y_j - 1 + x_j + 1 \geqslant \vert y_j\vert - 1 + \max_i x_i.
 $$
 
 Do đó (lưu ý rằng hàm $$t \mapsto t^p$$ siêu cộng trên $$[0, \infty)$$ khi $$p \geqslant 1$$, và $$\vert x_k\vert \leqslant \max_i x_i < 1$$),
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{với mọi } k \in I(-, +) \text{ và } j \in I(+, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{với mọi } k \in I(-, +) \text{ và } j \in I(+, -).
 $$
 
 Tương tự,
 
 $$
-|x_j + y_j|^p \geqslant |y_j| - 1 + |x_k|^p \qquad \text{với mọi } k \in I(+, -) \text{ và } j \in I(-, +);
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert - 1 + \vert x_k\vert^p \qquad \text{với mọi } k \in I(+, -) \text{ và } j \in I(-, +);
 $$
 
 $$
-|x_j + y_j|^p \geqslant |y_j| + |x_j|^p \qquad \text{với mọi } j \in I(+, +) \cup I(-, -).
+\vert x_j + y_j\vert^p \geqslant \vert y_j\vert + \vert x_j\vert^p \qquad \text{với mọi } j \in I(+, +) \cup I(-, -).
 $$
 
 Giả sử $$\sum_{j \in I(+, -)} 1 \geqslant \sum_{j \in I(-, +)} 1$$. Khi đó
 
 $$
 \begin{aligned}
-\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (|x_j + y_j|^p - |x_j|^p) + \left(\sum_{j \in I(+,-)} |x_j + y_j|^p - \sum_{k \in I(-,+)} |x_k|^p\right) \\
-&\quad + \left(\sum_{j \in I(-,+)} |x_j + y_j|^p - \sum_{k \in I(+,-)} |x_k|^p\right) \\
-&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} |y_j| + \sum_{j \in I(+,-)} (|y_j| - 1) \\
-&\quad + \left(\sum_{j \in I(-,+)} (|y_j| - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
-&= \sum_{i=1}^{n} |y_i| - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
+\|x + y\|_p^p - \|x\|_p^p &= \sum_{j \in I(+,+) \cup I(-,-)} (\vert x_j + y_j\vert^p - \vert x_j\vert^p) + \left(\sum_{j \in I(+,-)} \vert x_j + y_j\vert^p - \sum_{k \in I(-,+)} \vert x_k\vert^p\right) \\
+&\quad + \left(\sum_{j \in I(-,+)} \vert x_j + y_j\vert^p - \sum_{k \in I(+,-)} \vert x_k\vert^p\right) \\
+&\geqslant \sum_{j \in I(+,+) \cup I(-,-)} \vert y_j\vert + \sum_{j \in I(+,-)} (\vert y_j\vert - 1) \\
+&\quad + \left(\sum_{j \in I(-,+)} (\vert y_j\vert - 1) - \sum_{j \in I(+,-)} 1 + \sum_{j \in I(-,+)} 1\right) \\
+&= \sum_{i=1}^{n} \vert y_i\vert - 2 \sum_{j \in I(+,-)} 1 = 2 \sum_{j \in I(+,-)} (y_j - 1) + 2 \sum_{j \in I(+,+)} y_j \geqslant 0.
 \end{aligned}
 $$
 

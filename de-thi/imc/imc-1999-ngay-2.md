@@ -206,7 +206,7 @@ $$
 Do đó
 
 $$
-|f(r)| \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{|A|}{2}.
+\vert f(r)\vert \ge \operatorname{Re} f(r) \ge \frac{k}{2} = \frac{\vert A\vert}{2}.
 $$
 </details>
 

@@ -30,7 +30,7 @@ The Day 1 paper consists of 5 problems, numbered from 1 to 5. The problems and t
 **Problem 2.** Let $$f : \mathbb{R} \to (0, \infty)$$ be a differentiable function, and suppose that there exists a constant $$L > 0$$ such that
 
 $$
-|f'(x) - f'(y)| \leqslant L|x - y|
+\vert f'(x) - f'(y)\vert \leqslant L\vert x - y\vert
 $$
 
 for all $$x, y$$. Prove that
@@ -139,7 +139,7 @@ $$
 If $$d < 0$$ then apply $$f'(x + t) \leqslant d + Lt = -\vert d\vert + Lt$$ and repeat the same argument as
 
 $$
-f(x) > f(x) - f\bigl(x + \tfrac{|d|}{L}\bigr) = \int_0^{|d|/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{|d|/L} (|d| - Lt)\,dt = \frac{d^2}{2L}.
+f(x) > f(x) - f\bigl(x + \tfrac{\vert d\vert}{L}\bigr) = \int_0^{\vert d\vert/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{\vert d\vert/L} (\vert d\vert - Lt)\,dt = \frac{d^2}{2L}.
 $$
 </details>
 
@@ -243,7 +243,7 @@ Therefore there exists some $$b \in M$$ such that $$f(b) \neq 0$$ and $$f(\eta b
 By double-counting the elements of $$M \setminus \{1\}$$, from the Claim we conclude
 
 $$
-|A|(|A| - 1) \geqslant |M \setminus \{1\}| = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
+\vert A\vert(\vert A\vert - 1) \geqslant \vert M \setminus \{1\}\vert = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
 $$
 
 which shows $$\vert A\vert > k - 1$$, hence $$\vert A\vert \geqslant k$$.

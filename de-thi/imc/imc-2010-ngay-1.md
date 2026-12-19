@@ -161,7 +161,7 @@ $$
 Dễ kiểm tra $$A_m = \frac{1}{3}C_m - \frac{1}{6}B_m - \frac{1}{6}D_m$$. Vì $$\lim C_m = \ln 2$$, $$\lim B_m = \frac{\pi}{4}$$ và $$\lim D_m = \frac{1}{2}\ln 2$$, ta được
 
 $$
-\lim_{m \to \infty} A_m = \frac{2C_m - B_m - D_m}{6}\Big|_{m \to \infty} = \frac{2\ln 2 - \frac{\pi}{4} - \frac{1}{2}\ln 2}{6} = \frac{1}{4}\ln 2 - \frac{\pi}{24}.
+\lim_{m \to \infty} A_m = \frac{2C_m - B_m - D_m}{6}\Big\vert_{m \to \infty} = \frac{2\ln 2 - \frac{\pi}{4} - \frac{1}{2}\ln 2}{6} = \frac{1}{4}\ln 2 - \frac{\pi}{24}.
 $$
 </details>
 

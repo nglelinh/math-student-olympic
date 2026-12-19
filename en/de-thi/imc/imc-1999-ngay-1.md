@@ -42,7 +42,7 @@ $$
 **Problem 3.** Suppose a function $$f : \mathbb{R} \to \mathbb{R}$$ satisfies
 
 $$
-\left| \sum_{k=1}^{n} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right| \le 1 \tag{1}
+\left\vert \sum_{k=1}^{n} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right\vert \le 1 \tag{1}
 $$
 
 for every positive integer $$n$$ and all $$x, y \in \mathbb{R}$$. Prove that $$f$$ is constant. *(20 points)*
@@ -57,10 +57,10 @@ for every positive integer $$n$$ and all $$x, y \in \mathbb{R}$$. Prove that $$f
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 6.** a) For each $$1 < p < \infty$$, find a constant $$c_p < \infty$$ such that if $$f : [-1, 1] \to \mathbb{R}$$ is continuously differentiable with $$f(1) > f(-1)$$ and $$|f'(y)| \le 1$$ for all $$y \in [-1, 1]$$, then there exists $$x \in [-1, 1]$$ with $$f'(x) > 0$$ and
+**Problem 6.** a) For each $$1 < p < \infty$$, find a constant $$c_p < \infty$$ such that if $$f : [-1, 1] \to \mathbb{R}$$ is continuously differentiable with $$f(1) > f(-1)$$ and $$\vert f'(y)\vert \le 1$$ for all $$y \in [-1, 1]$$, then there exists $$x \in [-1, 1]$$ with $$f'(x) > 0$$ and
 
 $$
-|f(y) - f(x)| \le c_p (f'(x))^{1/p} |y - x| \qquad \text{for all } y \in [-1, 1].
+\vert f(y) - f(x)\vert \le c_p (f'(x))^{1/p} \vert y - x\vert \qquad \text{for all } y \in [-1, 1].
 $$
 
 *(10 points)*
@@ -113,25 +113,25 @@ $$
 **Solution.** Replacing $$n$$ by $$n - 1$$ in (1) gives
 
 $$
-\left| \sum_{k=1}^{n-1} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right| \le 1. \tag{2}
+\left\vert \sum_{k=1}^{n-1} 3^k \bigl(f(x + ky) - f(x - ky)\bigr) \right\vert \le 1. \tag{2}
 $$
 
 Subtracting (2) from (1) yields
 
 $$
-\bigl|3^n (f(x + ny) - f(x - ny))\bigr| \le 2,
+\bigl\vert3^n (f(x + ny) - f(x - ny))\bigr\vert \le 2,
 $$
 
 so
 
 $$
-|f(x + ny) - f(x - ny)| \le \frac{2}{3^n}. \tag{3}
+\vert f(x + ny) - f(x - ny)\vert \le \frac{2}{3^n}. \tag{3}
 $$
 
 For arbitrary $$u, v \in \mathbb{R}$$ and $$n \in \mathbb{N}$$, set $$x = \frac{u + v}{2}$$ and $$y = \frac{v - u}{2n}$$ so that $$x - ny = u$$ and $$x + ny = v$$. Then (3) gives
 
 $$
-|f(u) - f(v)| \le \frac{2}{3^n}.
+\vert f(u) - f(v)\vert \le \frac{2}{3^n}.
 $$
 
 Since $$\frac{2}{3^n}$$ can be made arbitrarily small, $$f(u) = f(v)$$.
@@ -193,25 +193,25 @@ $$
 so
 
 $$
-\int_{-1}^{1} |f'(x)|\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
+\int_{-1}^{1} \vert f'(x)\vert\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
 $$
 
 Fix $$p$$ and $$c$$ (to be chosen below). For any $$t > 0$$ and any $$x$$ with $$g(x) > t$$, pick an interval $$I_x$$ with endpoints $$x$$ and $$y$$ such that $$\vert f(y) - f(x)\vert > c g(x)^{1/p}\vert y - x\vert > c t^{1/p}\vert I_x\vert$$, and choose disjoint intervals $$I_{x_i}$$ covering at least one third of the measure of $$\{g > t\}$$. Setting $$I = \bigcup_i I_{x_i}$$, we have
 
 $$
-c t^{1/p} |I| \le \int_I |f'(x)|\,dx \le \int_{-1}^{1} |f'(x)|\,dx < 2 \int_{-1}^{1} g(x)\,dx,
+c t^{1/p} \vert I\vert \le \int_I \vert f'(x)\vert\,dx \le \int_{-1}^{1} \vert f'(x)\vert\,dx < 2 \int_{-1}^{1} g(x)\,dx,
 $$
 
 so
 
 $$
-|\{g > t\}| \le 3|I| < \frac{6}{c} t^{-1/p} \int_{-1}^{1} g(x)\,dx.
+\vert\{g > t\}\vert \le 3\vert I\vert < \frac{6}{c} t^{-1/p} \int_{-1}^{1} g(x)\,dx.
 $$
 
 Integrating over $$t \in (0, 1]$$ yields
 
 $$
-\int_{-1}^{1} g(x)\,dx = \int_{0}^{1} |\{g > t\}|\,dt < \frac{6}{c} \cdot \frac{p}{p - 1} \int_{-1}^{1} g(x)\,dx,
+\int_{-1}^{1} g(x)\,dx = \int_{0}^{1} \vert\{g > t\}\vert\,dt < \frac{6}{c} \cdot \frac{p}{p - 1} \int_{-1}^{1} g(x)\,dx,
 $$
 
 which is a contradiction for $$c_p = \frac{6p}{p - 1}$$.
@@ -225,7 +225,7 @@ $$
 Let $$f(x) = \int_0^x g(t)\,dt$$. Then $$f(1) - f(-1) \ge -2\varepsilon + 2 \int_{\varepsilon}^{1} g(t)\,dt > 0$$. For $$\varepsilon < x < 1$$ and $$y = -\varepsilon$$,
 
 $$
-|f(x) - f(y)| \ge 2\varepsilon - \int_{\varepsilon}^{x} g(t)\,dt \ge 2\varepsilon - \int_{\varepsilon}^{x} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = 2\varepsilon\left(\frac{x + \varepsilon}{2\varepsilon}\right)^{-\alpha} > \frac{g(x)|x - y|}{\alpha} = c f'(x)|x - y|.
+\vert f(x) - f(y)\vert \ge 2\varepsilon - \int_{\varepsilon}^{x} g(t)\,dt \ge 2\varepsilon - \int_{\varepsilon}^{x} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = 2\varepsilon\left(\frac{x + \varepsilon}{2\varepsilon}\right)^{-\alpha} > \frac{g(x)\vert x - y\vert}{\alpha} = c f'(x)\vert x - y\vert.
 $$
 
 The case $$-1 < x < -\varepsilon$$ follows symmetrically with $$y = \varepsilon$$.

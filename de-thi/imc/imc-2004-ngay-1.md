@@ -23,7 +23,7 @@ permalink: /de-thi/imc/imc-2004-ngay-1/
 ## Đề thi
 
 <div class="textbook-statement" markdown="1">
-**Bài 1.** Cho $$S$$ là một tập vô hạn các số thực sao cho $$|s_1 + s_2 + \cdots + s_k| < 1$$ với mọi tập con hữu hạn $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Chứng minh rằng $$S$$ đếm được. *[20 điểm]*
+**Bài 1.** Cho $$S$$ là một tập vô hạn các số thực sao cho $$\vert s_1 + s_2 + \cdots + s_k\vert < 1$$ với mọi tập con hữu hạn $$\{s_1, s_2, \ldots, s_k\} \subset S$$. Chứng minh rằng $$S$$ đếm được. *[20 điểm]*
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -54,7 +54,7 @@ b) Gọi $$l_n$$ là độ dài của $$S_n$$. Tính $$\lim_{n \to \infty} l_n$$
 **Bài 5.** Cho $$X$$ là một tập gồm $$\binom{2k - 4}{k - 2} + 1$$ số thực, $$k \ge 2$$. Chứng minh rằng tồn tại một dãy đơn điệu $$\{x_i\}_{i=1}^k \subseteq X$$ sao cho
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1|
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert
 $$
 
 với mọi $$i = 2, \ldots, k - 1$$. *[20 điểm]*
@@ -162,7 +162,7 @@ $$
 Ta có
 
 $$
-0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (|\mathcal{S}(A, B, C)| - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
+0 = \sum_{S \in \mathcal{S}(A, B, C)} \sum_{X \in S} f(X) = (\vert\mathcal{S}(A, B, C)\vert - 1)(f(A) + f(B) + f(C)) + \Sigma \tag{1}
 $$
 
 vì các giá trị tại $$A, B, C$$ xuất hiện đúng $$\vert\mathcal{S}(A, B, C)\vert$$ lần còn các điểm khác xuất hiện đúng một lần.
@@ -195,13 +195,13 @@ suy ra ngay $$f(A) = f(B) = f(C) = f(D) = 0$$, mâu thuẫn với định nghĩa
 **Bổ đề.** Cho $$k, l \ge 2$$ và $$X$$ là một tập gồm $$\binom{k + l - 4}{k - 2} + 1$$ số thực. Khi đó hoặc $$X$$ chứa một dãy tăng $$\{x_i\}_{i=1}^k \subseteq X$$ độ dài $$k$$ thỏa mãn
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, k - 1,
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, k - 1,
 $$
 
 hoặc $$X$$ chứa một dãy giảm $$\{x_i\}_{i=1}^l \subseteq X$$ độ dài $$l$$ thỏa mãn
 
 $$
-|x_{i+1} - x_1| \ge 2|x_i - x_1| \qquad \forall i = 2, \ldots, l - 1.
+\vert x_{i+1} - x_1\vert \ge 2\vert x_i - x_1\vert \qquad \forall i = 2, \ldots, l - 1.
 $$
 
 *Chứng minh bổ đề.* Ta dùng quy nạp theo $$k + l$$. Với $$k = 2$$ hoặc $$l = 2$$, bổ đề hiển nhiên đúng.
@@ -215,7 +215,7 @@ $$
 Vì $$\binom{k + l - 4}{k - 2} = \binom{k + (l - 1) - 4}{k - 2} + \binom{(k - 1) + l - 4}{(k - 1) - 2}$$, ta suy ra hoặc
 
 $$
-|X_m| \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{hoặc} \qquad |X_M| \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
+\vert X_m\vert \ge \binom{(k - 1) + l - 4}{(k - 1) - 2} + 1 \qquad \text{hoặc} \qquad \vert X_M\vert \ge \binom{k + (l - 1) - 4}{k - 2} + 1.
 $$
 
 Trong trường hợp thứ nhất, áp dụng giả thiết quy nạp cho $$X_m$$: hoặc ta được một dãy giảm độ dài $$l$$ thỏa mãn yêu cầu (hoàn tất bước quy nạp), hoặc ta được một dãy tăng $$\{x_i\}_{i=1}^{k-1} \subseteq X_m$$ độ dài $$k - 1$$. Khi đó dãy $$\{x_1, x_2, \ldots, x_{k-1}, M\} \subseteq X$$ có độ dài $$k$$ và thỏa mãn tất cả các tính chất yêu cầu.
@@ -236,11 +236,11 @@ Xét dáng điệu của $$f$$ gần vô cực. Ta có $$\operatorname{Re}(\log(
 
 $$
 \begin{aligned}
-\left|\sum (\log z)^{-4}\right| &\le \sum |\log z|^{-4} = \sum (\log |z| + 2\pi i n)^{-4} + O(1) \\
+\left\vert\sum (\log z)^{-4}\right\vert &\le \sum \vert\log z\vert^{-4} = \sum (\log \vert z\vert + 2\pi i n)^{-4} + O(1) \\
 &= \int_{-\infty}^{\infty} (c + 2\pi i x)^{-4}\,dx + O(1) \\
 &= c^{-4} \int_{-\infty}^{\infty} (1 + 2\pi i x / c)^{-4}\,dx + O(1) \\
 &= c^{-3} \int_{-\infty}^{\infty} (1 + 2\pi i t)^{-4}\,dt + O(1) \\
-&\le \alpha (\log |z|)^{-3}
+&\le \alpha (\log \vert z\vert)^{-3}
 \end{aligned}
 $$
 
@@ -267,7 +267,7 @@ Một cách khác là tính trước $$g(z) = \sum \frac{1}{(\log z)^2} = \frac{
 Cách trực tiếp hơn (dù hơi dài) là khai triển bốn số hạng đầu của chuỗi Laurent của $$f$$ quanh $$z = 1$$. Với nhánh logarit triệt tiêu tại $$1$$, với mọi $$\vert w\vert < \frac{1}{2}$$ ta có
 
 $$
-\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(|w|^5);
+\log(1 + w) = w - \frac{w^2}{2} + \frac{w^3}{3} - \frac{w^4}{4} + O(\vert w\vert^5);
 $$
 
 sau một số biến đổi ta thu được

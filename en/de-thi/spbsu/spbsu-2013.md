@@ -34,7 +34,7 @@ Traditional take-home student problem-solving contest announced by the St. Peter
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 2.** Given a positive integer $$N$$ and a positive real number $$p$$, under what conditions on $$p$$ and $$N$$ is the set of trigonometric polynomials $$\sum_n a_n e^{inx}$$ with $$a_n = 0$$ for $$|n| \le N$$ dense in $$L^p(0, 2\pi)$$? (Recall that the topology in $$L^p$$ is defined by the norm or quasi-norm $$\|f\| = \left(\int_0^{2\pi} |f(x)|^p\,dx\right)^{1/p}$$.)
+**Problem 2.** Given a positive integer $$N$$ and a positive real number $$p$$, under what conditions on $$p$$ and $$N$$ is the set of trigonometric polynomials $$\sum_n a_n e^{inx}$$ with $$a_n = 0$$ for $$\vert n\vert \le N$$ dense in $$L^p(0, 2\pi)$$? (Recall that the topology in $$L^p$$ is defined by the norm or quasi-norm $$\|f\| = \left(\int_0^{2\pi} \vert f(x)\vert^p\,dx\right)^{1/p}$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -72,7 +72,7 @@ At midnight, each prisoner announces which process the observer ran. If at least
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 8.** Let $$G$$ be a finite group of order $$n$$ with $$k$$ conjugacy classes. Let $$m := |G : [G, G]|$$ denote the index of its commutator subgroup.
+**Problem 8.** Let $$G$$ be a finite group of order $$n$$ with $$k$$ conjugacy classes. Let $$m := \vert G : [G, G]\vert$$ denote the index of its commutator subgroup.
 
 a) Prove that $$n + 3m \ge 4k$$.
 
@@ -80,7 +80,7 @@ b) Describe all groups for which equality holds.
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 9.** Consider two finite families of finite sets: a family $$\mathcal{A}$$ of $$a$$-element sets $$A_1, A_2, \ldots, A_m$$, and a family $$\mathcal{B}$$ of $$b$$-element sets $$B_1, B_2, \ldots, B_m$$. Suppose that $$|A_i \cap B_j| = \emptyset$$ if and only if $$i = j$$. Let $$n(a, b)$$ be the largest possible value of $$\left|\bigcup A_i\right|$$ under these conditions (thus, the maximum is also taken over $$m$$). Prove that:
+**Problem 9.** Consider two finite families of finite sets: a family $$\mathcal{A}$$ of $$a$$-element sets $$A_1, A_2, \ldots, A_m$$, and a family $$\mathcal{B}$$ of $$b$$-element sets $$B_1, B_2, \ldots, B_m$$. Suppose that $$\vert A_i \cap B_j\vert = \emptyset$$ if and only if $$i = j$$. Let $$n(a, b)$$ be the largest possible value of $$\left\vert\bigcup A_i\right\vert$$ under these conditions (thus, the maximum is also taken over $$m$$). Prove that:
 
 a) $$n(a, b) < \infty$$ for all $$a, b \ge 0$$;
 

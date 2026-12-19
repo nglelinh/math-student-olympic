@@ -26,13 +26,13 @@ The Second Day paper consists of 6 problems, numbered from 1 to 6. The problems 
 **Problem 1.** Let $$f(x) = x^2 + bx + c$$, where $$b$$ and $$c$$ are real numbers, and let
 
 $$
-M = \{x \in \mathbb{R} : |f(x)| < 1\}.
+M = \{x \in \mathbb{R} : \vert f(x)\vert < 1\}.
 $$
 
 Clearly the set $$M$$ is either empty or consists of disjoint open intervals. Denote the sum of their lengths by $$\vert M\vert$$. Prove that
 
 $$
-|M| \le 2\sqrt{2}.
+\vert M\vert \le 2\sqrt{2}.
 $$
 </div>
 
@@ -59,7 +59,7 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 5.** Find all $$r > 0$$ such that whenever $$f : \mathbb{R}^2 \to \mathbb{R}$$ is a differentiable function such that $$|\operatorname{grad} f(0, 0)| = 1$$ and $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$ for all $$u, v \in \mathbb{R}^2$$, then the maximum of $$f$$ on the disk $$\{u \in \mathbb{R}^2 : |u| \le r\}$$ is attained at exactly one point.
+**Problem 5.** Find all $$r > 0$$ such that whenever $$f : \mathbb{R}^2 \to \mathbb{R}$$ is a differentiable function such that $$\vert\operatorname{grad} f(0, 0)\vert = 1$$ and $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert \le \vert u - v\vert$$ for all $$u, v \in \mathbb{R}^2$$, then the maximum of $$f$$ on the disk $$\{u \in \mathbb{R}^2 : \vert u\vert \le r\}$$ is attained at exactly one point.
 
 ($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ is the gradient vector of $$f$$ at the point $$u$$. For a vector $$u = (a, b)$$, $$\vert u\vert = \sqrt{a^2 + b^2}$$.)
 </div>
@@ -84,7 +84,7 @@ If $$d \ge 1$$ then $$f(x) \ge 1$$ for all $$x$$, $$M = \varnothing$$ and $$\ver
 If $$-1 < d < 1$$ then $$f(x) > -1$$ for all $$x$$,
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left|x + \frac{b}{2}\right| < \sqrt{1 - d}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \left\vert x + \frac{b}{2}\right\vert < \sqrt{1 - d}
 $$
 
 so
@@ -96,25 +96,25 @@ $$
 and
 
 $$
-|M| = 2\sqrt{1 - d} < 2\sqrt{2}.
+\vert M\vert = 2\sqrt{1 - d} < 2\sqrt{2}.
 $$
 
 If $$d \le -1$$ then
 
 $$
--1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{|d| - 1} < \left|x + \frac{b}{2}\right| < \sqrt{|d| + 1}
+-1 < \left(x + \frac{b}{2}\right)^2 + d < 1 \iff \sqrt{\vert d\vert - 1} < \left\vert x + \frac{b}{2}\right\vert < \sqrt{\vert d\vert + 1}
 $$
 
 so
 
 $$
-M = \left(-\frac{b}{2} - \sqrt{|d| + 1}, -\frac{b}{2} - \sqrt{|d| - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{|d| - 1}, -\frac{b}{2} + \sqrt{|d| + 1}\right)
+M = \left(-\frac{b}{2} - \sqrt{\vert d\vert + 1}, -\frac{b}{2} - \sqrt{\vert d\vert - 1}\right) \cup \left(-\frac{b}{2} + \sqrt{\vert d\vert - 1}, -\frac{b}{2} + \sqrt{\vert d\vert + 1}\right)
 $$
 
 and
 
 $$
-|M| = 2\left(\sqrt{|d| + 1} - \sqrt{|d| - 1}\right) = 2\frac{(|d| + 1) - (|d| - 1)}{\sqrt{|d| + 1} + \sqrt{|d| - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
+\vert M\vert = 2\left(\sqrt{\vert d\vert + 1} - \sqrt{\vert d\vert - 1}\right) = 2\frac{(\vert d\vert + 1) - (\vert d\vert - 1)}{\sqrt{\vert d\vert + 1} + \sqrt{\vert d\vert - 1}} \le 2\frac{2}{\sqrt{1 + 1} + \sqrt{1 - 0}} = 2\sqrt{2}.
 $$
 </details>
 

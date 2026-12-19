@@ -194,13 +194,13 @@ Hoành độ giao điểm thứ hai với parabol cho phương trình $$\dfrac{y
 Diện tích hình viên phân giới hạn bởi parabol và pháp tuyến là
 
 $$
-S(y_0) = \int_{y_0}^{y_1} \left(x(y) - \frac{y^2}{2p}\right) dy = \frac{1}{12p}(y_1 - y_0)^3 = \frac{2}{3p}\left(\frac{p^2}{|y_0|} + |y_0|\right)^3.
+S(y_0) = \int_{y_0}^{y_1} \left(x(y) - \frac{y^2}{2p}\right) dy = \frac{1}{12p}(y_1 - y_0)^3 = \frac{2}{3p}\left(\frac{p^2}{\vert y_0\vert} + \vert y_0\vert\right)^3.
 $$
 
 Theo bất đẳng thức AM–GM, với $$\vert y_0\vert > 0$$:
 
 $$
-\frac{p^2}{|y_0|} + |y_0| \geqslant 2\sqrt{p^2} = 2p,
+\frac{p^2}{\vert y_0\vert} + \vert y_0\vert \geqslant 2\sqrt{p^2} = 2p,
 $$
 
 dấu bằng xảy ra khi và chỉ khi $$\vert y_0\vert = p$$, tức $$y_0 = \pm p$$ và $$x_0 = \dfrac{p}{2}$$.

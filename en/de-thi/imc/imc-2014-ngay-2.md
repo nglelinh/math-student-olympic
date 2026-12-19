@@ -37,7 +37,7 @@ and determine all matrices for which equality holds.
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Problem 3.** Let $$f(x) = \frac{\sin x}{x}$$, for $$x > 0$$, and let $$n$$ be a positive integer. Prove that $$|f^{(n)}(x)| < \frac{1}{n+1}$$, where $$f^{(n)}$$ denotes the $$n^{\text{th}}$$ derivative of $$f$$.
+**Problem 3.** Let $$f(x) = \frac{\sin x}{x}$$, for $$x > 0$$, and let $$n$$ be a positive integer. Prove that $$\vert f^{(n)}(x)\vert < \frac{1}{n+1}$$, where $$f^{(n)}$$ denotes the $$n^{\text{th}}$$ derivative of $$f$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -121,7 +121,7 @@ $$
 Matrix $$A^2$$, which is equal to $$A^T A$$ (or $$A^* A$$ in Hermitian case), has eigenvalues $$\lambda_1^2, \lambda_2^2, \ldots, \lambda_n^2$$. On the other hand, the trace of $$A^T A$$ gives the square of the Frobenius norm of $$A$$, so we have
 
 $$
-\sum_{i=1}^{n} a_{ii}^2 \le \sum_{i,j=1}^{n} |a_{ij}|^2 = \operatorname{tr}(A^T A) = \operatorname{tr}(A^2) = \sum_{i=1}^{n} \lambda_i^2.
+\sum_{i=1}^{n} a_{ii}^2 \le \sum_{i,j=1}^{n} \vert a_{ij}\vert^2 = \operatorname{tr}(A^T A) = \operatorname{tr}(A^2) = \sum_{i=1}^{n} \lambda_i^2.
 $$
 
 The inequality follows, and it is clear that the equality holds for diagonal matrices only.
@@ -156,7 +156,7 @@ $$
 where the function $$g_n(u)$$ can be $$\pm \sin u$$ or $$\pm \cos u$$, depending on $$n$$. We only need that $$\vert g_n\vert \le 1$$ and equality occurs at finitely many points. So,
 
 $$
-\left|\left(\frac{\sin x}{x}\right)^{(n)}\right| \le \int_{0}^{1} t^n |g_n(xt)|\,\mathrm{d}t < \int_{0}^{1} t^n\,\mathrm{d}t = \frac{1}{n+1}.
+\left\vert\left(\frac{\sin x}{x}\right)^{(n)}\right\vert \le \int_{0}^{1} t^n \vert g_n(xt)\vert\,\mathrm{d}t < \int_{0}^{1} t^n\,\mathrm{d}t = \frac{1}{n+1}.
 $$
 
 </details>

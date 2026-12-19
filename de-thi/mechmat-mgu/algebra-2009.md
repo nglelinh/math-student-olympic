@@ -212,7 +212,7 @@ Nếu nhóm cộng của vành là nhóm cyclic, thì nó được sinh bởi đ
 Còn nếu nhóm cộng không cyclic, thì $$2R = \{0\}$$ và $$a = x + 1$$. Như vậy phép cộng và phép nhân trên vành này được xác định duy nhất ($$(x + 1)^2 = x^2 + 2x + 1 = 1$$, còn các tích khác hiển nhiên) và
 
 $$
-R \simeq \left\{\begin{pmatrix} \lambda & \mu \\ 0 & \lambda \end{pmatrix} \;\middle|\; \lambda, \mu \in \mathbb{Z}_2 \right\}.
+R \simeq \left\{\begin{pmatrix} \lambda & \mu \\ 0 & \lambda \end{pmatrix} \;\middle\vert\; \lambda, \mu \in \mathbb{Z}_2 \right\}.
 $$
 
 (Vành này cũng đẳng cấu với đại số nhóm $$\mathbb{Z}_2[\langle a_2 \rangle]$$.)
