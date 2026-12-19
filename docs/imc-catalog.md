@@ -11,6 +11,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
 | 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 11**: /de-thi/imc/imc-2024-ngay-2/ (5 bài, kèm lời giải) |
+| 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
 
 ## Đợt 6 (đã làm)
 
@@ -102,6 +103,20 @@ Ghi chú đối chiếu:
 - Ở bài 10, bản gốc viết \(k = 2^{\omega(n)-1}\) trong Bổ đề 1 và Bổ đề 3; bản số hóa giữ nguyên. Lời giải dùng ba bổ đề, cả ba được giữ lại.
 - Bài 6 có hai lời giải trong bản gốc; cả hai được giữ lại, cùng các gợi ý của bài 7 và 8.
 
+## Đợt 12 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2023, ngày 1, 2/8/2023 | 5 | không có hình |
+
+Ghi chú đối chiếu:
+
+- File đề bài và file lời giải của ngày 1 đều không có hình. Ngoài file Questions còn có file Problems (bản ghi lại đề, có tên người đề xuất); bản số hóa dùng file Questions và file Solutions.
+- Ở bài 1, dòng truy hồi trong bản gốc bị lỗi khi trích xuất; đối chiếu với ảnh trang thì dòng này là \(x_0 = x\), \(x_{k+1} = (x_k - 1)/7\).
+- Ở gợi ý của bài 3, bản gốc viết “nor \(x = iy\)”; bản tiếng Anh giữ nguyên, bản tiếng Việt viết “cũng như cho \(x - iy\)”. Lời giải bài 3 trong bản gốc có một số câu sai ngữ pháp (“Let consider”, “which satisfies”); bản tiếng Anh giữ nguyên.
+- Ở bài 4, bản gốc viết “does not satisfy the condtion”; bản tiếng Anh giữ nguyên. Kết luận của lời giải là số dư bằng 4 khi \(p > 3\) và bằng 1 khi \(p = 3\); bản số hóa giữ nguyên.
+- Ở bài 5, tên “Ivan” nằm trong đề bài nên được giữ lại. Câu “all \(z \in S\) is contained in at least one set \(A(x)\)” trong bản gốc được giữ nguyên ở bản tiếng Anh.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2023, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2023 ngày 2.
+- IMC 2023, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2022 ngày 1 và ngày 2.

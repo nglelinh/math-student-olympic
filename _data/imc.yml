@@ -66,3 +66,14 @@ exams:
     problems: 5
     summary: "5 bài: cực đại địa phương của hàm từ số hữu tỉ vào số nguyên, định thức của tích hai ma trận khả nghịch có tổng là ma trận đơn vị, giới hạn của một dãy truy hồi, số ma trận đẹp cỡ m × n là số chẵn, ước của một số gần nguyên tố. Kèm lời giải."
     summary_en: "5 problems: a local maximum of a function from the rationals to the integers, the determinant of the product of two invertible matrices summing to the identity, the limit of a recursive sequence, the number of nice m × n matrices is even, divisors of an almost prime integer. With solutions."
+  - slug: imc-2023-ngay-1
+    url: /de-thi/imc/imc-2023-ngay-1/
+    year: 2023
+    day: 1
+    badge: "IMC 2023 · Ngày 1 · 2/8/2023"
+    badge_en: "IMC 2023 · Day 1 · 2 August 2023"
+    title: "IMC 2023, ngày thi thứ nhất (2/8/2023)"
+    title_en: "IMC 2023, Day 1 (2 August 2023)"
+    problems: 5
+    summary: "5 bài: phương trình hàm f(7x + 1) = 49f(x), ba ma trận thỏa mãn A² = B² = C² và B³ = ABC + 2I, đa thức hai biến với P(x, y)P(z, t) = P(xz − yt, xt + yz), số dư của iᵏ + i khi các số này lập thành hệ thặng dư đầy đủ, đếm các hoán vị được thích. Kèm lời giải."
+    summary_en: "5 problems: the functional equation f(7x + 1) = 49f(x), three matrices with A² = B² = C² and B³ = ABC + 2I, polynomials in two variables with P(x, y)P(z, t) = P(xz − yt, xt + yz), remainders of iᵏ + i when these numbers form a complete residue system, counting preferred permutations. With solutions."
