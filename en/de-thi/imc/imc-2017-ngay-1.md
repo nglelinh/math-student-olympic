@@ -136,7 +136,7 @@ $$
 f(x) > f(x) - f\bigl(x - \tfrac{d}{L}\bigr) = \int_0^{d/L} f'(x - t)\,dt \geqslant \int_0^{d/L} (d - Lt)\,dt = \frac{d^2}{2L}.
 $$
 
-If $$d < 0$$ then apply $$f'(x + t) \leqslant d + Lt = -|d| + Lt$$ and repeat the same argument as
+If $$d < 0$$ then apply $$f'(x + t) \leqslant d + Lt = -\vert d\vert + Lt$$ and repeat the same argument as
 
 $$
 f(x) > f(x) - f\bigl(x + \tfrac{|d|}{L}\bigr) = \int_0^{|d|/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{|d|/L} (|d| - Lt)\,dt = \frac{d^2}{2L}.
@@ -211,7 +211,7 @@ $$
 q = \binom{d}{2} \left(\frac{3}{d + 1}\right)^3 \left(\frac{d - 2}{d + 1}\right)^{d-2} = \frac{27d(d - 1)}{2(d + 1)^3} \left(1 + \frac{3}{d - 2}\right)^{-(d-2)} > \frac{27d(d - 1)}{2(d + 1)^3} \cdot e^{-3} > \frac{1}{2017}.
 $$
 
-Hence, the expected number of persons in $$S$$ with exactly two friends in $$S$$ is $$nq > \dfrac{n}{2017}$$, so there exists a choice for $$S$$ with more than $$\dfrac{n}{2017}$$ such persons *(note: the official PDF briefly writes $$E|S| = nq$$ as a shorthand for the expectation of the count of good persons in $$S$$)*.
+Hence, the expected number of persons in $$S$$ with exactly two friends in $$S$$ is $$nq > \dfrac{n}{2017}$$, so there exists a choice for $$S$$ with more than $$\dfrac{n}{2017}$$ such persons *(note: the official PDF briefly writes $$E\vert S\vert = nq$$ as a shorthand for the expectation of the count of good persons in $$S$$)*.
 </details>
 
 <details markdown="1">
@@ -219,7 +219,7 @@ Hence, the expected number of persons in $$S$$ with exactly two friends in $$S$$
 
 *Proposed by Vsevolod Lev and Fedor Petrov, St. Petersburg State University.*
 
-**Solution.** Let $$M = \{z : z^n = 1\}$$, $$A = \{z \in M : f(z) \neq 0\}$$ and $$A^{-1} = \{z^{-1} : z \in A\}$$. We have to prove $$|A| \geqslant k$$.
+**Solution.** Let $$M = \{z : z^n = 1\}$$, $$A = \{z \in M : f(z) \neq 0\}$$ and $$A^{-1} = \{z^{-1} : z \in A\}$$. We have to prove $$\vert A\vert \geqslant k$$.
 
 **Claim.** $$A \cdot A^{-1} = M$$. That is, for any $$\eta \in M$$, there exist some elements $$a, b \in A$$ such that $$ab^{-1} = \eta$$.
 
@@ -246,7 +246,7 @@ $$
 |A|(|A| - 1) \geqslant |M \setminus \{1\}| = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
 $$
 
-which shows $$|A| > k - 1$$, hence $$|A| \geqslant k$$.
+which shows $$\vert A\vert > k - 1$$, hence $$\vert A\vert \geqslant k$$.
 </details>
 
 <p class="mp-credit">Source: IMC 2017, Blagoevgrad, Bulgaria, Day 1, August 2, 2017, Questions and Solutions, IMC archive: imc-math.org.uk.</p>

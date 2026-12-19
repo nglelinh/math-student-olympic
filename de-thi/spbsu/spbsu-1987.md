@@ -323,7 +323,7 @@ trong đó $$r = r(x) = \frac{1}{2} \operatorname{dist}(x, \Gamma)$$, $$\sigma$$
 
 2) Kiểm tra xem dãy $$A^n u$$ có hội tụ không nếu bỏ điều kiện lồi của $$G$$. Nếu không, hãy thử đạt được sự hội tụ bằng cách định nghĩa lại phép lấy trung bình (chẳng hạn thay đổi $$r(x)$$).
 
-3)\* Đưa ra chứng minh trực tiếp rằng khi cố định hàm $$f = \tilde{u}|_\Gamma$$, $$\tilde{u} \in \operatorname{Lip}_\alpha(\overline{G})$$, $$0 < \alpha < 1$$, điểm bất động ổn định duy nhất $$u$$ của toán tử $$A$$ là nghiệm của bài toán Dirichlet.
+3)\* Đưa ra chứng minh trực tiếp rằng khi cố định hàm $$f = \tilde{u}\vert_\Gamma$$, $$\tilde{u} \in \operatorname{Lip}_\alpha(\overline{G})$$, $$0 < \alpha < 1$$, điểm bất động ổn định duy nhất $$u$$ của toán tử $$A$$ là nghiệm của bài toán Dirichlet.
 
 *Tài liệu:* V. I. Smirnov, *Giáo trình toán cao cấp*, Tập 2, M.: Nauka.
 </div>
@@ -371,14 +371,14 @@ $$
 
 1) với số $$n$$ cho trước, trong không gian Euclid tồn tại hệ gồm $$n$$ đường thẳng $$l_1, \dots, l_n$$ sao cho:
 
-- a) $$l_i, l_j$$ vuông góc nếu $$|i - j| \ge 2$$;
+- a) $$l_i, l_j$$ vuông góc nếu $$\vert i - j\vert \ge 2$$;
 - b) góc giữa các đường thẳng $$l_i$$ và $$l_{i+1}$$ bằng $$\alpha$$, $$i = 1, \dots, n - 1$$;
 
 2) với mọi số tự nhiên $$n$$ có thể tìm được hệ đường thẳng thỏa mãn điều kiện a) và b);
 
 3)\* với mọi số tự nhiên $$n$$ có thể chỉ ra hệ các không gian con $$L_1, \dots, L_n$$ có số chiều cho trước (chẳng hạn bằng hai) sao cho các phép chiếu trực giao $$P_1, \dots, P_n$$ ($$P_i$$ là phép chiếu lên $$L_i$$) thỏa mãn các hệ thức:
 
-- a) $$P_i P_j = P_j P_i$$, $$|i - j| \ge 2$$, $$P_i \ne P_j$$, $$i \ne j$$;
+- a) $$P_i P_j = P_j P_i$$, $$\vert i - j\vert \ge 2$$, $$P_i \ne P_j$$, $$i \ne j$$;
 - b) $$P_i P_{i+1} P_i - P_{i+1} P_i P_{i+1} = \cos^2 \alpha\,(P_i - P_{i+1})$$.
 
 *Chú ý.* Bài 3) trở thành bài 2) khi $$\dim L_i = 1$$, $$i = 1, \dots, n$$.

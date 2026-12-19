@@ -328,7 +328,7 @@ $$
 f(x) = \frac{1 - x - \sqrt{x^2 - 6x + 1}}{2x}
 $$
 
-trên $$|x| < 3 - 2\sqrt{2}$$.
+trên $$\vert x\vert < 3 - 2\sqrt{2}$$.
 
 Thay vì tính trực tiếp các hệ số khai triển Taylor của $$f(x)$$, ta tìm một hệ thức truy hồi khác cho $$(a_n)$$. Dễ thấy $$f(x)$$ thỏa mãn phương trình bậc hai $$xt^2 - (1 - x)t + 1 = 0$$. Do đó
 

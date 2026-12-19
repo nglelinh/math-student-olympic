@@ -29,7 +29,7 @@ $$
 M = \{x \in \mathbb{R} : |f(x)| < 1\}.
 $$
 
-Rõ ràng tập $$M$$ hoặc rỗng hoặc gồm các khoảng mở rời nhau. Ký hiệu tổng độ dài của các khoảng đó là $$|M|$$. Chứng minh rằng
+Rõ ràng tập $$M$$ hoặc rỗng hoặc gồm các khoảng mở rời nhau. Ký hiệu tổng độ dài của các khoảng đó là $$\vert M\vert$$. Chứng minh rằng
 
 $$
 |M| \le 2\sqrt{2}.
@@ -61,7 +61,7 @@ $$
 <div class="textbook-statement" markdown="1">
 **Bài 5.** Tìm tất cả các số $$r > 0$$ sao cho với mọi hàm khả vi $$f : \mathbb{R}^2 \to \mathbb{R}$$ thỏa mãn $$|\operatorname{grad} f(0, 0)| = 1$$ và $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$ với mọi $$u, v \in \mathbb{R}^2$$, giá trị lớn nhất của $$f$$ trên hình tròn $$\{u \in \mathbb{R}^2 : |u| \le r\}$$ đạt được tại đúng một điểm.
 
-($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ là vectơ gradient của $$f$$ tại điểm $$u$$. Với vectơ $$u = (a, b)$$, $$|u| = \sqrt{a^2 + b^2}$$.)
+($$\operatorname{grad} f(u) = (\partial_1 f(u), \partial_2 f(u))$$ là vectơ gradient của $$f$$ tại điểm $$u$$. Với vectơ $$u = (a, b)$$, $$\vert u\vert = \sqrt{a^2 + b^2}$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -79,7 +79,7 @@ $$
 
 **Lời giải.** Viết $$f(x) = \left(x + \frac{b}{2}\right)^2 + d$$ với $$d = c - \frac{b^2}{4}$$. Giá trị nhỏ nhất tuyệt đối của $$f$$ là $$d$$.
 
-Nếu $$d \ge 1$$ thì $$f(x) \ge 1$$ với mọi $$x$$, $$M = \varnothing$$ và $$|M| = 0$$.
+Nếu $$d \ge 1$$ thì $$f(x) \ge 1$$ với mọi $$x$$, $$M = \varnothing$$ và $$\vert M\vert = 0$$.
 
 Nếu $$-1 < d < 1$$ thì $$f(x) > -1$$ với mọi $$x$$,
 
@@ -169,7 +169,7 @@ $$
 <details markdown="1">
 <summary>Bài 5</summary>
 
-**Lời giải.** Để tìm chặn trên cho $$r$$, chọn $$f(x, y) = x - \frac{x^2}{2} + \frac{y^2}{2}$$. Hàm này thỏa mãn các điều kiện vì $$\operatorname{grad} f(x, y) = (1 - x, y)$$, $$\operatorname{grad} f(0, 0) = (1, 0)$$ và $$|\operatorname{grad} f(x_1, y_1) - \operatorname{grad} f(x_2, y_2)| = |(x_2 - x_1, y_1 - y_2)| = |(x_1, y_1) - (x_2, y_2)|$$.
+**Lời giải.** Để tìm chặn trên cho $$r$$, chọn $$f(x, y) = x - \frac{x^2}{2} + \frac{y^2}{2}$$. Hàm này thỏa mãn các điều kiện vì $$\operatorname{grad} f(x, y) = (1 - x, y)$$, $$\operatorname{grad} f(0, 0) = (1, 0)$$ và $$\vert\operatorname{grad} f(x_1, y_1) - \operatorname{grad} f(x_2, y_2)\vert = \vert(x_2 - x_1, y_1 - y_2)\vert = \vert(x_1, y_1) - (x_2, y_2)\vert$$.
 
 Trong hình tròn $$D_r = \{(x, y) : x^2 + y^2 \le r^2\}$$,
 
@@ -179,7 +179,7 @@ $$
 
 Nếu $$r > \frac{1}{2}$$ thì giá trị lớn nhất tuyệt đối là $$\frac{r^2}{2} + \frac{1}{4}$$, đạt được tại hai điểm $$\left(\frac{1}{2}, \pm \sqrt{r^2 - \frac{1}{4}}\right)$$. Do đó điều kiện cần là $$r \le \frac{1}{2}$$ vì nếu $$r > \frac{1}{2}$$ giá trị lớn nhất đạt được tại hai điểm.
 
-Bây giờ giả sử $$r \le 1/2$$ và $$f$$ đạt cực đại trên $$D_r$$ tại hai điểm phân biệt $$u, v$$. Vì $$|\operatorname{grad} f(z) - \operatorname{grad} f(0)| \le r$$, ta có $$|\operatorname{grad} f(z)| \ge 1 - r > 0$$ với mọi $$z \in D_r$$. Do đó $$f$$ chỉ có thể đạt cực đại trên biên của $$D_r$$, suy ra $$|u| = |v| = r$$ và $$\operatorname{grad} f(u) = au$$, $$\operatorname{grad} f(v) = bv$$ với $$a, b \ge 0$$. Vì $$au = \operatorname{grad} f(u)$$ và $$bv = \operatorname{grad} f(v)$$ thuộc hình tròn $$D$$ tâm $$\operatorname{grad} f(0)$$ bán kính $$r$$, chúng không thuộc phần trong của $$D_r$$. Suy ra $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| = |au - bv| \ge |u - v|$$ và bất đẳng thức này ngặt vì $$D \cap D_r$$ chứa không quá một điểm. Điều này mâu thuẫn với giả thiết $$|\operatorname{grad} f(u) - \operatorname{grad} f(v)| \le |u - v|$$. Vậy mọi $$r \le \frac{1}{2}$$ đều thỏa mãn điều kiện bài toán.
+Bây giờ giả sử $$r \le 1/2$$ và $$f$$ đạt cực đại trên $$D_r$$ tại hai điểm phân biệt $$u, v$$. Vì $$\vert\operatorname{grad} f(z) - \operatorname{grad} f(0)\vert \le r$$, ta có $$\vert\operatorname{grad} f(z)\vert \ge 1 - r > 0$$ với mọi $$z \in D_r$$. Do đó $$f$$ chỉ có thể đạt cực đại trên biên của $$D_r$$, suy ra $$\vert u\vert = \vert v\vert = r$$ và $$\operatorname{grad} f(u) = au$$, $$\operatorname{grad} f(v) = bv$$ với $$a, b \ge 0$$. Vì $$au = \operatorname{grad} f(u)$$ và $$bv = \operatorname{grad} f(v)$$ thuộc hình tròn $$D$$ tâm $$\operatorname{grad} f(0)$$ bán kính $$r$$, chúng không thuộc phần trong của $$D_r$$. Suy ra $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert = \vert au - bv\vert \ge \vert u - v\vert$$ và bất đẳng thức này ngặt vì $$D \cap D_r$$ chứa không quá một điểm. Điều này mâu thuẫn với giả thiết $$\vert\operatorname{grad} f(u) - \operatorname{grad} f(v)\vert \le \vert u - v\vert$$. Vậy mọi $$r \le \frac{1}{2}$$ đều thỏa mãn điều kiện bài toán.
 </details>
 
 <details markdown="1">

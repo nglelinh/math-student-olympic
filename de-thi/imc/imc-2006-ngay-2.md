@@ -95,7 +95,7 @@ Bây giờ giả sử khẳng định đúng với $$n = k$$ và xét trường 
 
 **Lời giải.** Các hàm $$f(x) = x + c$$ và $$f(x) = -x + c$$ với hằng số $$c$$ hiển nhiên thỏa mãn điều kiện bài toán. Ta chứng minh rằng đây là tất cả các hàm thỏa mãn tính chất đó.
 
-Cho $$f$$ là một hàm như vậy. Rõ ràng $$f$$ thỏa mãn $$|f(x) - f(y)| \le |x - y|$$ với mọi $$x, y$$; do đó $$f$$ liên tục. Với mọi $$x < y$$, chọn $$a, b \in [x, y]$$ sao cho $$f(a)$$ là giá trị lớn nhất và $$f(b)$$ là giá trị nhỏ nhất của $$f$$ trên $$[x, y]$$. Khi đó $$f([x, y]) = [f(b), f(a)]$$, suy ra
+Cho $$f$$ là một hàm như vậy. Rõ ràng $$f$$ thỏa mãn $$\vert f(x) - f(y)\vert \le \vert x - y\vert$$ với mọi $$x, y$$; do đó $$f$$ liên tục. Với mọi $$x < y$$, chọn $$a, b \in [x, y]$$ sao cho $$f(a)$$ là giá trị lớn nhất và $$f(b)$$ là giá trị nhỏ nhất của $$f$$ trên $$[x, y]$$. Khi đó $$f([x, y]) = [f(b), f(a)]$$, suy ra
 
 $$
 y - x = f(a) - f(b) \le |a - b| \le y - x.

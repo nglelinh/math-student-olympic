@@ -83,7 +83,7 @@ $$
 \det A = \lambda_1^\alpha \lambda_2^\beta \lambda_3^\beta = \lambda_1^\alpha (\lambda_2 \lambda_3)^\beta > 0,
 $$
 
-because $$\lambda_1 > 0$$ and $$\lambda_2 \lambda_3 = |\lambda_2|^2 > 0$$.
+because $$\lambda_1 > 0$$ and $$\lambda_2 \lambda_3 = \vert\lambda_2\vert^2 > 0$$.
 </details>
 
 <details markdown="1">
@@ -196,7 +196,7 @@ $$
 \int_{-1}^{1} |f'(x)|\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
 $$
 
-Fix $$p$$ and $$c$$ (to be chosen below). For any $$t > 0$$ and any $$x$$ with $$g(x) > t$$, pick an interval $$I_x$$ with endpoints $$x$$ and $$y$$ such that $$|f(y) - f(x)| > c g(x)^{1/p}|y - x| > c t^{1/p}|I_x|$$, and choose disjoint intervals $$I_{x_i}$$ covering at least one third of the measure of $$\{g > t\}$$. Setting $$I = \bigcup_i I_{x_i}$$, we have
+Fix $$p$$ and $$c$$ (to be chosen below). For any $$t > 0$$ and any $$x$$ with $$g(x) > t$$, pick an interval $$I_x$$ with endpoints $$x$$ and $$y$$ such that $$\vert f(y) - f(x)\vert > c g(x)^{1/p}\vert y - x\vert > c t^{1/p}\vert I_x\vert$$, and choose disjoint intervals $$I_{x_i}$$ covering at least one third of the measure of $$\{g > t\}$$. Setting $$I = \bigcup_i I_{x_i}$$, we have
 
 $$
 c t^{1/p} |I| \le \int_I |f'(x)|\,dx \le \int_{-1}^{1} |f'(x)|\,dx < 2 \int_{-1}^{1} g(x)\,dx,
@@ -216,7 +216,7 @@ $$
 
 which is a contradiction for $$c_p = \frac{6p}{p - 1}$$.
 
-(b) No. Given $$c > 1$$, set $$\alpha = 1/c$$ and pick $$0 < \varepsilon < 1$$ so that $$\left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha} < \frac{1}{4}$$. Take an even continuous function $$g : [-1, 1] \to [-1, 1]$$ with $$g(x) = -1$$ for $$|x| \le \varepsilon$$ and $$0 \le g(x) < \alpha\left(\frac{|x| + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1}$$ for $$\varepsilon < |x| \le 1$$ such that
+(b) No. Given $$c > 1$$, set $$\alpha = 1/c$$ and pick $$0 < \varepsilon < 1$$ so that $$\left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha} < \frac{1}{4}$$. Take an even continuous function $$g : [-1, 1] \to [-1, 1]$$ with $$g(x) = -1$$ for $$\vert x\vert \le \varepsilon$$ and $$0 \le g(x) < \alpha\left(\frac{\vert x\vert + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1}$$ for $$\varepsilon < \vert x\vert \le 1$$ such that
 
 $$
 \int_{\varepsilon}^{1} g(t)\,dt > -\frac{\varepsilon}{2} + \int_{\varepsilon}^{1} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = -\frac{\varepsilon}{2} + 2\varepsilon\left(1 - \left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha}\right) > \varepsilon.

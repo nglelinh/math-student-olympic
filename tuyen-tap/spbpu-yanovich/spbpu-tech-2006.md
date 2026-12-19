@@ -197,13 +197,13 @@ $$
 S(y_0) = \int_{y_0}^{y_1} \left(x(y) - \frac{y^2}{2p}\right) dy = \frac{1}{12p}(y_1 - y_0)^3 = \frac{2}{3p}\left(\frac{p^2}{|y_0|} + |y_0|\right)^3.
 $$
 
-Theo bất đẳng thức AM–GM, với $$|y_0| > 0$$:
+Theo bất đẳng thức AM–GM, với $$\vert y_0\vert > 0$$:
 
 $$
 \frac{p^2}{|y_0|} + |y_0| \geqslant 2\sqrt{p^2} = 2p,
 $$
 
-dấu bằng xảy ra khi và chỉ khi $$|y_0| = p$$, tức $$y_0 = \pm p$$ và $$x_0 = \dfrac{p}{2}$$.
+dấu bằng xảy ra khi và chỉ khi $$\vert y_0\vert = p$$, tức $$y_0 = \pm p$$ và $$x_0 = \dfrac{p}{2}$$.
 
 Vậy hai điểm cần tìm là $$\left(\dfrac{p}{2},\, \pm p\right)$$ (diện tích nhỏ nhất bằng $$\dfrac{16}{3}p^2$$).
 

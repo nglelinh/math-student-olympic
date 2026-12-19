@@ -83,7 +83,7 @@ $$
 \det A = \lambda_1^\alpha \lambda_2^\beta \lambda_3^\beta = \lambda_1^\alpha (\lambda_2 \lambda_3)^\beta > 0,
 $$
 
-vì $$\lambda_1 > 0$$ và $$\lambda_2 \lambda_3 = |\lambda_2|^2 > 0$$.
+vì $$\lambda_1 > 0$$ và $$\lambda_2 \lambda_3 = \vert\lambda_2\vert^2 > 0$$.
 </details>
 
 <details markdown="1">
@@ -184,7 +184,7 @@ $$
 \int_{-1}^{1} |f'(x)|\,dx = \int_{-1}^{1} g(x)\,dx + \int_{-1}^{1} (g(x) - f'(x))\,dx < 2 \int_{-1}^{1} g(x)\,dx.
 $$
 
-Giả sử phản chứng không tồn tại $$x \in [-1, 1]$$ thỏa mãn với hằng số $$c$$. Với mỗi $$t > 0$$ và mỗi $$x$$ có $$g(x) > t$$, tồn tại đoạn $$I_x = [x, y]$$ (hoặc $$[y, x]$$) sao cho $$|f(y) - f(x)| > c g(x)^{1/p} |y - x| > c t^{1/p} |I_x|$$. Chọn các đoạn rời nhau $$I_{x_i}$$ phủ ít nhất $$\frac{1}{3}$$ độ đo của tập $$\{g > t\}$$, và đặt $$I = \bigcup_i I_{x_i}$$. Khi đó
+Giả sử phản chứng không tồn tại $$x \in [-1, 1]$$ thỏa mãn với hằng số $$c$$. Với mỗi $$t > 0$$ và mỗi $$x$$ có $$g(x) > t$$, tồn tại đoạn $$I_x = [x, y]$$ (hoặc $$[y, x]$$) sao cho $$\vert f(y) - f(x)\vert > c g(x)^{1/p} \vert y - x\vert > c t^{1/p} \vert I_x\vert$$. Chọn các đoạn rời nhau $$I_{x_i}$$ phủ ít nhất $$\frac{1}{3}$$ độ đo của tập $$\{g > t\}$$, và đặt $$I = \bigcup_i I_{x_i}$$. Khi đó
 
 $$
 c t^{1/p} |I| \le \int_I |f'(x)|\,dx \le \int_{-1}^{1} |f'(x)|\,dx < 2 \int_{-1}^{1} g(x)\,dx,
@@ -204,7 +204,7 @@ $$
 
 mâu thuẫn nếu chọn $$c_p = \frac{6p}{p - 1}$$.
 
-b) Không. Với mọi $$c > 1$$, đặt $$\alpha = 1/c$$ và chọn $$0 < \varepsilon < 1$$ sao cho $$\left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha} < \frac{1}{4}$$. Chọn hàm chẵn liên tục $$g : [-1, 1] \to [-1, 1]$$ có $$g(x) = -1$$ khi $$|x| \le \varepsilon$$ và $$0 \le g(x) < \alpha \left(\frac{|x| + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1}$$ khi $$\varepsilon < |x| \le 1$$ sao cho
+b) Không. Với mọi $$c > 1$$, đặt $$\alpha = 1/c$$ và chọn $$0 < \varepsilon < 1$$ sao cho $$\left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha} < \frac{1}{4}$$. Chọn hàm chẵn liên tục $$g : [-1, 1] \to [-1, 1]$$ có $$g(x) = -1$$ khi $$\vert x\vert \le \varepsilon$$ và $$0 \le g(x) < \alpha \left(\frac{\vert x\vert + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1}$$ khi $$\varepsilon < \vert x\vert \le 1$$ sao cho
 
 $$
 \int_{\varepsilon}^{1} g(t)\,dt > -\frac{\varepsilon}{2} + \int_{\varepsilon}^{1} \alpha\left(\frac{t + \varepsilon}{2\varepsilon}\right)^{-\alpha - 1} dt = -\frac{\varepsilon}{2} + 2\varepsilon\left(1 - \left(\frac{1 + \varepsilon}{2\varepsilon}\right)^{-\alpha}\right) > \varepsilon.

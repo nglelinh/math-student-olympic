@@ -123,7 +123,7 @@ $$
 f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad |f''(x)| \le \sum_{k=0}^{3} |l_k''(x)|.
 $$
 
-Vì $$f''$$ là hàm bậc nhất nên $$\max_{-1 \le x \le 1} |f''(x)|$$ đạt được tại $$x = -1$$ hoặc $$x = 1$$. Không mất tính tổng quát, giả sử đạt tại $$x = 1$$. Khi đó
+Vì $$f''$$ là hàm bậc nhất nên $$\max_{-1 \le x \le 1} \vert f''(x)\vert$$ đạt được tại $$x = -1$$ hoặc $$x = 1$$. Không mất tính tổng quát, giả sử đạt tại $$x = 1$$. Khi đó
 
 $$
 \sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)| = \sum_{k=0}^{3} |l_k''(1)|.
@@ -197,10 +197,10 @@ $$
 Xét các khoảng $$I_n = (a_n - c_n b_n,\, a_n + c_n b_n)$$. Tổng độ dài của chúng là $$2\sum_{n=1}^{\infty} c_n b_n \le \frac{4}{5} < 1$$, nên tồn tại điểm $$x_0 \in (0, 1)$$ không thuộc bất kỳ khoảng $$I_n$$ nào. Ta chứng minh $$f$$ khả vi tại $$x_0$$ với $$f'(x_0) = 0$$.
 
 Do $$x_0 \notin I_n$$, ta có $$x_0 \ne a_n$$ với mọi $$n$$ nên $$f(x_0) = 0$$. Với mọi $$x \in (0, 1) \setminus \{x_0\}$$:
-- nếu $$x = a_n$$ với một $$n$$ nào đó, thì $$\left|\frac{f(x) - f(x_0)}{x - x_0}\right| = \frac{f(a_n) - 0}{|a_n - x_0|} \le \frac{b_n}{c_n b_n} = \frac{1}{c_n}$$;
+- nếu $$x = a_n$$ với một $$n$$ nào đó, thì $$\left\vert\frac{f(x) - f(x_0)}{x - x_0}\right\vert = \frac{f(a_n) - 0}{\vert a_n - x_0\vert} \le \frac{b_n}{c_n b_n} = \frac{1}{c_n}$$;
 - nếu không, $$\frac{f(x) - f(x_0)}{x - x_0} = 0$$.
 
-Vì $$c_n \to \infty$$, với mọi $$\varepsilon > 0$$ chỉ có hữu hạn điểm $$x \in (0, 1) \setminus \{x_0\}$$ mà $$\left|\frac{f(x) - f(x_0)}{x - x_0}\right| \ge \varepsilon$$. Do đó $$f'(x_0) = 0$$.
+Vì $$c_n \to \infty$$, với mọi $$\varepsilon > 0$$ chỉ có hữu hạn điểm $$x \in (0, 1) \setminus \{x_0\}$$ mà $$\left\vert\frac{f(x) - f(x_0)}{x - x_0}\right\vert \ge \varepsilon$$. Do đó $$f'(x_0) = 0$$.
 
 *Nhận xét.* Biến phân toàn phần của $$f$$ hữu hạn, nên $$f$$ thực chất khả vi hầu khắp nơi.
 

@@ -131,7 +131,7 @@ b) Dưới đây là một chuỗi lập luận dẫn đến mâu thuẫn. Hãy 
 <details markdown="1">
 <summary>Bài 2017-1</summary>
 
-*Ví dụ:* $$X_1$$ là hình vành khăn ($$\{z \in \mathbb{C} \mid 1 \leqslant |z| \leqslant 2\}$$) kèm hai "sợi tóc" (đoạn thẳng) hướng ra ngoài từ đường tròn ngoài. Tập $$X_2$$ là cùng hình vành khăn đó trên mặt phẳng nhưng với hai "sợi tóc" bố trí khác: một sợi hướng ra ngoài từ đường tròn ngoài, sợi thứ hai hướng vào trong từ đường tròn trong.
+*Ví dụ:* $$X_1$$ là hình vành khăn ($$\{z \in \mathbb{C} \mid 1 \leqslant \vert z\vert \leqslant 2\}$$) kèm hai "sợi tóc" (đoạn thẳng) hướng ra ngoài từ đường tròn ngoài. Tập $$X_2$$ là cùng hình vành khăn đó trên mặt phẳng nhưng với hai "sợi tóc" bố trí khác: một sợi hướng ra ngoài từ đường tròn ngoài, sợi thứ hai hướng vào trong từ đường tròn trong.
 </details>
 
 <details markdown="1">
@@ -244,7 +244,7 @@ Xem các bài báo: K. S. Sarkaria, «A generalized van Kampen — Flores theore
 <details markdown="1">
 <summary>Bài 2018-6</summary>
 
-Nếu hai chiếc xe kéo có thể đổi chỗ cho nhau, thì tại một thời điểm nào đó vectơ nối tâm hai xe song song với $$a$$ và dài hơn $$|a|$$, hơn nữa nằm hoàn toàn trong $$K$$, nghĩa là ảnh tịnh tiến của $$K$$ theo $$a$$ giao với $$K$$.
+Nếu hai chiếc xe kéo có thể đổi chỗ cho nhau, thì tại một thời điểm nào đó vectơ nối tâm hai xe song song với $$a$$ và dài hơn $$\vert a\vert$$, hơn nữa nằm hoàn toàn trong $$K$$, nghĩa là ảnh tịnh tiến của $$K$$ theo $$a$$ giao với $$K$$.
 </details>
 
 <details markdown="1">

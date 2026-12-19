@@ -204,14 +204,14 @@ hay không?
 
 1) Với số $$n$$ cho trước, trong không gian Euclid (có số chiều đủ lớn) tồn tại một hệ gồm $$n$$ đường thẳng $$l_1, \dots, l_n$$ sao cho:
 
-- a) $$l_i$$ và $$l_j$$ vuông góc với nhau nếu $$|i - j| \ge 2$$;
+- a) $$l_i$$ và $$l_j$$ vuông góc với nhau nếu $$\vert i - j\vert \ge 2$$;
 - b) góc giữa hai đường thẳng $$l_i$$ và $$l_{i+1}$$ bằng $$\alpha$$, $$i = 1, \dots, n - 1$$.
 
 2) Với mọi số tự nhiên $$n$$ đều tồn tại một hệ đường thẳng thỏa mãn điều kiện a) và b).
 
 3) Với mọi số tự nhiên $$n$$ đều có thể chỉ ra một hệ các không gian con $$L_1, \dots, L_n$$ có số chiều cho trước (chẳng hạn bằng hai) sao cho các phép chiếu trực giao $$P_1, \dots, P_n$$ ($$P_i$$ là phép chiếu lên $$L_i$$) thỏa mãn các hệ thức:
 
-- a) $$P_i P_j = P_j P_i$$, $$|i - j| \ge 2$$; $$P_i \ne P_j$$, $$i \ne j$$;
+- a) $$P_i P_j = P_j P_i$$, $$\vert i - j\vert \ge 2$$; $$P_i \ne P_j$$, $$i \ne j$$;
 - b) $$P_i P_{i+1} P_i - P_{i+1} P_i P_{i+1} = \cos^2 \alpha\,(P_i - P_{i+1})$$.
 </div>
 

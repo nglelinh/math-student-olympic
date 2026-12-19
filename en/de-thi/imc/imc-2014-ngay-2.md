@@ -153,7 +153,7 @@ $$
 \left(\frac{\sin x}{x}\right)^{(n)} = \frac{\mathrm{d}^n}{\mathrm{d}x^n} \int_{0}^{1} -\cos(xt)\,\mathrm{d}t = \int_{0}^{1} \frac{\partial^n}{\partial x^n}(-\cos(xt))\,\mathrm{d}t = \int_{0}^{1} t^n g_n(xt)\,\mathrm{d}t
 $$
 
-where the function $$g_n(u)$$ can be $$\pm \sin u$$ or $$\pm \cos u$$, depending on $$n$$. We only need that $$|g_n| \le 1$$ and equality occurs at finitely many points. So,
+where the function $$g_n(u)$$ can be $$\pm \sin u$$ or $$\pm \cos u$$, depending on $$n$$. We only need that $$\vert g_n\vert \le 1$$ and equality occurs at finitely many points. So,
 
 $$
 \left|\left(\frac{\sin x}{x}\right)^{(n)}\right| \le \int_{0}^{1} t^n |g_n(xt)|\,\mathrm{d}t < \int_{0}^{1} t^n\,\mathrm{d}t = \frac{1}{n+1}.

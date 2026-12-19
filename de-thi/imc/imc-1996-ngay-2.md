@@ -91,7 +91,7 @@ $$
 
 Chiều “chỉ khi” là hiển nhiên. Ngược lại, giả sử $$\lim_{n \to \infty} (x_{n+1} - x_n) = 0$$ nhưng dãy $$\{x_n\}$$ không hội tụ. Khi đó dãy có ít nhất hai điểm tụ $$K < L$$. Vì $$x_{n+1} - x_n \to 0$$ nên phải tồn tại điểm $$x \in (K, L)$$ sao cho $$f(x) \neq x$$ (thật vậy, nếu $$f(x) = x$$ với mọi $$x \in (K, L)$$ thì dãy không thể đi từ gần $$K$$ đến gần $$L$$; còn thực tế cần lưu ý kỹ hơn: nếu $$x_n \in (K, L)$$ và $$f(x_n) = x_n$$ thì dãy dừng, mâu thuẫn).
 
-Đặt $$\varepsilon = \frac{|f(x) - x|}{2} > 0$$. Do tính liên tục của hàm $$f$$, tồn tại $$\delta > 0$$ sao cho với mọi $$y \in (x - \delta, x + \delta)$$, ta có $$|f(y) - y| > \varepsilon$$. Mặt khác, với mọi $$n$$ đủ lớn, ta có $$|x_{n+1} - x_n| < 2\delta$$ và $$|f(x_n) - x_n| = |x_{n+1} - x_n| < \varepsilon$$. Do đó dãy không thể đi vào khoảng $$(x - \delta, x + \delta)$$, mà cũng không thể nhảy qua khoảng này. Vì vậy tất cả các điểm tụ phải nằm hoàn toàn ở $$\leqslant x - \delta$$ (mâu thuẫn với $$L$$ là điểm tụ) hoặc hoàn toàn ở $$\geqslant x + \delta$$ (mâu thuẫn với $$K$$ là điểm tụ).
+Đặt $$\varepsilon = \frac{\vert f(x) - x\vert}{2} > 0$$. Do tính liên tục của hàm $$f$$, tồn tại $$\delta > 0$$ sao cho với mọi $$y \in (x - \delta, x + \delta)$$, ta có $$\vert f(y) - y\vert > \varepsilon$$. Mặt khác, với mọi $$n$$ đủ lớn, ta có $$\vert x_{n+1} - x_n\vert < 2\delta$$ và $$\vert f(x_n) - x_n\vert = \vert x_{n+1} - x_n\vert < \varepsilon$$. Do đó dãy không thể đi vào khoảng $$(x - \delta, x + \delta)$$, mà cũng không thể nhảy qua khoảng này. Vì vậy tất cả các điểm tụ phải nằm hoàn toàn ở $$\leqslant x - \delta$$ (mâu thuẫn với $$L$$ là điểm tụ) hoặc hoàn toàn ở $$\geqslant x + \delta$$ (mâu thuẫn với $$K$$ là điểm tụ).
 </details>
 
 <details markdown="1">
@@ -182,7 +182,7 @@ $$
 
 (vì $$(1 + \varepsilon)^4 > 2(1 + \varepsilon)^2 - 1 \iff \bigl((1 + \varepsilon)^2 - 1\bigr)^2 > 0$$).
 
-Theo giả thiết, $$E_\varepsilon \setminus B \neq \varnothing$$ với mọi $$\varepsilon > 0$$. Đặt $$S = \{(x, y) \in \mathbb{R}^2 : |x| > |y|\}$$. Từ $$E_\varepsilon \setminus S \subset D \subset B$$ suy ra $$E_\varepsilon \setminus B \subset S$$. Chọn $$\varepsilon < \delta$$, ta được
+Theo giả thiết, $$E_\varepsilon \setminus B \neq \varnothing$$ với mọi $$\varepsilon > 0$$. Đặt $$S = \{(x, y) \in \mathbb{R}^2 : \vert x\vert > \vert y\vert\}$$. Từ $$E_\varepsilon \setminus S \subset D \subset B$$ suy ra $$E_\varepsilon \setminus B \subset S$$. Chọn $$\varepsilon < \delta$$, ta được
 
 $$
 \varnothing \neq E_\varepsilon \setminus B \subset E_\varepsilon \cap S \subset D_{1+\varepsilon} \cap S \subset B

@@ -328,7 +328,7 @@ $$
 (X^* A X)^2 + (X^* B X)^2 \leqslant X^* A X + X^* B X = X^*(A + B)X = \lVert (A + B)X \rVert^2 \leqslant \lVert X \rVert^2 = 1.
 $$
 
-*(Ghi chú đối chiếu: bản PDF gốc ghi chuẩn ma trận Frobenius $$\|A\|_F^2 = \sum |a_{ij}|^2$$ nhưng lại khẳng định $$\|A\| = 1$$, điều này chỉ đúng với chuẩn toán tử/phổ $$\|A\|_2$$ khi $$A \neq 0$$; lời giải trên chứng minh trực tiếp bằng đẳng thức $$X^* Q X = \|QX\|^2 \leqslant \|X\|^2$$ nên đúng chặt chẽ cho mọi trường hợp kể cả $$A = 0$$ hoặc $$\operatorname{rank}(A) > 1$$.)*
+*(Ghi chú đối chiếu: bản PDF gốc ghi chuẩn ma trận Frobenius $$\|A\|_F^2 = \sum \vert a_{ij}\vert^2$$ nhưng lại khẳng định $$\|A\| = 1$$, điều này chỉ đúng với chuẩn toán tử/phổ $$\|A\|_2$$ khi $$A \neq 0$$; lời giải trên chứng minh trực tiếp bằng đẳng thức $$X^* Q X = \|QX\|^2 \leqslant \|X\|^2$$ nên đúng chặt chẽ cho mọi trường hợp kể cả $$A = 0$$ hoặc $$\operatorname{rank}(A) > 1$$.)*
 </details>
 
 <nav class="thtt-nav-footer">

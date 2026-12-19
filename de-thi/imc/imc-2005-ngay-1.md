@@ -43,9 +43,9 @@ $$
 B_n = \{(x_1, x_2, \ldots, x_n) \in S_n : \forall i \le n - 1\ (x_i = x_{i+1} \Rightarrow x_i \neq 0)\}.
 $$
 
-Chứng minh rằng $$|A_{n+1}| = 3 \cdot |B_n|$$.
+Chứng minh rằng $$\vert A_{n+1}\vert = 3 \cdot \vert B_n\vert$$.
 
-($$|A|$$ ký hiệu số phần tử của tập $$A$$.)
+($$\vert A\vert$$ ký hiệu số phần tử của tập $$A$$.)
 </div>
 
 <div class="textbook-statement" markdown="1">
@@ -109,7 +109,7 @@ $$
 B'_n = \{(x_1, x_2, \ldots, x_n) \in B_n : x_n = 0\}, \qquad B''_n = B_n \setminus B'_n
 $$
 
-và đặt $$a_n = |A_n|$$, $$a'_n = |A'_n|$$, $$a''_n = |A''_n|$$, $$b_n = |B_n|$$, $$b'_n = |B'_n|$$, $$b''_n = |B''_n|$$.
+và đặt $$a_n = \vert A_n\vert$$, $$a'_n = \vert A'_n\vert$$, $$a''_n = \vert A''_n\vert$$, $$b_n = \vert B_n\vert$$, $$b'_n = \vert B'_n\vert$$, $$b''_n = \vert B''_n\vert$$.
 
 Dễ thấy các hệ thức sau cho các dãy $$a$$:
 
@@ -187,7 +187,7 @@ $$
 <details markdown="1">
 <summary>Bài 3</summary>
 
-**Lời giải 1.** Đặt $$M = \max_{0 \le x \le 1} |f'(x)|$$. Từ bất đẳng thức $$-M \le f'(x) \le M$$, $$x \in [0, 1]$$, ta suy ra
+**Lời giải 1.** Đặt $$M = \max_{0 \le x \le 1} \vert f'(x)\vert$$. Từ bất đẳng thức $$-M \le f'(x) \le M$$, $$x \in [0, 1]$$, ta suy ra
 
 $$
 -M f(x) \le f(x) f'(x) \le M f(x), \qquad x \in [0, 1].
@@ -211,7 +211,7 @@ $$
 
 $$\iff \int_0^1 f^3(x)\,dx - f^2(0) \int_0^1 f(x)\,dx \le M \left(\int_0^1 f(x)\,dx\right)^2.$$
 
-**Lời giải 2.** Đặt $$M = \max_{0 \le x \le 1} |f'(x)|$$ và $$F(x) = -\int_x^1 f$$; khi đó $$F' = f$$, $$F(0) = -\int_0^1 f$$ và $$F(1) = 0$$. Tích phân từng phần:
+**Lời giải 2.** Đặt $$M = \max_{0 \le x \le 1} \vert f'(x)\vert$$ và $$F(x) = -\int_x^1 f$$; khi đó $$F' = f$$, $$F(0) = -\int_0^1 f$$ và $$F(1) = 0$$. Tích phân từng phần:
 
 $$
 \begin{aligned}
@@ -298,7 +298,7 @@ Tổng cộng có 5 nghiệm: $$1x + 0$$, $$1x^2 + 2x + 0$$, $$2x^2 + 1x + 0$$, 
 
 Ta chứng minh rằng nếu $$h$$ là một hàm khả vi liên tục sao cho $$h'(x) + x h(x)$$ bị chặn thì $$\lim_\infty h = 0$$. Áp dụng bổ đề này cho $$h = g$$ rồi cho $$h = f$$, ta được điều phải chứng minh.
 
-Gọi $$M$$ là một chặn trên của $$|h'(x) + x h(x)|$$ và đặt $$p(x) = h(x) e^{x^2/2}$$. (Hàm $$e^{-x^2/2}$$ là một nghiệm của phương trình vi phân $$u'(x) + x u(x) = 0$$.) Khi đó
+Gọi $$M$$ là một chặn trên của $$\vert h'(x) + x h(x)\vert$$ và đặt $$p(x) = h(x) e^{x^2/2}$$. (Hàm $$e^{-x^2/2}$$ là một nghiệm của phương trình vi phân $$u'(x) + x u(x) = 0$$.) Khi đó
 
 $$
 |p'(x)| = |h'(x) + x h(x)| e^{x^2/2} \le M e^{x^2/2}

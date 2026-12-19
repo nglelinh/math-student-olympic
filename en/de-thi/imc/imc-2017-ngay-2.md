@@ -83,9 +83,9 @@ $$
 
 *Proposed by Alexandr Bolbot, Novosibirsk State University.*
 
-**Solution 1.** *Case 1:* $$L$$ is finite. Take an arbitrary $$\varepsilon > 0$$. We construct a number $$K \geqslant 0$$ such that $$\left|\int_0^1 f(nx)\,dx - L\right| < \varepsilon$$ for $$n \geqslant K$$.
+**Solution 1.** *Case 1:* $$L$$ is finite. Take an arbitrary $$\varepsilon > 0$$. We construct a number $$K \geqslant 0$$ such that $$\left\vert\int_0^1 f(nx)\,dx - L\right\vert < \varepsilon$$ for $$n \geqslant K$$.
 
-Since $$\lim_{x \to +\infty} f(x) = L$$, there exists a $$K_1 \geqslant 0$$ such that $$|f(x) - L| < \frac{\varepsilon}{2}$$ for every $$x \geqslant K_1$$. Hence, for $$n \geqslant K_1$$ we have
+Since $$\lim_{x \to +\infty} f(x) = L$$, there exists a $$K_1 \geqslant 0$$ such that $$\vert f(x) - L\vert < \frac{\varepsilon}{2}$$ for every $$x \geqslant K_1$$. Hence, for $$n \geqslant K_1$$ we have
 
 $$
 \begin{aligned}
@@ -96,7 +96,7 @@ $$
 \end{aligned}
 $$
 
-If $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} |f - L|$$ then the first term is at most $$\frac{\varepsilon}{2}$$. Then for $$n \geqslant K := \max(K_1, K_2)$$ we have
+If $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} \vert f - L\vert$$ then the first term is at most $$\frac{\varepsilon}{2}$$. Then for $$n \geqslant K := \max(K_1, K_2)$$ we have
 
 $$
 \left|\int_0^1 f(nx)\,dx - L\right| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
@@ -113,7 +113,7 @@ $$
 \end{aligned}
 $$
 
-If $$n \geqslant K_2 := \left|\int_0^{K_1} f - K_1(M + 1)\right|$$ then the first term is at least $$-1$$. For $$n \geqslant K := \max(K_1, K_2)$$ we have $$\int_0^1 f(nx)\,dx > M$$.
+If $$n \geqslant K_2 := \left\vert\int_0^{K_1} f - K_1(M + 1)\right\vert$$ then the first term is at least $$-1$$. For $$n \geqslant K := \max(K_1, K_2)$$ we have $$\int_0^1 f(nx)\,dx > M$$.
 
 *Case 3:* $$L = -\infty$$. We can repeat the steps in Case 2 for the function $$-f$$.
 
@@ -279,7 +279,7 @@ $$
 \sup_{x \in [0, 1 - \varepsilon]} |\Phi(h)(x) - \Phi(\phi)(x)| = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left|1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right| \leqslant C(e^\delta - 1) < 2C\delta
 $$
 
-for $$\delta > 0$$ small enough. Hence $$\Phi$$ is continuous on $$C([0, 1 - \varepsilon])$$. Let us assume for contradiction that $$\Phi(g) \neq g$$. Hence there exist $$\eta > 0$$ and $$x_0 \in [0, 1 - \varepsilon]$$ such that $$|\Phi(g)(x_0) - g(x_0)| > \eta$$. There exists $$\delta > 0$$ such that $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ whenever $$\|\phi - g\| < \delta$$. Take $$n_0$$ so large that $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ for all $$n \geqslant n_0$$. Hence $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. On the other hand, we have
+for $$\delta > 0$$ small enough. Hence $$\Phi$$ is continuous on $$C([0, 1 - \varepsilon])$$. Let us assume for contradiction that $$\Phi(g) \neq g$$. Hence there exist $$\eta > 0$$ and $$x_0 \in [0, 1 - \varepsilon]$$ such that $$\vert\Phi(g)(x_0) - g(x_0)\vert > \eta$$. There exists $$\delta > 0$$ such that $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ whenever $$\|\phi - g\| < \delta$$. Take $$n_0$$ so large that $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ for all $$n \geqslant n_0$$. Hence $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. On the other hand, we have
 
 $$
 |f_{n+1}(x_0) - \Phi(g)(x_0)| \geqslant |\Phi(g)(x_0) - g(x_0)| - |g(x_0) - f_{n+1}(x_0)| > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,

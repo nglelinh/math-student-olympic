@@ -136,7 +136,7 @@ that is, $$-1 \leqslant u_{n+1} < 0$$.
 
 Conclusion: $$-1 \leqslant u_n \leqslant 0$$ for all $$n \geqslant 2$$ (so if $$(u_n)$$ has a finite limit, it must be non-positive).
 
-**Step 2.** Prove that $$\bigl|u_n - (1 - \sqrt{3})\bigr| \leqslant (\sqrt{3}/2)^{n-2}\bigl|u_2 - (1 - \sqrt{3})\bigr|$$ for $$n \geqslant 2$$.
+**Step 2.** Prove that $$\bigl\vert u_n - (1 - \sqrt{3})\bigr\vert \leqslant (\sqrt{3}/2)^{n-2}\bigl\vert u_2 - (1 - \sqrt{3})\bigr\vert$$ for $$n \geqslant 2$$.
 
 Set $$a = 1 - \sqrt{3}$$, which is the negative root of $$a = a^2/2 - 1$$. For every $$n \geqslant 1$$,
 
@@ -160,7 +160,7 @@ for all $$n \geqslant 2$$.
 
 **Step 3.** Conclusion.
 
-Since $$\sqrt{3}/2 < 1$$, we have $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ as $$n \to \infty$$. Hence $$|u_{n+1} - a| \to 0$$ as $$n \to \infty$$, meaning that the sequence $$(u_n)$$ converges to $$a = 1 - \sqrt{3}$$.
+Since $$\sqrt{3}/2 < 1$$, we have $$\left(\dfrac{\sqrt{3}}{2}\right)^{n-1} \to 0$$ as $$n \to \infty$$. Hence $$\vert u_{n+1} - a\vert \to 0$$ as $$n \to \infty$$, meaning that the sequence $$(u_n)$$ converges to $$a = 1 - \sqrt{3}$$.
 
 </details>
 
@@ -226,7 +226,7 @@ Solving this system yields $$c = 12$$ and $$d = -6$$. Thus an example of a conti
 
 **2.** Prove the existence of a non-empty open interval $$(a, b) \subset (0, 1)$$.
 
-Since $$f$$ is continuous, assuming the contrary gives $$|f(x)| \leqslant 4$$ for all $$x \in [0, 1]$$. Then
+Since $$f$$ is continuous, assuming the contrary gives $$\vert f(x)\vert \leqslant 4$$ for all $$x \in [0, 1]$$. Then
 
 $$
 \begin{aligned}

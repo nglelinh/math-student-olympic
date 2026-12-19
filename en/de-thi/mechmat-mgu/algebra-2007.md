@@ -66,7 +66,7 @@ The exam consists of 8 problems. The department’s solutions file (“Реше�
 
 *Proposed by A. E. Guterman.*
 
-**Solution 1.** *Necessity.* Let $$P = P^2$$. Then $$P$$ defines a projection onto the subspace $$\operatorname{Im} P$$ along the subspace $$\operatorname{Ker} P$$. Hence $$\operatorname{rk} P = \dim \operatorname{Im} P$$ and the restriction $$P|_{\operatorname{Im} P}$$ is the identity operator on $$\operatorname{Im} P$$. Therefore,
+**Solution 1.** *Necessity.* Let $$P = P^2$$. Then $$P$$ defines a projection onto the subspace $$\operatorname{Im} P$$ along the subspace $$\operatorname{Ker} P$$. Hence $$\operatorname{rk} P = \dim \operatorname{Im} P$$ and the restriction $$P\vert_{\operatorname{Im} P}$$ is the identity operator on $$\operatorname{Im} P$$. Therefore,
 
 $$
 \operatorname{tr} P = \operatorname{tr}(P|_{\operatorname{Im} P}) = \dim \operatorname{Im} P = \operatorname{rk} P.

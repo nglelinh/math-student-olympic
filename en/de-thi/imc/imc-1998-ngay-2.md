@@ -123,7 +123,7 @@ $$
 f''(x) = \sum_{k=0}^{3} l_k''(x) f(x_k), \qquad |f''(x)| \le \sum_{k=0}^{3} |l_k''(x)|.
 $$
 
-Since $$f''$$ is linear, $$\max_{-1 \le x \le 1} |f''(x)|$$ is attained at either $$x = -1$$ or $$x = 1$$. Without loss of generality assume it is attained at $$x = 1$$. Then
+Since $$f''$$ is linear, $$\max_{-1 \le x \le 1} \vert f''(x)\vert$$ is attained at either $$x = -1$$ or $$x = 1$$. Without loss of generality assume it is attained at $$x = 1$$. Then
 
 $$
 \sup_{f \in \mathcal{P}} \max_{-1 \le x \le 1} |f''(x)| = \sum_{k=0}^{3} |l_k''(1)|.
@@ -200,7 +200,7 @@ $$
 \left|\frac{f(x) - f(x_0)}{x - x_0}\right| = \frac{f(a_n) - 0}{|a_n - x_0|} \le \frac{b_n}{c_n b_n} = \frac{1}{c_n},
 $$
 
-and otherwise the difference quotient is $$0$$. Since $$c_n \to \infty$$, for every $$\varepsilon > 0$$ only finitely many $$x \in (0, 1) \setminus \{x_0\}$$ violate $$\left|\frac{f(x) - f(x_0)}{x - x_0}\right| < \varepsilon$$. Thus $$f'(x_0) = 0$$.
+and otherwise the difference quotient is $$0$$. Since $$c_n \to \infty$$, for every $$\varepsilon > 0$$ only finitely many $$x \in (0, 1) \setminus \{x_0\}$$ violate $$\left\vert\frac{f(x) - f(x_0)}{x - x_0}\right\vert < \varepsilon$$. Thus $$f'(x_0) = 0$$.
 
 *Remark.* The function $$f$$ has finite total variation, so it is in fact differentiable almost everywhere.
 

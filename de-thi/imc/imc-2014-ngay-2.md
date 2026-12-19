@@ -155,7 +155,7 @@ $$
 \left(\frac{\sin x}{x}\right)^{(n)} = \frac{\mathrm{d}^n}{\mathrm{d}x^n} \int_{0}^{1} -\cos(xt)\,\mathrm{d}t = \int_{0}^{1} \frac{\partial^n}{\partial x^n}(-\cos(xt))\,\mathrm{d}t = \int_{0}^{1} t^n g_n(xt)\,\mathrm{d}t,
 $$
 
-trong đó $$g_n(u)$$ là $$\pm \sin u$$ hoặc $$\pm \cos u$$ tùy thuộc vào $$n$$. Ta chỉ cần dùng $$|g_n(u)| \le 1$$ và dấu đẳng thức chỉ xảy ra tại hữu hạn điểm trên $$[0, x]$$. Do đó,
+trong đó $$g_n(u)$$ là $$\pm \sin u$$ hoặc $$\pm \cos u$$ tùy thuộc vào $$n$$. Ta chỉ cần dùng $$\vert g_n(u)\vert \le 1$$ và dấu đẳng thức chỉ xảy ra tại hữu hạn điểm trên $$[0, x]$$. Do đó,
 
 $$
 \left|\left(\frac{\sin x}{x}\right)^{(n)}\right| \le \int_{0}^{1} t^n |g_n(xt)|\,\mathrm{d}t < \int_{0}^{1} t^n\,\mathrm{d}t = \frac{1}{n+1}.

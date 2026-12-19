@@ -202,14 +202,14 @@ $$
 
 1) For a given $$n$$, in Euclidean space (of sufficiently large dimension) there exists a system of $$n$$ lines $$l_1, \dots, l_n$$ such that:
 
-- a) $$l_i$$ and $$l_j$$ are orthogonal whenever $$|i - j| \ge 2$$;
+- a) $$l_i$$ and $$l_j$$ are orthogonal whenever $$\vert i - j\vert \ge 2$$;
 - b) the angle between $$l_i$$ and $$l_{i+1}$$ equals $$\alpha$$, $$i = 1, \dots, n - 1$$.
 
 2) For every positive integer $$n$$, there exists a system of lines satisfying a) and b).
 
 3) For every positive integer $$n$$, there exists a system of subspaces $$L_1, \dots, L_n$$ of a given dimension (for example, two) such that the orthogonal projections $$P_1, \dots, P_n$$ ($$P_i$$ projecting onto $$L_i$$) satisfy:
 
-- a) $$P_i P_j = P_j P_i$$, $$|i - j| \ge 2$$; $$P_i \ne P_j$$, $$i \ne j$$;
+- a) $$P_i P_j = P_j P_i$$, $$\vert i - j\vert \ge 2$$; $$P_i \ne P_j$$, $$i \ne j$$;
 - b) $$P_i P_{i+1} P_i - P_{i+1} P_i P_{i+1} = \cos^2 \alpha\,(P_i - P_{i+1})$$.
 </div>
 

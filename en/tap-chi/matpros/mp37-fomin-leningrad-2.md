@@ -488,7 +488,7 @@ Define the sequence $$(a_n)$$ as follows. The first twelve terms of $$(a_n)$$ ar
 
 Checking that the sequence $$(a_n)$$ defined this way is $$U$$-random — i.e. for every non-constant arithmetic progression of positive integers $$(d_k)$$, the density of ones in $$a_{d_k}$$ equals $$1/2$$ — is left to persistent readers.
 
-*Hint.* First, we may assume that the arithmetic progression $$D = (d_k)$$ with common difference $$s$$ starts right from the beginning, i.e. its first term does not exceed $$s$$. This does not affect the existence or value of the corresponding limit. Second, for every $$k$$ starting from $$s + 1$$, consider the $$k$$-th segment of $$(a_n)$$ defined above and denote it by $$J_k$$. Clearly, the number of zeros among the terms of $$J_k$$ with indices in $$D$$ coincides with the number of ones among the terms of $$J_k$$ with indices in $$D$$, since both numbers equal $$\frac{|J_k|}{2s}$$ (the original prints $$|J_k|/s$$ — *Translator's note*).
+*Hint.* First, we may assume that the arithmetic progression $$D = (d_k)$$ with common difference $$s$$ starts right from the beginning, i.e. its first term does not exceed $$s$$. This does not affect the existence or value of the corresponding limit. Second, for every $$k$$ starting from $$s + 1$$, consider the $$k$$-th segment of $$(a_n)$$ defined above and denote it by $$J_k$$. Clearly, the number of zeros among the terms of $$J_k$$ with indices in $$D$$ coincides with the number of ones among the terms of $$J_k$$ with indices in $$D$$, since both numbers equal $$\frac{\vert J_k\vert}{2s}$$ (the original prints $$\vert J_k\vert/s$$ — *Translator's note*).
 
 *Exercise.* Define $$(a_n)$$ as the increasing sequence consisting of all positive integers with odd binary weight (the binary weight of a positive integer is the number of non-zero digits in its binary representation). Is it $$U$$-random? *(D. V. Fomin)*
 
@@ -526,7 +526,7 @@ Dividing this inequality by $$m_1 + m_2 + m_3 + \ldots + m_{2k-1}$$, we obtain t
 
 **(d)** We start with a pair of useful definitions.
 
-Define the density of a finite set $$B \subset \mathbb{N}$$ in a finite set $$A \subset \mathbb{N}$$ as the quotient $$|B \cap A| / |A|$$.
+Define the density of a finite set $$B \subset \mathbb{N}$$ in a finite set $$A \subset \mathbb{N}$$ as the quotient $$\vert B \cap A\vert / \vert A\vert$$.
 
 Now define the *asymptotic density* of $$B \subset \mathbb{N}$$ in $$A \subset \mathbb{N}$$ as the limit of the density of $$B \cap \mathbb{N}_n$$ in $$A \cap \mathbb{N}_n$$:
 

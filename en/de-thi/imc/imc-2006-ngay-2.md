@@ -95,7 +95,7 @@ Now assume that the statement is true for some $$n = k$$ and consider the case $
 
 **Solution.** The functions $$f(x) = x + c$$ and $$f(x) = -x + c$$ with some constant $$c$$ obviously satisfy the condition of the problem. We will prove now that these are the only functions with the desired property.
 
-Let $$f$$ be such a function. Then $$f$$ clearly satisfies $$|f(x) - f(y)| \le |x - y|$$ for all $$x, y$$; therefore, $$f$$ is continuous. Given $$x, y$$ with $$x < y$$, let $$a, b \in [x, y]$$ be such that $$f(a)$$ is the maximum and $$f(b)$$ is the minimum of $$f$$ on $$[x, y]$$. Then $$f([x, y]) = [f(b), f(a)]$$; hence
+Let $$f$$ be such a function. Then $$f$$ clearly satisfies $$\vert f(x) - f(y)\vert \le \vert x - y\vert$$ for all $$x, y$$; therefore, $$f$$ is continuous. Given $$x, y$$ with $$x < y$$, let $$a, b \in [x, y]$$ be such that $$f(a)$$ is the maximum and $$f(b)$$ is the minimum of $$f$$ on $$[x, y]$$. Then $$f([x, y]) = [f(b), f(a)]$$; hence
 
 $$
 y - x = f(a) - f(b) \le |a - b| \le y - x.

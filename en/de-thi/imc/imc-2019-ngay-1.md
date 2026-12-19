@@ -328,7 +328,7 @@ $$
 f(x) = \frac{1 - x - \sqrt{x^2 - 6x + 1}}{2x}
 $$
 
-in $$|x| < 3 - 2\sqrt{2}$$.
+in $$\vert x\vert < 3 - 2\sqrt{2}$$.
 
 Instead of computing the coefficients of the Taylor series of $$f(x)$$ directly, we will find another recurrence relation for $$(a_n)$$. It is easy to see that $$f(x)$$ satisfies the quadratic equation $$xt^2 - (1 - x)t + 1 = 0$$. So
 

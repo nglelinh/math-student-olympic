@@ -220,7 +220,7 @@ Dễ kiểm tra rằng tất cả các hàm có dạng (4) đều thỏa mãn ph
 
 *Người đề xuất: Ander Lamaison Vidarte, Trường Toán học Berlin, Berlin.*
 
-**Lời giải.** Đặt đa giác trong mặt phẳng phức ngược chiều kim đồng hồ sao cho $$P_2 - P_1$$ là một số thực dương. Đặt $$a_i = |P_{i+2} - P_{i+1}|$$ (là các số nguyên), và xét đa thức $$f(x) = a_{pq-1} x^{pq-1} + \cdots + a_1 x + a_0$$. Đặt $$\omega = e^{\frac{2\pi i}{pq}}$$; khi đó $$P_{i+1} - P_i = a_{i-1} \omega^{i-1}$$, nên $$f(\omega) = 0$$.
+**Lời giải.** Đặt đa giác trong mặt phẳng phức ngược chiều kim đồng hồ sao cho $$P_2 - P_1$$ là một số thực dương. Đặt $$a_i = \vert P_{i+2} - P_{i+1}\vert$$ (là các số nguyên), và xét đa thức $$f(x) = a_{pq-1} x^{pq-1} + \cdots + a_1 x + a_0$$. Đặt $$\omega = e^{\frac{2\pi i}{pq}}$$; khi đó $$P_{i+1} - P_i = a_{i-1} \omega^{i-1}$$, nên $$f(\omega) = 0$$.
 
 Đa thức tối tiểu của $$\omega$$ trên $$\mathbb{Q}[x]$$ là đa thức chia đường tròn
 

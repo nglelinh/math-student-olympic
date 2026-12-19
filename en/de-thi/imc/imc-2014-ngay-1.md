@@ -149,7 +149,7 @@ $$
 \tilde{P}(x) = \pm a_n x^{n+1} \pm a_{n-1} x^n \pm \cdots \pm a_1 x^2 \pm a_0 x.
 $$
 
-By induction hypothesis and $$a_0 \ne 0$$, each of these polynomials has $$n + 1$$ distinct zeros, including the $$n$$ nonzero roots of $$\pm a_n x^n \pm a_{n-1} x^{n-1} \pm \cdots \pm a_1 x \pm a_0$$ and $$0$$. In particular none of the polynomials has a root which is a local extremum. Hence we can choose some $$\varepsilon > 0$$ such that for each such polynomial $$\tilde{P}(x)$$ and each of its local extrema $$s$$ we have $$|\tilde{P}(s)| > \varepsilon$$. We claim that then each of the polynomials
+By induction hypothesis and $$a_0 \ne 0$$, each of these polynomials has $$n + 1$$ distinct zeros, including the $$n$$ nonzero roots of $$\pm a_n x^n \pm a_{n-1} x^{n-1} \pm \cdots \pm a_1 x \pm a_0$$ and $$0$$. In particular none of the polynomials has a root which is a local extremum. Hence we can choose some $$\varepsilon > 0$$ such that for each such polynomial $$\tilde{P}(x)$$ and each of its local extrema $$s$$ we have $$\vert\tilde{P}(s)\vert > \varepsilon$$. We claim that then each of the polynomials
 
 $$
 P(x) = \pm a_n x^{n+1} \pm a_{n-1} x^n \pm \cdots \pm a_1 x^2 \pm a_0 x \pm \varepsilon

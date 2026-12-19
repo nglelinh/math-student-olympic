@@ -136,7 +136,7 @@ $$
 f(x) > f(x) - f\bigl(x - \tfrac{d}{L}\bigr) = \int_0^{d/L} f'(x - t)\,dt \geqslant \int_0^{d/L} (d - Lt)\,dt = \frac{d^2}{2L}.
 $$
 
-Nếu $$d < 0$$ thì áp dụng $$f'(x + t) \leqslant d + Lt = -|d| + Lt$$ và lặp lại lập luận tương tự:
+Nếu $$d < 0$$ thì áp dụng $$f'(x + t) \leqslant d + Lt = -\vert d\vert + Lt$$ và lặp lại lập luận tương tự:
 
 $$
 f(x) > f(x) - f\bigl(x + \tfrac{|d|}{L}\bigr) = \int_0^{|d|/L} \bigl(-f'(x + t)\bigr)\,dt \geqslant \int_0^{|d|/L} (|d| - Lt)\,dt = \frac{d^2}{2L}.
@@ -211,7 +211,7 @@ $$
 q = \binom{d}{2} \left(\frac{3}{d + 1}\right)^3 \left(\frac{d - 2}{d + 1}\right)^{d-2} = \frac{27d(d - 1)}{2(d + 1)^3} \left(1 + \frac{3}{d - 2}\right)^{-(d-2)} > \frac{27d(d - 1)}{2(d + 1)^3} \cdot e^{-3} > \frac{1}{2017}.
 $$
 
-Do đó kỳ vọng số người trong $$S$$ có đúng hai người bạn trong $$S$$ là $$nq > \dfrac{n}{2017}$$, suy ra tồn tại một cách chọn $$S$$ có hơn $$\dfrac{n}{2017}$$ người như vậy *(ghi chú: PDF gốc viết tắt $$E|S| = nq$$ để chỉ kỳ vọng số người thỏa mãn trong $$S$$)*.
+Do đó kỳ vọng số người trong $$S$$ có đúng hai người bạn trong $$S$$ là $$nq > \dfrac{n}{2017}$$, suy ra tồn tại một cách chọn $$S$$ có hơn $$\dfrac{n}{2017}$$ người như vậy *(ghi chú: PDF gốc viết tắt $$E\vert S\vert = nq$$ để chỉ kỳ vọng số người thỏa mãn trong $$S$$)*.
 </details>
 
 <details markdown="1">
@@ -219,7 +219,7 @@ Do đó kỳ vọng số người trong $$S$$ có đúng hai người bạn tron
 
 *Người đề xuất: Vsevolod Lev và Fedor Petrov, Đại học Tổng hợp St. Petersburg.*
 
-**Lời giải.** Đặt $$M = \{z : z^n = 1\}$$, $$A = \{z \in M : f(z) \neq 0\}$$ và $$A^{-1} = \{z^{-1} : z \in A\}$$. Ta cần chứng minh $$|A| \geqslant k$$.
+**Lời giải.** Đặt $$M = \{z : z^n = 1\}$$, $$A = \{z \in M : f(z) \neq 0\}$$ và $$A^{-1} = \{z^{-1} : z \in A\}$$. Ta cần chứng minh $$\vert A\vert \geqslant k$$.
 
 **Khẳng định.** $$A \cdot A^{-1} = M$$. Tức là với mọi $$\eta \in M$$, tồn tại các phần tử $$a, b \in A$$ sao cho $$ab^{-1} = \eta$$.
 
@@ -246,7 +246,7 @@ $$
 |A|(|A| - 1) \geqslant |M \setminus \{1\}| = n - 1 \geqslant k^2 - 3k + 3 > (k - 1)(k - 2),
 $$
 
-suy ra $$|A| > k - 1$$, tức là $$|A| \geqslant k$$.
+suy ra $$\vert A\vert > k - 1$$, tức là $$\vert A\vert \geqslant k$$.
 </details>
 
 <p class="mp-credit">Nguồn: IMC 2017, Blagoevgrad, Bulgaria, Day 1, August 2, 2017, Questions và Solutions, trang lưu trữ của IMC: imc-math.org.uk. Bản dịch tiếng Việt.</p>

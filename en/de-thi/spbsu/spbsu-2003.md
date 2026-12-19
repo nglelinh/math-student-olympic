@@ -141,7 +141,7 @@ converges uniformly on the entire real line.
 
 a) Let $$d = 2$$. Suppose $$o = (0, 0)$$ and $$z = (1, 0)$$. Prove that the point $$i$$ lies in the disk of radius $$1$$ centered at $$(2, 0)$$ and can be any point of this disk.
 
-b) Find the set of all possible values of the triple of distances $$(|oi|, |iz|, |zo|) \in \mathbb{R}^3$$ for a given $$d$$.
+b) Find the set of all possible values of the triple of distances $$(\vert oi\vert, \vert iz\vert, \vert zo\vert) \in \mathbb{R}^3$$ for a given $$d$$.
 </div>
 
 <div class="textbook-statement" markdown="1">

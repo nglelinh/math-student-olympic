@@ -123,7 +123,7 @@ and $$f'(x)^2 - 2f(x)f''(x) = O(x^3)$$.
 
 The theorem does not hold for some $$C^2$$-functions.
 
-Let $$f(x) = (x + |x|^{3/2})^2 = x^2 + 2x^2 \sqrt{|x|} + |x|^3$$, so $$f$$ is $$C^2$$. For $$x > 0$$,
+Let $$f(x) = (x + \vert x\vert^{3/2})^2 = x^2 + 2x^2 \sqrt{\vert x\vert} + \vert x\vert^3$$, so $$f$$ is $$C^2$$. For $$x > 0$$,
 
 $$
 g(x) = \frac{1}{2}\left(\frac{1}{1 + \frac{3}{2}\sqrt{x}}\right)' = -\frac{1}{2} \cdot \frac{1}{\left(1 + \frac{3}{2}\sqrt{x}\right)^2} \cdot \frac{3}{4} \cdot \frac{1}{\sqrt{x}} \xrightarrow[x \to 0]{} -\infty.
@@ -149,7 +149,7 @@ $$
 f'(t) = \frac{-\alpha}{t^{\alpha+1}} \sin(\log t) + \frac{\cos(\log t)}{t^{\alpha+1}}.
 $$
 
-So $$|f'(t)| \leqslant \frac{1 + \alpha}{t^{\alpha+1}}$$ for $$\alpha > 0$$. Then from Mean value theorem for some $$\theta \in (0, 1)$$ we get $$|f(n + 1) - f(n)| = |f'(n + \theta)| \leqslant \frac{1 + \alpha}{n^{\alpha+1}}$$. Since $$\sum \frac{1 + \alpha}{n^{\alpha+1}} < +\infty$$ for $$\alpha > 0$$ and $$f(n) \xrightarrow[n \to \infty]{} 0$$ we get that
+So $$\vert f'(t)\vert \leqslant \frac{1 + \alpha}{t^{\alpha+1}}$$ for $$\alpha > 0$$. Then from Mean value theorem for some $$\theta \in (0, 1)$$ we get $$\vert f(n + 1) - f(n)\vert = \vert f'(n + \theta)\vert \leqslant \frac{1 + \alpha}{n^{\alpha+1}}$$. Since $$\sum \frac{1 + \alpha}{n^{\alpha+1}} < +\infty$$ for $$\alpha > 0$$ and $$f(n) \xrightarrow[n \to \infty]{} 0$$ we get that
 
 $$
 \sum_{n=1}^{\infty} (-1)^{n-1} f(n) = \sum_{n=1}^{\infty} (f(2n - 1) - f(2n))
@@ -159,7 +159,7 @@ converges.
 
 Now we have to prove that $$\frac{\sin(\log n)}{n^\alpha}$$ does not converge to $$0$$ for $$\alpha \leqslant 0$$. It suffices to consider $$\alpha = 0$$.
 
-We show that $$a_n = \sin(\log n)$$ does not tend to zero. Assume the contrary. There exist $$k_n \in \mathbb{N}$$ and $$\lambda_n \in \left[-\frac{1}{2}, \frac{1}{2}\right]$$ for $$n > e^2$$ such that $$\frac{\log n}{\pi} = k_n + \lambda_n$$. Then $$|a_n| = \sin \pi |\lambda_n|$$. Since $$a_n \to 0$$ we get $$\lambda_n \to 0$$.
+We show that $$a_n = \sin(\log n)$$ does not tend to zero. Assume the contrary. There exist $$k_n \in \mathbb{N}$$ and $$\lambda_n \in \left[-\frac{1}{2}, \frac{1}{2}\right]$$ for $$n > e^2$$ such that $$\frac{\log n}{\pi} = k_n + \lambda_n$$. Then $$\vert a_n\vert = \sin \pi \vert\lambda_n\vert$$. Since $$a_n \to 0$$ we get $$\lambda_n \to 0$$.
 
 We have
 
@@ -167,7 +167,7 @@ $$
 k_{n+1} - k_n = \frac{\log(n + 1) - \log n}{\pi} - (\lambda_{n+1} - \lambda_n) = \frac{1}{\pi} \log\left(1 + \frac{1}{n}\right) - (\lambda_{n+1} - \lambda_n).
 $$
 
-Then $$|k_{n+1} - k_n| < 1$$ for all $$n$$ big enough. Hence there exists $$n_0$$ so that $$k_n = k_{n_0}$$ for $$n > n_0$$. So $$\frac{\log n}{\pi} = k_{n_0} + \lambda_n$$ for $$n > n_0$$. Since $$\lambda_n \to 0$$ we get a contradiction with $$\log n \to \infty$$.
+Then $$\vert k_{n+1} - k_n\vert < 1$$ for all $$n$$ big enough. Hence there exists $$n_0$$ so that $$k_n = k_{n_0}$$ for $$n > n_0$$. So $$\frac{\log n}{\pi} = k_{n_0} + \lambda_n$$ for $$n > n_0$$. Since $$\lambda_n \to 0$$ we get a contradiction with $$\log n \to \infty$$.
 </details>
 
 <details markdown="1">

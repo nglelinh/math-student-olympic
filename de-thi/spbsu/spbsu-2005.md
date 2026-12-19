@@ -143,7 +143,7 @@ $$
 \|x\| = \int |\langle x, y\rangle|\,d\mu(y),
 $$
 
-trong đó $$\|\cdot\|$$ ký hiệu chuẩn sinh bởi đa diện đó. Chứng minh rằng đa diện là vẻ vang khi và chỉ khi nó thỏa mãn nguyên lý lấy trung bình: với mọi điểm $$x_1, x_2, \ldots, x_k \in \mathbb{R}^n$$ và mọi số thực $$\lambda_1, \lambda_2, \ldots, \lambda_k$$, nếu bất đẳng thức $$\sum \lambda_i |\langle x_i, y\rangle| \geqslant 0$$ đúng với mọi $$y \in \mathbb{R}^n$$ thì $$\sum \lambda_i \|x_i\| \geqslant 0$$.
+trong đó $$\|\cdot\|$$ ký hiệu chuẩn sinh bởi đa diện đó. Chứng minh rằng đa diện là vẻ vang khi và chỉ khi nó thỏa mãn nguyên lý lấy trung bình: với mọi điểm $$x_1, x_2, \ldots, x_k \in \mathbb{R}^n$$ và mọi số thực $$\lambda_1, \lambda_2, \ldots, \lambda_k$$, nếu bất đẳng thức $$\sum \lambda_i \vert\langle x_i, y\rangle\vert \geqslant 0$$ đúng với mọi $$y \in \mathbb{R}^n$$ thì $$\sum \lambda_i \|x_i\| \geqslant 0$$.
 
 b) Trong trường hợp hữu hạn chiều, khẳng định có còn đúng không nếu thay đa diện bằng một vật thể lồi đối xứng tâm bất kỳ?
 </div>

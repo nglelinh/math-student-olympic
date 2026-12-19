@@ -83,9 +83,9 @@ $$
 
 *Người đề xuất: Alexandr Bolbot, Đại học Tổng hợp Novosibirsk.*
 
-**Lời giải 1.** *Trường hợp 1:* $$L$$ hữu hạn. Lấy $$\varepsilon > 0$$ tùy ý. Ta xây dựng $$K \geqslant 0$$ sao cho $$\left|\int_0^1 f(nx)\,dx - L\right| < \varepsilon$$ với mọi $$n \geqslant K$$.
+**Lời giải 1.** *Trường hợp 1:* $$L$$ hữu hạn. Lấy $$\varepsilon > 0$$ tùy ý. Ta xây dựng $$K \geqslant 0$$ sao cho $$\left\vert\int_0^1 f(nx)\,dx - L\right\vert < \varepsilon$$ với mọi $$n \geqslant K$$.
 
-Vì $$\lim_{x \to +\infty} f(x) = L$$, tồn tại $$K_1 \geqslant 0$$ sao cho $$|f(x) - L| < \frac{\varepsilon}{2}$$ với mọi $$x \geqslant K_1$$. Do đó với $$n \geqslant K_1$$ ta có
+Vì $$\lim_{x \to +\infty} f(x) = L$$, tồn tại $$K_1 \geqslant 0$$ sao cho $$\vert f(x) - L\vert < \frac{\varepsilon}{2}$$ với mọi $$x \geqslant K_1$$. Do đó với $$n \geqslant K_1$$ ta có
 
 $$
 \begin{aligned}
@@ -96,7 +96,7 @@ $$
 \end{aligned}
 $$
 
-Nếu $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} |f - L|$$ thì số hạng đầu tiên không vượt quá $$\frac{\varepsilon}{2}$$. Vậy với $$n \geqslant K := \max(K_1, K_2)$$ ta có
+Nếu $$n \geqslant K_2 = \frac{2}{\varepsilon} \int_0^{K_1} \vert f - L\vert$$ thì số hạng đầu tiên không vượt quá $$\frac{\varepsilon}{2}$$. Vậy với $$n \geqslant K := \max(K_1, K_2)$$ ta có
 
 $$
 \left|\int_0^1 f(nx)\,dx - L\right| < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon.
@@ -113,7 +113,7 @@ $$
 \end{aligned}
 $$
 
-Nếu $$n \geqslant K_2 := \left|\int_0^{K_1} f - K_1(M + 1)\right|$$ thì số hạng đầu tiên lớn hơn hoặc bằng $$-1$$. Vậy với $$n \geqslant K := \max(K_1, K_2)$$ ta có $$\int_0^1 f(nx)\,dx > M$$.
+Nếu $$n \geqslant K_2 := \left\vert\int_0^{K_1} f - K_1(M + 1)\right\vert$$ thì số hạng đầu tiên lớn hơn hoặc bằng $$-1$$. Vậy với $$n \geqslant K := \max(K_1, K_2)$$ ta có $$\int_0^1 f(nx)\,dx > M$$.
 
 *Trường hợp 3:* $$L = -\infty$$. Áp dụng Trường hợp 2 cho hàm $$-f$$.
 
@@ -279,7 +279,7 @@ $$
 \sup_{x \in [0, 1 - \varepsilon]} |\Phi(h)(x) - \Phi(\phi)(x)| = \sup_{x \in [0, 1 - \varepsilon]} e^{\int_0^x h(t)\,dt} \left|1 - e^{\int_0^x (\phi(t) - h(t))\,dt}\right| \leqslant C(e^\delta - 1) < 2C\delta
 $$
 
-khi $$\delta > 0$$ đủ nhỏ. Do đó $$\Phi$$ liên tục trên $$C([0, 1 - \varepsilon])$$. Giả sử phản chứng $$\Phi(g) \neq g$$. Khi đó tồn tại $$\eta > 0$$ và $$x_0 \in [0, 1 - \varepsilon]$$ sao cho $$|\Phi(g)(x_0) - g(x_0)| > \eta$$. Chọn $$\delta > 0$$ sao cho $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ mỗi khi $$\|\phi - g\| < \delta$$. Lấy $$n_0$$ đủ lớn để $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ với mọi $$n \geqslant n_0$$. Khi đó $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. Mặt khác,
+khi $$\delta > 0$$ đủ nhỏ. Do đó $$\Phi$$ liên tục trên $$C([0, 1 - \varepsilon])$$. Giả sử phản chứng $$\Phi(g) \neq g$$. Khi đó tồn tại $$\eta > 0$$ và $$x_0 \in [0, 1 - \varepsilon]$$ sao cho $$\vert\Phi(g)(x_0) - g(x_0)\vert > \eta$$. Chọn $$\delta > 0$$ sao cho $$\|\Phi(\phi) - \Phi(g)\| < \frac{1}{3}\eta$$ mỗi khi $$\|\phi - g\| < \delta$$. Lấy $$n_0$$ đủ lớn để $$\|f_n - g\| < \min\{\delta, \frac{1}{3}\eta\}$$ với mọi $$n \geqslant n_0$$. Khi đó $$\|f_{n+1} - \Phi(g)\| = \|\Phi(f_n) - \Phi(g)\| < \frac{1}{3}\eta$$. Mặt khác,
 
 $$
 |f_{n+1}(x_0) - \Phi(g)(x_0)| \geqslant |\Phi(g)(x_0) - g(x_0)| - |g(x_0) - f_{n+1}(x_0)| > \eta - \frac{1}{3}\eta = \frac{2}{3}\eta,
