@@ -1,0 +1,35 @@
+# Danh mục Sách tuyển tập bài toán (nội bộ)
+
+Khảo sát ngày 19/12/2026. Thư mục `docs/` không được đưa lên site. PDF chỉ dùng để đọc và đối chiếu, không lưu vào kho và không đăng lên site.
+
+## Nguồn đã kiểm tra
+
+1. **Э. А. Янович (2009)**, *Задачи студенческих математических олимпиад*, СПбГПУ, 96 trang — <https://www.yanovich.spb.ru/templates/papers/book.pdf> (tải được, bản gốc soạn bằng LaTeX).
+   - Phần 1: Olympic Toán sinh viên SPbPU 2004–2008 (5 đề, trang 6–37, kèm lời giải và danh sách sinh viên đoạt giải).
+   - Phần 2: Olympic Toán sinh viên các trường đại học kỹ thuật Saint Petersburg 2004–2008 (5 đề, trang 38–71, kèm lời giải).
+   - Phần 3: Các công thức và định lý đặc biệt (Giới hạn, Bất đẳng thức, Chuỗi, Các công thức khác, trang 72–84).
+   - Phần 4: Bài tập tự luyện (trang 85–94).
+2. **И. С. Григорьева (2011)**, *Казанские студенческие олимпиады по математике. Сборник задач*, КФУ (Kazan), 48 trang — <https://kpfu.ru/staff_files/F1556774232/Stud..olimpiady.pdf> (tải được; đề 11 năm 1999, 2001–2010, kèm đáp số/gợi ý và lời giải chi tiết).
+
+## Đợt 1 (đã làm)
+
+| Phần | Số bài | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| SPbPU 2004 (Mục 1.1) | 10 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-2004/` |
+| SPbPU 2005 (Mục 1.2) | 6 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-2005/` |
+| SPbPU 2006 (Mục 1.3) | 10 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-2006/` |
+
+Mỗi đề có bản tiếng Việt và bản tiếng Anh. Tạo trang mục lục `/tuyen-tap/spbpu-yanovich/`, `/en/tuyen-tap/spbpu-yanovich/` và `/en/tuyen-tap/`, cùng tệp dữ liệu `_data/spbpu_yanovich.yml`. Các trang mục lục được thêm vào `mezon_login.public_paths` trong `_config.yml`.
+
+Ghi chú đối chiếu:
+
+- Ở **SPbPU 2004, bài 7**: bản PDF gốc bị mất ký hiệu hằng số chặn trên sau dấu `<` (`x_n < , \forall n \in N`, do gõ chữ `С` Cyrillic trong chế độ toán học LaTeX); bản số hóa khôi phục thành `x_n < C` khớp với lời giải ("dãy $x_n$ bị chặn trên và tăng").
+- Ở **SPbPU 2004, bài 9**: ký hiệu vết ma trận trong bản Nga là $\operatorname{Sp}$; bản tiếng Việt và tiếng Anh dùng ký hiệu chuẩn quốc tế $\operatorname{tr}$ (kèm chú thích).
+- Ở **SPbPU 2005, bài 4**: bản gốc ký hiệu định thức là $\|AB - \lambda E\|$; bản số hóa dùng $\det(AB - \lambda I)$ cho nhất quán với ký hiệu hiện đại.
+- Ở **SPbPU 2005, bài 6**: bản gốc in nhầm cận dưới tích phân đầu là `o` thay vì `0`; đã chuẩn hóa thành `0`.
+
+## Đề xuất đợt tiếp theo
+
+- Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
+- Đợt 3: Phần 2 sách Yanovich (Olympic liên trường kỹ thuật Saint Petersburg 2004–2008).
+- Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
