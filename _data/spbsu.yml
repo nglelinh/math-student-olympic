@@ -1,0 +1,119 @@
+# Cuộc thi Toán học Sinh viên SPbSU / Hội Toán học Saint Petersburg (mathsoc.spb.ru/konkurs/).
+exams:
+  - slug: spbsu-2015
+    url: /de-thi/spbsu/spbsu-2015/
+    year: 2015
+    month: 5
+    badge: "SPbSU · 2015"
+    badge_en: "SPbSU · 2015"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2015"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2015"
+    title_ru: "Задачи конкурса Санкт-Петербургского Математического Общества весеннего семестра 2014–15 учебного года"
+    problems: 14
+    solutions: false
+    summary: "14 bài nghiên cứu tại nhà: hệ vectơ đầy đủ trong không gian Hilbert/Banach khả ly, quỹ đạo quân vua què, đường tròn nội tiếp elip, số pi của chuẩn đối ngẫu, hàm dưới điều hòa thuần nhất, chọn ô tô màu trên tứ giác nội tiếp hình vuông, không gian mêtric khả ly, biểu diễn cơ sở đối ngẫu, bộ ba bình phương, trò chơi đa thức modulo p, xác suất tích hoán vị chu trình dài, bất đẳng thức trung bình lũy thừa, giải đấu vòng tròn ngẫu nhiên và bài toán đuổi nhau của n con bọ."
+    summary_en: "14 research-style take-home problems: complete vector systems in separable Hilbert/Banach spaces, lame king closed trajectories, circles inscribed in an ellipse, pi of a dual norm, positively homogeneous subharmonic functions, choosing colored squares along an inscribed quadrilateral, separability of metric spaces, dual-basis nonnegative representation, six-square triples, polynomial root game modulo p, random long-cycle product probability, power-mean inequality, random round-robin tournament winner expectation, and cyclic bug pursuit."
+  - slug: spbsu-2013
+    url: /de-thi/spbsu/spbsu-2013/
+    year: 2013
+    month: 5
+    badge: "SPbSU · 2012–2013"
+    badge_en: "SPbSU · 2012–2013"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2012–2013"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2012–2013"
+    title_ru: "Задачи конкурса Санкт-Петербургского Математического Общества 2012–13 учебного года"
+    problems: 14
+    solutions: false
+    summary: "14 bài nghiên cứu tại nhà: thể tích hình hộp vectơ nguyên, đa thức lượng giác trù mật trong Lp, khôi phục đường gấp khúc từ số cạnh trên ô lưới, tập con không có tích modulo n, tiệm cận nghiệm thực của tổng riêng hàm mũ, bài toán ba tù nhân với đèn trước nửa đêm, tính bất khả quy của f(x) - g(y), bất đẳng thức chỉ số giao hoán tử trong nhóm hữu hạn, hai họ tập hữu hạn giao nhau chéo, hai con ếch nhảy ngẫu nhiên, trò chơi đếm ngón tay công bằng, hệ hình cầu đơn vị cắt mọi phẳng k chiều, điểm trong tập lồi cắt các mặt đối diện của lập phương và hàm lõm địa phương tối tiểu trên vành khăn."
+    summary_en: "14 research-style take-home problems: volumes of integer parallelepipeds, density of lacunary trigonometric polynomials in Lp, reconstructing grid chains from cell edge counts, product-free subsets modulo n, asymptotics of real roots of exponential partial sums, three prisoners midnight light game, irreducibility of f(x) - g(y), commutator-index inequality in finite groups, skew-intersecting finite set families, random-walk distance comparison for two frogs, fair finger-counting game, unit balls hitting all k-flats, convex sets meeting opposite cube faces, and minimal locally concave functions on an annulus."
+  - slug: spbsu-2010
+    url: /de-thi/spbsu/spbsu-2010/
+    year: 2010
+    month: 5
+    badge: "SPbSU · 2010"
+    badge_en: "SPbSU · 2010"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2010"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2010"
+    title_ru: "Задачи студенческого конкурса Санкт-Петербургского Математического Общества. 2010 год"
+    problems: 12
+    solutions: false
+    summary: "12 bài nghiên cứu tại nhà: phân hoạch mặt phẳng thành các parabol, không gian Banach đẳng cự duy nhất theo đẳng cấu, biểu diễn -1 thành tổng lũy thừa bậc n, phương trình hàm nhân đôi trên [0, 1], tính chia hết cho p^2 và p^3, tính đo được Lebesgue của hợp tùy ý các đoạn thẳng/tam giác, các bản tịnh tiến đa giác tiếp xúc biên, bất biến đặc trưng đơn hình nội tiếp mặt cầu, mặt cầu vô hạn chiều Hausdorff nhưng mọi hàm liên tục đều hằng, đạo hàm tích phân phụ thuộc tham số, độ cao liên phân số khi nhân với hằng số hữu tỉ và sắc số đồ thị ba clique."
+    summary_en: "12 research-style take-home problems: partitioning the plane into parabolas, Banach spaces uniquely isometric up to isomorphism, representing -1 as a sum of n-th powers, doubling functional equation on [0, 1], divisibility by p^2 and p^3, Lebesgue measurability of arbitrary unions of closed segments/triangles, touching translates of a polygon, partitioning invariants of simplices inscribed in a sphere, infinite-dimensional Hausdorff sphere with only constant continuous real functions, derivative of a parameter-dependent integral, continued-fraction height under rational scaling, and chromatic number of three-clique graphs."
+  - slug: spbsu-2005
+    url: /de-thi/spbsu/spbsu-2005/
+    year: 2005
+    month: 5
+    badge: "SPbSU · 2005"
+    badge_en: "SPbSU · 2005"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2005"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2005"
+    title_ru: "Студенческий математический конкурс 2005 г."
+    problems: 14
+    solutions: false
+    summary: "14 bài nghiên cứu tại nhà: phương trình hàm trên tập độ đo dương, tích phân hàm ẩn, che khuất lưới điểm, hội tụ lũy thừa trên đường tròn đơn vị, bất đẳng thức tam giác cầu, số mũ Lojasiewicz, hiện tượng tập trung cho số tốt, điểm dừng trên đĩa đơn vị, đường cong độ cong bị chặn, đa diện zonoid, định lý Borsuk–Ulam trên mặt cầu, định thức Hankel số Catalan và bất đẳng thức mômen bậc bốn."
+    summary_en: "14 research-style take-home problems: functional equation on a positive-measure set, implicit-function integral, lattice visibility blockers, convergence of powers on the unit circle, spherical triangle angle inequality, Lojasiewicz exponent asymptotics, concentration for good base-k strings, stationary points on the unit disk, bounded-curvature closed curves, zonoid polytopes, equivariant maps on spheres, Catalan Hankel determinant, and fourth central moment bound."
+  - slug: spbsu-2003
+    url: /de-thi/spbsu/spbsu-2003/
+    year: 2003
+    month: 4
+    badge: "SPbSU · 2003"
+    badge_en: "SPbSU · 2003"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2003"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2003"
+    title_ru: "Студенческий конкурс решения задач 2003 года"
+    problems: 14
+    solutions: false
+    summary: "14 bài nghiên cứu tại nhà: tô màu phép chia không gian bởi siêu phẳng, chuẩn tích ma trận với chuyển vị, phân tích định thức Moore trên trường hữu hạn, chia đoạn, nghiệm chung của hai dạng toàn phương vết không, giao của bao lồi các đoạn thẳng, tính không đẳng cấu của các nhóm GL_n(R), tiếp tuyến song song, không gian tích với đoạn thẳng, tổng Minkowski của tập trù mật và tập độ đo dương, hội tụ đều của chuỗi lượng giác, độ xoắn đường cong trên mặt lồi, khoảng cách giữa ba tâm của đơn hình và phân hoạch dãy nhị phân ngẫu nhiên."
+    summary_en: "14 research-style take-home problems: coloring hyperplane arrangements, operator norms of matrix words with transposes, Moore determinant factorization over Z/pZ, interval subdivision, common zero of traceless quadratic forms, intersections of convex hulls of segments, pairwise non-isomorphism of GL_n(R), parallel tangents of closed space curves, non-homeomorphic spaces with homeomorphic I-products, Minkowski sum of dense and positive-measure sets, uniform convergence of a trigonometric series, torsion on strictly convex surfaces, simplex centers distances, and random binary word partitioning."
+  - slug: spbsu-2001
+    url: /de-thi/spbsu/spbsu-2001/
+    year: 2001
+    month: 2
+    badge: "SPbSU · 2001–2002"
+    badge_en: "SPbSU · 2001–2002"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 2001–2002"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 2001–2002"
+    title_ru: "Студенческий конкурс решения задач 2001–2002 гг."
+    problems: 10
+    solutions: false
+    summary: "10 bài nghiên cứu tại nhà: ánh xạ hữu tỷ tuần hoàn, ma trận ngẫu nhiên kép nối nghiệm đa thức với nghiệm đạo hàm, phép chiếu phẳng đường thẳng chéo nhau, hàm phản đối xứng phân tích được, hàm giả-Boole đơn đỉnh hoàn toàn, vòng trong không gian các nút thắt, phân tích đa thức trên trường hữu hạn, tỷ số hàm gamma, ma trận nguyên thủy trong GL(2, Z) và cực tiểu hóa phiếm hàm tích phân."
+    summary_en: "10 research-style take-home problems: periodic rational map, doubly stochastic matrix relating polynomial and derivative roots, planar projection of skew lines, decomposable skew-symmetric functions, completely unimodal pseudo-Boolean functions, loop in the space of knots, polynomials over finite fields, gamma-function ratio, primitive matrices in GL(2, Z), and integral functional minimization."
+  - slug: spbsu-1998
+    url: /de-thi/spbsu/spbsu-1998/
+    year: 1998
+    month: 4
+    badge: "SPbSU · 1998"
+    badge_en: "SPbSU · 1998"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 1998"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 1998"
+    title_ru: "Студенческий конкурс решения задач 1998 года"
+    problems: 21
+    solutions: false
+    summary: "21 bài nghiên cứu tại nhà: ma trận lũy linh và hàm mũ ma trận, ma trận nguyên thủy trong GL(2, Z), đa thức trên Z/pZ, đa thức Legendre, hệ đếm dư, tích phân bội, hàm Gamma, ánh xạ bảo giác và trò chơi trên bảng 1×40."
+    summary_en: "21 research-style take-home problems: nilpotent matrices and matrix exponentials, primitive matrices in GL(2, Z), polynomials over Z/pZ, Legendre polynomials, redundant numeral systems, multiple integrals, Gamma function, conformal mappings, and a game on a 1×40 board."
+  - slug: spbsu-1993
+    url: /de-thi/spbsu/spbsu-1993/
+    year: 1993
+    month: 4
+    badge: "SPbSU · 1993"
+    badge_en: "SPbSU · 1993"
+    title: "Cuộc thi Toán Sinh viên SPbSU / Hội Toán học Saint Petersburg 1993"
+    title_en: "SPbSU / St. Petersburg Mathematical Society Student Contest 1993"
+    title_ru: "Студенческий конкурс решения задач 1993 года"
+    problems: 27
+    solutions: false
+    summary: "27 bài nghiên cứu tại nhà: khôi phục tập từ các tổng k phần tử, định thức con ma trận Fourier rời rạc, không gian ma trận hạng bị chặn, chu trình đồ thị, đa thức mũ, móc Lie của trường vectơ, bài toán truy đuổi trên đa diện đều và bước đi ngẫu nhiên."
+    summary_en: "27 research-style take-home problems: reconstructing sets from k-sums, minors of the DFT matrix, subspaces of bounded-rank matrices, graph walks, exponential polynomials, Lie brackets of vector fields, pursuit on Platonic solids, and random walks."
+  - slug: spbsu-1987
+    url: /de-thi/spbsu/spbsu-1987/
+    year: 1987
+    month: 12
+    badge: "SPbSU · 1987–1988"
+    badge_en: "SPbSU · 1987–1988"
+    title: "Cuộc thi Toán Sinh viên LGU (SPbSU) / Hội Toán học Leningrad 1987–1988"
+    title_en: "LGU (SPbSU) / Leningrad Mathematical Society Student Contest 1987–1988"
+    title_ru: "Студенческий математический конкурс в Ленинградском государственном университете, 1987–1988 гг."
+    problems: 34
+    solutions: false
+    summary: "34 bài nghiên cứu (có tên tác giả) bao gồm lý thuyết số, giải tích p-adic, hàm E, lý thuyết độ đo, tối ưu lồi, phương trình vi phân, hình học tổ hợp, tô màu đồ thị và thuật toán (riêng Bài 8** kèm lời giải in của A. Teplyaev)."
+    summary_en: "34 author-credited research problems spanning number theory, p-adic analysis, E-functions, measure theory, convex optimization, differential equations, combinatorial geometry, graph coloring, and algorithms (includes A. Teplyaev's printed solution to Problem 8**)."
