@@ -10,7 +10,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 |---|---|---|---|
 | 2026 | IMC_2026_Day_1_Problems.pdf, IMC_2026_Day_2_Problems.pdf (kèm Problems, Questions, Marking Schemes) | IMC_2026_Day_1_Solutions.pdf (7 trang), IMC_2026_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 6**: /de-thi/imc/imc-2026-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 7**: /de-thi/imc/imc-2026-ngay-2/ (5 bài, kèm lời giải) |
 | 2025 | IMC_2025_Day_1_Questions.pdf, IMC_2025_Day_2_Questions.pdf | IMC_2025_Day_1_Solutions.pdf (6 trang), IMC_2025_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 8**: /de-thi/imc/imc-2025-ngay-1/; **ngày 2 đã số hóa đợt 9**: /de-thi/imc/imc-2025-ngay-2/ (mỗi ngày 5 bài, kèm lời giải) |
-| 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). Ngày 2 chưa làm |
+| 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 11**: /de-thi/imc/imc-2024-ngay-2/ (5 bài, kèm lời giải) |
 
 ## Đợt 6 (đã làm)
 
@@ -86,6 +86,22 @@ Ghi chú đối chiếu:
 - Lời giải bài 5 trong bản gốc kết thúc ở câu “It is immediate that there are at least as many pluses as minuses.”; bản số hóa giữ nguyên.
 - Bài 1 có hai lời giải trong bản gốc; cả hai được giữ lại, cùng các gợi ý của bài 1, 2 và 3.
 
+## Đợt 11 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2024, ngày 2, 8/8/2024 | 5 | không có hình |
+
+Ghi chú đối chiếu:
+
+- File đề bài và file lời giải của ngày 2 đều không có hình; các ma trận trong bài 9 được viết bằng pmatrix.
+- Ở lời giải 1 của bài 6, bản gốc có các lỗi chính tả “chose”, “bonded”, “infintely” và “The we can choose”; bản tiếng Anh giữ nguyên, bản tiếng Việt dịch theo nghĩa.
+- Ở lời giải 2 của bài 6, bản gốc viết “three points having the same value under \(f\)”; câu này dựa vào việc \(f\) nhận giá trị nguyên và bị chặn, bản số hóa giữ nguyên.
+- Bài 7 có điều kiện \((A^2 + B^2)(A^4 + B^4) = A^5 + B^5\). Lời giải trong bản gốc được đánh “Solution 1” dù chỉ có một lời giải; bản số hóa giữ nguyên.
+- Ở cuối lời giải bài 8, bản gốc viết “\(\lim y_n = x_n/2^n = c\)”; bản số hóa giữ nguyên.
+- Ở bài 10, bản gốc viết \(k = 2^{\omega(n)-1}\) trong Bổ đề 1 và Bổ đề 3; bản số hóa giữ nguyên. Lời giải dùng ba bổ đề, cả ba được giữ lại.
+- Bài 6 có hai lời giải trong bản gốc; cả hai được giữ lại, cùng các gợi ý của bài 7 và 8.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2024, ngày 2 (5 bài, kèm lời giải), sau đó IMC 2023 ngày 1 và ngày 2.
+- IMC 2023, ngày 1 (5 bài, kèm lời giải), sau đó IMC 2023 ngày 2.
