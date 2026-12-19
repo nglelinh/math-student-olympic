@@ -1,0 +1,171 @@
+# Tài liệu ôn luyện IMC — A Brief IMC Training (Michael A. Daas, Mathematical Institute Leiden, 2024)
+# Trọn bộ 12 chương (99 trang, 27 ví dụ giải mẫu + 362 bài tập + 247 bài toán IMC).
+chapters:
+  - slug: ch01-analysis-1
+    url: /tuyen-tap/imc-training/ch01-analysis-1/
+    chapter: 1
+    badge: "Chương 1"
+    badge_en: "Chapter 1"
+    title: "Giải tích I — Dãy số thực & Bất đẳng thức"
+    title_en: "Analysis I — Real Sequences & Inequalities"
+    pages: "5–14"
+    examples: 2
+    exercises: 48
+    imc_problems: 12
+    problems: 60
+    summary: "Trình bày các kết quả cơ bản về dãy số thực, giới hạn trên/dưới, định lý điểm bất động Banach, tổng Riemann và các bất đẳng thức kinh điển cùng 60 bài tập và bài toán IMC."
+    summary_en: "Covers real sequences, limsup/liminf, Banach's fixed point theorem, Riemann sums, and classical inequalities alongside 60 exercises and IMC problems."
+  - slug: ch02-algebra-1
+    url: /tuyen-tap/imc-training/ch02-algebra-1/
+    chapter: 2
+    badge: "Chương 2"
+    badge_en: "Chapter 2"
+    title: "Đại số I — Lý thuyết nhóm & Lý thuyết vành"
+    title_en: "Algebra I — Group Theory & Ring Theory"
+    pages: "15–20"
+    examples: 2
+    exercises: 10
+    imc_problems: 17
+    problems: 27
+    summary: "Hệ thống kiến thức đại số trừu tượng gồm lý thuyết nhóm, tác động nhóm, định lý Burnside–Sylow và lý thuyết vành–iđêan–môđun kèm 27 bài tập và bài toán IMC."
+    summary_en: "Summarises group theory, group actions, Burnside's and Sylow's theorems, and basic ring/ideal/module theory with 27 exercises and IMC problems."
+  - slug: ch03-linear-algebra-1
+    url: /tuyen-tap/imc-training/ch03-linear-algebra-1/
+    chapter: 3
+    badge: "Chương 3"
+    badge_en: "Chapter 3"
+    title: "Đại số tuyến tính I — Hạng, Đồng dạng & Giao hoán"
+    title_en: "Linear Algebra I — Rank, Similarity & Commuting"
+    pages: "21–28"
+    examples: 2
+    exercises: 16
+    imc_problems: 27
+    problems: 43
+    summary: "Tổng hợp các kỹ thuật đại số tuyến tính về hạng và số chiều hạt nhân, bất đẳng thức Sylvester, ma trận đồng dạng, giao hoán và dạng chuẩn Jordan với 43 bài tập và bài toán IMC."
+    summary_en: "Presents linear algebra tools on rank and nullity, Sylvester's inequality, similarity, commuting matrices, and Jordan normal form with 43 exercises and IMC problems."
+  - slug: ch04-analysis-2
+    url: /tuyen-tap/imc-training/ch04-analysis-2/
+    chapter: 4
+    badge: "Chương 4"
+    badge_en: "Chapter 4"
+    title: "Giải tích II — Chuỗi số & Chuỗi lũy thừa"
+    title_en: "Analysis II — Series & Manipulating Series"
+    pages: "29–38"
+    examples: 2
+    exercises: 28
+    imc_problems: 17
+    problems: 45
+    summary: "Mở rộng sang chuỗi số, chuỗi lũy thừa, định lý Abel, đổi thứ tự lấy tổng, tiêu chuẩn tích phân và tích vô hạn cùng 45 bài tập và bài toán IMC."
+    summary_en: "Extends analysis to infinite series, power series, Abel's theorem, rearranging sums, integral tests, and infinite products with 45 exercises and IMC problems."
+  - slug: ch05-algebra-2
+    url: /tuyen-tap/imc-training/ch05-algebra-2/
+    chapter: 5
+    badge: "Chương 5"
+    badge_en: "Chapter 5"
+    title: "Đại số II — Số học"
+    title_en: "Algebra II — Number Theory"
+    pages: "39–46"
+    examples: 4
+    exercises: 66
+    imc_problems: 23
+    problems: 89
+    summary: "Ôn tập số học sơ cấp gồm tính chia hết, định lý Thặng dư Trung Hoa, hàm phi Euler, Fermat nhỏ, Wilson, ký hiệu Legendre và luật thuận nghịch bậc hai kèm 89 bài tập và đề IMC."
+    summary_en: "Elementary number theory covering divisibility, CRT, Euler's totient, Fermat's Little Theorem, Wilson's Theorem, Legendre symbols, and quadratic reciprocity with 89 exercises and IMC problems."
+  - slug: ch06-combinatorics-1
+    url: /tuyen-tap/imc-training/ch06-combinatorics-1/
+    chapter: 6
+    badge: "Chương 6"
+    badge_en: "Chapter 6"
+    title: "Tổ hợp I — Kỹ thuật đếm cơ bản & nâng cao"
+    title_en: "Combinatorics I — Basic & Advanced Counting"
+    pages: "47–54"
+    examples: 2
+    exercises: 33
+    imc_problems: 17
+    problems: 50
+    summary: "Giới thiệu các kỹ thuật đếm cơ bản và nâng cao (quy nạp, đếm bằng hai cách, song ánh, nguyên lý chia kẹo Euler, hệ thức truy hồi tuyến tính) cùng 50 bài tập và đề IMC."
+    summary_en: "Basic and advanced counting techniques (induction, double counting, bijections, stars-and-bars, linear recurrences) alongside 50 exercises and IMC problems."
+  - slug: ch07-analysis-3
+    url: /tuyen-tap/imc-training/ch07-analysis-3/
+    chapter: 7
+    badge: "Chương 7"
+    badge_en: "Chapter 7"
+    title: "Giải tích III — Hàm liên tục, Khả vi & Tích phân"
+    title_en: "Analysis III — Continuity, Differentiation & Integrals"
+    pages: "55–64"
+    examples: 2
+    exercises: 22
+    imc_problems: 32
+    problems: 54
+    summary: "Hệ thống kiến thức về hàm liên tục, hàm khả vi, giới hạn và tích phân (giá trị trung gian, Weierstrass, Fubini, Darboux, Rolle, Taylor, l'Hôpital, FTC, hội tụ đều) cùng 54 bài tập và đề IMC."
+    summary_en: "Continuous and differentiable functions, limits, and integrals (IVT, Weierstrass, Fubini, Darboux, Rolle, Taylor, l'Hôpital, FTC, uniform and dominated convergence) with 54 exercises and IMC problems."
+  - slug: ch08-algebra-3
+    url: /tuyen-tap/imc-training/ch08-algebra-3/
+    chapter: 8
+    badge: "Chương 8"
+    badge_en: "Chapter 8"
+    title: "Đại số III — Cơ bản về Đa thức"
+    title_en: "Algebra III — Basics on Polynomials"
+    pages: "65–70"
+    examples: 2
+    exercises: 22
+    imc_problems: 26
+    problems: 48
+    summary: "Trình bày cơ bản về đa thức (phép chia có dư, định lý cơ bản của Đại số, bội nghiệm, hệ thức Viète và tính duy nhất từ giá trị) kèm 48 bài tập và đề IMC."
+    summary_en: "Polynomial basics (division with remainder, Fundamental Theorem of Algebra, multiplicity, Vieta's formulas, and uniqueness from values) with 48 exercises and IMC problems."
+  - slug: ch09-linear-algebra-2
+    url: /tuyen-tap/imc-training/ch09-linear-algebra-2/
+    chapter: 9
+    badge: "Chương 9"
+    badge_en: "Chapter 9"
+    title: "Đại số tuyến tính II — Đa thức, Trị riêng, Vết & Định thức"
+    title_en: "Linear Algebra II — Polynomials, Eigenvalues, Trace & Determinant"
+    pages: "71–76"
+    examples: 2
+    exercises: 11
+    imc_problems: 20
+    problems: 31
+    summary: "Đa thức đặc trưng và đa thức tối tiểu, định lý Cayley–Hamilton, trị riêng, vết, định thức và ma trận lũy linh cùng 31 bài tập và đề IMC."
+    summary_en: "Characteristic and minimal polynomials, Cayley–Hamilton theorem, eigenvalues, trace, determinant, and nilpotent matrices with 31 exercises and IMC problems."
+  - slug: ch10-analysis-4
+    url: /tuyen-tap/imc-training/ch10-analysis-4/
+    chapter: 10
+    badge: "Chương 10"
+    badge_en: "Chapter 10"
+    title: "Giải tích IV — Lượng giác, Phương trình hàm & Bất đẳng thức"
+    title_en: "Analysis IV — Goniometric Functions, Functional Equations & Inequalities"
+    pages: "77–86"
+    examples: 2
+    exercises: 27
+    imc_problems: 28
+    problems: 55
+    summary: "Hàm lượng giác và phép thế, phương trình hàm (Cauchy, vi – tích phân), và các bất đẳng thức hàm (đạo hàm, Jensen, Cauchy–Schwarz, Hölder) cùng 55 bài tập và đề IMC."
+    summary_en: "Goniometric functions and substitutions, functional equations (Cauchy, differential/integral), and functional inequalities (monotonicity, Jensen, Cauchy–Schwarz, Hölder) with 55 exercises and IMC problems."
+  - slug: ch11-algebra-4
+    url: /tuyen-tap/imc-training/ch11-algebra-4/
+    chapter: 11
+    badge: "Chương 11"
+    badge_en: "Chapter 11"
+    title: "Đại số IV — Các ý tưởng nâng cao về Đa thức"
+    title_en: "Algebra IV — Advanced Ideas on Polynomials"
+    pages: "87–90"
+    examples: 2
+    exercises: 20
+    imc_problems: 11
+    problems: 31
+    summary: "Đa thức nội suy Lagrange, đạo hàm đa thức và định lý Gauss–Lucas, cùng các tính chất chia hết của đa thức hệ số nguyên với 31 bài tập và đề IMC."
+    summary_en: "Lagrange interpolation, polynomial derivatives and the Gauss–Lucas theorem, and divisibility properties of integer polynomials with 31 exercises and IMC problems."
+  - slug: ch12-combinatorics-2
+    url: /tuyen-tap/imc-training/ch12-combinatorics-2/
+    chapter: 12
+    badge: "Chương 12"
+    badge_en: "Chapter 12"
+    title: "Tổ hợp II — Các kỹ thuật Tổ hợp"
+    title_en: "Combinatorics II — Combinatorial Techniques"
+    pages: "91–99"
+    examples: 3
+    exercises: 59
+    imc_problems: 17
+    problems: 76
+    summary: "Các kỹ thuật tổ hợp cốt lõi gồm nguyên lý Dirichlet, nguyên lý cực hạn, bất biến và phương pháp tô màu cùng 76 bài tập và đề IMC."
+    summary_en: "Core combinatorial techniques including the pigeonhole principle, extremal principle, invariants, and colouring arguments with 76 exercises and IMC problems."
