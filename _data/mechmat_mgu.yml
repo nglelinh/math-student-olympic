@@ -183,8 +183,8 @@ exams:
     title_en: "10th Student Algebra Olympiad at Mechmat MGU, 11 December 2015"
     title_ru: "Десятая студенческая олимпиада по алгебре на мехмате МГУ, 11 декабря 2015 года"
     problems: 8
-    summary: "8 bài: nhóm con S_n không điểm bất động trong S_(n+2), ma trận có hạng bằng số định thức con khác không, vết không đổi của mọi lũy thừa ma trận phức là số nguyên, hoán vị vừa là bình phương vừa là lập phương, tập điểm cắt mỗi đường thẳng afin trên trường hữu hạn, phần tử lũy đẳng giao hoán với mọi phần tử khả nghịch, trường nhỏ hữu hạn (polyushko) 25 phần tử, phần tử nguyên tố trong nhóm hữu hạn. Kèm lời giải."
-    summary_en: "8 problems: fixed-point-free S_n subgroup in S_(n+2), matrices whose rank equals their number of nonzero minors, constant trace of all powers of a complex matrix is an integer, permutations that are both squares and cubes, blocking sets on finite affine planes, idempotents commuting with all units, finite 25-element division-like rings (polyushko), prime elements in finite groups. With solutions."
+    summary: "8 bài: nhóm con không điểm bất động của S(n+2) đẳng cấu S(n), ma trận có hạng bằng số định thức con khác không, vết của các lũy thừa ma trận, hoán vị là bình phương và lập phương, tập con trong mặt phẳng afin hữu hạn, phần tử lũy đẳng giao hoán với phần tử khả nghịch, trường nhỏ hữu hạn (polyushko), phần tử nguyên tố trong nhóm. Tệp lời giải chính thức có lời giải đầy đủ cho bài 1 và bài 6."
+    summary_en: "8 problems: fixed-point-free subgroups of S(n+2) isomorphic to S(n), matrices whose rank equals their number of nonzero minors, traces of matrix powers, permutations that are squares and cubes, subsets in finite affine planes, idempotents commuting with units, finite fieldlets (polyushko), prime elements in groups. The official solutions file provides complete solutions for problems 1 and 6."
   - slug: algebra-2016
     url: /de-thi/mechmat-mgu/algebra-2016/
     series: algebra
@@ -195,8 +195,8 @@ exams:
     title_en: "11th Student Algebra Olympiad at Mechmat MGU, 7 December 2016"
     title_ru: "Одиннадцатая студенческая олимпиада по алгебре на мехмате МГУ, 7 декабря 2016 года"
     problems: 8
-    summary: "8 bài: ma trận thực hoàn toàn khả nghịch, hai tập con rời nhau của S_100, tính bất khả quy của đa thức bậc 100 hệ số nguyên lẻ trên Q, độ tuần hoàn của các nhóm cấp 1024, hạng và định thức ma trận đặc biệt, đồng nhất thức đại số, ma trận thực lũy đẳng và lũy linh hạng 2017 không giao hoán, nhóm cộng và nhóm nhân của trường vô hạn không thể hữu hạn sinh. Kèm lời giải."
-    summary_en: "8 problems: totally invertible real matrices, two disjoint subsets of S_100, irreducibility of degree-100 odd-integer polynomials over Q, cyclicity of all groups of order 1024, special matrix problem, algebraic identity, non-commuting idempotent and square-zero real matrices of rank 2017, additive and multiplicative groups of an infinite field cannot be finitely generated. With solutions."
+    summary: "8 bài: ma trận hoàn toàn khả nghịch, hai tập tích các phép chuyển vị trong S(100), tính bất khả quy của đa thức bậc 100 có hệ số lẻ, độ tuần hoàn của các nhóm cấp 1024, tính khả nghịch của ma trận sin cỡ 5x5, nhóm và vành có mọi cấu trúc con thực sự đẳng cấu, ma trận lũy đẳng và lũy linh giao hoán, tính hữu hạn sinh của nhóm cộng và nhân của trường vô hạn. Kèm lời giải chính thức của các bài 1, 2, 3, 4, 5 và 7."
+    summary_en: "8 problems: totally invertible matrices, two sets of products of transpositions in S(100), irreducibility of degree-100 polynomials with odd integer coefficients, cyclicity of groups of order 1024, invertibility of a 5x5 sine matrix, groups and rings with all proper substructures isomorphic, commuting idempotent and square-zero matrices, finite generation of the additive and multiplicative groups of an infinite field. With official solutions for problems 1, 2, 3, 4, 5, and 7."
   - slug: algebra-2017
     url: /de-thi/mechmat-mgu/algebra-2017/
     series: algebra
