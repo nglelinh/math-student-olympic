@@ -391,7 +391,7 @@ Do đó hai nghiệm còn lại là cặp số phức liên hợp (hoặc nghi�
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2006/' | relative_url }}">&larr; Liên trường KT 2006</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2008/' | relative_url }}">Liên trường KT 2008 &rarr;</a>
   </div>
 </nav>
 
