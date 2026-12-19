@@ -98,8 +98,39 @@ Tổng lũy kế đến hết Đợt 6: 10 đề (103 bài kèm lời giải) + 
 
 **Hoàn tất 100% tuyển tập E. A. Yanovich (SPbPU, 2009):** 10 đề có lời giải (103 bài), Phần 3 (37 công thức & định lý), Phần 4 (62 bài tự luyện & Olympic Internet 2009) — tổng cộng **165 bài toán + 37 công thức/định lý**, song ngữ Việt–Anh, 2 hình vector SVG.
 
+## Tuyển tập KFU Kazan — Đợt 8 (đã làm, hoàn tất 100%)
+
+| Năm | Số bài | Đường dẫn |
+|---|---|---|
+| KFU 1999 | 7 | `/tuyen-tap/kfu-grigoryeva/kfu-1999/` |
+| KFU 2001 | 7 | `/tuyen-tap/kfu-grigoryeva/kfu-2001/` |
+| KFU 2002 | 8 | `/tuyen-tap/kfu-grigoryeva/kfu-2002/` |
+| KFU 2003 | 8 | `/tuyen-tap/kfu-grigoryeva/kfu-2003/` |
+| KFU 2004 | 9 | `/tuyen-tap/kfu-grigoryeva/kfu-2004/` |
+| KFU 2005 | 7 | `/tuyen-tap/kfu-grigoryeva/kfu-2005/` |
+| KFU 2006 | 7 (đánh số 1–6, 8) | `/tuyen-tap/kfu-grigoryeva/kfu-2006/` |
+| KFU 2007 | 8 | `/tuyen-tap/kfu-grigoryeva/kfu-2007/` |
+| KFU 2008 | 9 | `/tuyen-tap/kfu-grigoryeva/kfu-2008/` |
+| KFU 2009 | 9 | `/tuyen-tap/kfu-grigoryeva/kfu-2009/` |
+| KFU 2010 | 10 | `/tuyen-tap/kfu-grigoryeva/kfu-2010/` |
+
+**Tổng tuyển tập KFU Kazan (Grigoryeva, 2011):** **11 đề, 89 bài toán kèm lời giải**, song ngữ Việt–Anh.
+
+Ghi chú đối chiếu & hiệu đính nổi bật:
+
+- **1999, bài 5:** OCR làm rơi dấu căn (`+ x` → `+ √x`); nghiệm đúng `f(x) = 1.6x² + 2.4x + √x`.
+- **2001, bài 2:** phần đáp số gốc ghi nhầm `0`; lời giải đầy đủ và định lý kẹp cho giới hạn đúng là **`1`**.
+- **2002, bài 7:** bổ sung đầy đủ trường hợp đặc biệt `b - a = 1`.
+- **2003, bài 1 & 8(a):** sửa lỗi in `a_{n-1}x^n` → `a_{n-1}x`; sửa lập luận ngược dấu bất đẳng thức trong lời giải 8(a).
+- **2004, bài 2(b):** bản PDF gốc làm rơi căn (`(1+i)/2` → `(1+i)/√2`). **Bài 9** thiếu cả gợi ý và lời giải gốc — đã bổ sung chứng minh bằng vết giao hoán tử.
+- **2006:** sách gốc bỏ qua số 7 (đánh số 1–6, 8); giữ nguyên số hiệu và ghi chú ánh xạ sang nhãn `06-7` trong lời giải. **Bài 6** đảo thuật ngữ sinh học (Rh dương thay vì Rh âm là tính trạng lặn) — đã ghi chú.
+- **2007, bài 6:** đề gốc thiếu dấu giá trị tuyệt đối trong chuẩn `||A|| = Σ|a_ij|`.
+- **2008, bài 8:** sửa hai lỗi dấu trong lời giải gốc (`DF = -a + y(c + a)` và `x + y - 2xy ≤ x + y`).
+- **2009, bài 3:** phần đáp số gốc ghi nhầm `2π`; lời giải đầy đủ và kiểm tra số cho kết quả đúng là **`π`**.
+- **2010, bài 6:** phần đáp số gốc hoán đổi `|b| ≥ |a|` và `|b| ≤ |a|`; **bài 9:** kiểm tra ảnh PDF trang 13 xác nhận `f(m/n) = m/n³` (OCR đọc nhầm `m³/n`).
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 8: Bắt đầu số hóa tuyển tập KFU Kazan (I. S. Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
+- Cả hai tuyển tập SPbPU (Yanovich, 2009) và KFU Kazan (Grigoryeva, 2011) đã hoàn tất 100%. Có thể tiếp tục với IMC hoặc *Сборник задач по высшей математике* (V. A. Sadovnichiy).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).

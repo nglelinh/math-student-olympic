@@ -1,0 +1,124 @@
+# Tuyển tập Olympic Toán sinh viên Lobachevsky — KFU Kazan (I. S. Grigoryeva, 2011)
+# Tất cả 11 năm đề thi (1999, 2001–2010) trong mục /tuyen-tap/kfu-grigoryeva/.
+chapters:
+  - slug: kfu-1999
+    url: /tuyen-tap/kfu-grigoryeva/kfu-1999/
+    year: 1999
+    badge: "KFU 1999"
+    badge_en: "KFU 1999"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 1999"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 1999"
+    title_ru: "Задачи, 1999 г."
+    problems: 7
+    summary: "7 bài: tổng bình phương hệ số nhị thức, dãy lũy thừa, ma trận A^n = E, elip–parabol đồng viên, phương trình tích phân, dựng trục từ y = x^3 và xác suất hình học. Kèm lời giải."
+    summary_en: "7 problems: sum of squared binomial coefficients, iterated power limit, matrices with A^n = E, ellipse–parabola concyclicity, integral equation, axis recovery from y = x^3, and geometric probability. With solutions."
+  - slug: kfu-2001
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2001/
+    year: 2001
+    badge: "KFU 2001"
+    badge_en: "KFU 2001"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2001"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2001"
+    title_ru: "Задачи, 2001 г."
+    problems: 7
+    summary: "7 bài: định thức tích ma trận chữ nhật, giới hạn định lý kẹp, tiếp tuyến đa thức bậc ba, bất đẳng thức vectơ, hợp phép đối xứng tâm, định lý Rolle và hình hộp nội tiếp mặt cầu. Kèm lời giải."
+    summary_en: "7 problems: determinant of rectangular matrix product, squeeze limit, cubic tangent, vector-sum inequality, composition of central reflections, Rolle's theorem, and white parallelepiped in a sphere. With solutions."
+  - slug: kfu-2002
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2002/
+    year: 2002
+    badge: "KFU 2002"
+    badge_en: "KFU 2002"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2002"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2002"
+    title_ru: "Задачи, 2002 г."
+    problems: 8
+    summary: "8 bài: xác suất hai hộp, khai triển trụ cắt xiên, phép toán giao hoán, tổng đạo hàm chẵn, hàm dưới cộng tính khả vi, đa thức bậc bốn, phương trình tích phân và tích phân khoảng cách tới đa giác lồi. Kèm lời giải."
+    summary_en: "8 problems: two-urn probability, oblique cylinder cut, involutive commutativity, even-derivative sum, differentiable subadditive functions, quartic inflection lunes, constant-kernel integral equation, and polygon distance integral. With solutions."
+  - slug: kfu-2003
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2003/
+    year: 2003
+    badge: "KFU 2003"
+    badge_en: "KFU 2003"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2003"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2003"
+    title_ru: "Задачи, 2003 г."
+    problems: 8
+    summary: "8 bài: định lý Viète, vết nghiệm AX + XA = 0, tổng hạng A ± E, giới hạn dãy truy hồi, phủ mặt phẳng bằng parabol/hypebol, lưới nghiêng, chuỗi lũy thừa 2003 và khoảng cách Hausdorff có hướng. Kèm lời giải."
+    summary_en: "8 problems: Vieta's formulas, trace of AX + XA = 0, rank sum of A ± E, linear recurrence limit, covering the plane, sheared lattice triangle area, divergent 2003rd-power series, and directed Hausdorff distance. With solutions."
+  - slug: kfu-2004
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2004/
+    year: 2004
+    badge: "KFU 2004"
+    badge_en: "KFU 2004"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2004"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2004"
+    title_ru: "Задачи, 2004 г."
+    problems: 9
+    summary: "9 bài: hệ phương trình đại số, định thức tuần hoàn phức, bất đẳng thức tích, quỹ tích trung điểm dưới phép quay, giới hạn tích phân Poisson, Cauchy–Schwarz cho tích phân, xác suất chọn đề thi, giới hạn chứa e·n! và vết giao hoán tử ma trận. Kèm lời giải."
+    summary_en: "9 problems: algebraic system, complex circulant determinant, product inequality, midpoint locus under rotation, Poisson-kernel integral limit, Cauchy–Schwarz for integrals, exam-ticket probability, limit with e·n!, and trace of a matrix commutator. With solutions."
+  - slug: kfu-2005
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2005/
+    year: 2005
+    badge: "KFU 2005"
+    badge_en: "KFU 2005"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2005"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2005"
+    title_ru: "Задачи, 2005 г."
+    problems: 7
+    summary: "7 bài: hình học tứ diện, ma trận lũy đẳng giao hoán, đồng nhất thức tích phân suy rộng qua PTVP, dây cung nằm ngang, phương trình tích phân lượng giác, thể tích hình cầu n chiều và tập giá trị của đa thức. Kèm lời giải."
+    summary_en: "7 problems: tetrahedron geometry, commuting idempotent matrices, improper integral identity via ODEs, horizontal chord via IVT, trigonometric integral equation, volume of an inscribed n-ball, and polynomial ranges. With solutions."
+  - slug: kfu-2006
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2006/
+    year: 2006
+    badge: "KFU 2006"
+    badge_en: "KFU 2006"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2006"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2006"
+    title_ru: "Задачи, 2006 г."
+    problems: 7
+    summary: "7 bài (đánh số 1–6, 8 trong sách gốc): định thức cấp 3, tứ giác phẳng lồi trong không gian, tổng lập phương trên tứ diện, phép nhân ma trận Boolean, tích phân đối xứng, xác suất di truyền Rh và định thức Gram của giao các hình tròn. Kèm lời giải."
+    summary_en: "7 problems (numbered 1–6, 8 in source): 3×3 determinant expansion, coplanar convex quadrilateral in space, sum of cubes on a tetrahedron, Boolean matrix multiplication, symmetric definite integral, Rh-factor genetics probability, and Gram determinant of disk intersection areas. With solutions."
+  - slug: kfu-2007
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2007/
+    year: 2007
+    badge: "KFU 2007"
+    badge_en: "KFU 2007"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2007"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2007"
+    title_ru: "Задачи, 2007 г."
+    problems: 8
+    summary: "8 bài: tiếp tuyến vuông góc của parabol, số nghiệm dương của đa thức thưa, đồ thị x^y = y^x, xác suất bao hàm – loại trừ, trò chơi định thức cấp 3, chuẩn ma trận dưới nhân tính, giới hạn lặp hàm cos và đường tròn chuẩn của elip. Kèm lời giải."
+    summary_en: "8 problems: perpendicular tangents to a parabola, positive roots of a sparse polynomial, graphing x^y = y^x, inclusion–exclusion probability, 3×3 determinant game, submultiplicative matrix norm, iterated cosine limit, and director circle of an ellipse. With solutions."
+  - slug: kfu-2008
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2008/
+    year: 2008
+    badge: "KFU 2008"
+    badge_en: "KFU 2008"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2008"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2008"
+    title_ru: "Задачи, 2008 г."
+    problems: 9
+    summary: "9 bài: quy nạp chia hết mod 12, đối xứng tích phân, ma trận lũy linh cấp 2, dãy bị chặn không Cauchy, xác suất kiến trên tứ diện đều, giới hạn số e, trò chơi định thức, bất đẳng thức diện tích tam giác và bài toán tuổi. Kèm lời giải."
+    summary_en: "9 problems: mod-12 induction, integral symmetry, nilpotent 2×2 matrices, bounded non-Cauchy sequence, ants on a tetrahedron, limit with e, determinant game, triangle area inequality, and a number-theoretic age puzzle. With solutions."
+  - slug: kfu-2009
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2009/
+    year: 2009
+    badge: "KFU 2009"
+    badge_en: "KFU 2009"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2009"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2009"
+    title_ru: "Задачи, 2009 г."
+    problems: 9
+    summary: "9 bài: phương trình hàm tuyến tính, hình học trên mặt cầu đơn vị, tích phân x/(1+sin x), chuỗi phức Euler, tích phân bội ba đối xứng, ma trận chuẩn 3×3, kỳ vọng quà tặng, dãy tỷ số tổng không đổi và song ánh bảo toàn khoảng cách 1. Kèm lời giải."
+    summary_en: "9 problems: linear functional equation, unit-sphere geometry, integral of x/(1+sin x), Euler complex series, symmetric triple integral, normal 3×3 matrices, gift-box expectation, constant-ratio sequences, and unit-distance-preserving bijections. With solutions."
+  - slug: kfu-2010
+    url: /tuyen-tap/kfu-grigoryeva/kfu-2010/
+    year: 2010
+    badge: "KFU 2010"
+    badge_en: "KFU 2010"
+    title: "Olympic Toán sinh viên Lobachevsky (KFU) năm 2010"
+    title_en: "KFU Lobachevsky Student Mathematics Olympiad 2010"
+    title_ru: "Задачи, 2010 г."
+    problems: 10
+    summary: "10 bài: môđun số phức, quỹ tích trọng tâm, hình học vectơ, tổ hợp giao tập hợp, tích phân bất định, tính bảo giác của sin z, xác suất con quay What? Where? When?, bài toán thả bi thủy tinh, tính khả vi và tập hợp vô hạn. Kèm lời giải."
+    summary_en: "10 problems: complex modulus, centroid locus, vector geometry, intersecting set families, indefinite integral, conformality of sin z, What? Where? When? spinner probability, glass-ball (egg drop) problem, differentiability, and infinite set theory. With solutions."

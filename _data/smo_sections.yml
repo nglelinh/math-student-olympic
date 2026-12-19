@@ -80,8 +80,9 @@ sections:
         title_en: "Kazan Student Mathematics Olympiads — KFU (I. S. Grigoryeva, 2011)"
         source: "Đại học Tổng hợp Liên bang Kazan (KFU)"
         source_en: "Kazan Federal University (KFU)"
-        status: "Chưa số hóa"
-        status_en: "Not yet digitized"
+        status: "Hoàn tất 100% (11 đề: 1999, 2001–2010, 89 bài kèm lời giải)"
+        status_en: "100% complete (11 exams: 1999, 2001–2010, 89 solved problems)"
+        url: /tuyen-tap/kfu-grigoryeva/
         note: "Tuyển tập 11 năm đề thi Olympic Toán sinh viên Lobachevsky tại Kazan (1999, 2001–2010) kèm đáp số, gợi ý và lời giải."
         note_en: "Collection of 11 years of the Lobachevsky Student Mathematics Olympiads in Kazan (1999, 2001–2010) with answers, hints and solutions."
       - title: "Tài liệu ôn luyện IMC"
