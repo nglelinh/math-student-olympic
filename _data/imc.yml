@@ -154,3 +154,223 @@ exams:
     problems: 4
     summary: "4 bài (bài 5–8): tìm các hàm dương khả vi liên tục hai lần thỏa mãn f″f ≥ 2(f′)², các số nguyên tố p sao cho a³ − 3a + 1 chia hết cho p với đúng một a, hai nhóm con chỉ số n có giao chỉ số n(n − 1) thì liên hợp, giới hạn của (1/log log n) Σ (−1)ᵏ C(n, k) log k. Kèm lời giải."
     summary_en: "4 problems (Problems 5–8): finding the positive twice continuously differentiable functions with f″f ≥ 2(f′)², the primes p for which a³ − 3a + 1 is divisible by p for exactly one a, two subgroups of index n whose intersection has index n(n − 1) are conjugate, the limit of (1/log log n) Σ (−1)ᵏ C(n, k) log k. With solutions."
+  - slug: imc-2019-ngay-1
+    url: /de-thi/imc/imc-2019-ngay-1/
+    year: 2019
+    day: 1
+    badge: "IMC 2019 · Ngày 1 · 30/7/2019"
+    badge_en: "IMC 2019 · Day 1 · 30 July 2019"
+    title: "IMC 2019, ngày thi thứ nhất (30/7/2019)"
+    title_en: "IMC 2019, Day 1 (30 July 2019)"
+    problems: 5
+    summary: "5 bài: tích vô hạn rút gọn (n³ + 3n)²/(n⁶ − 64), các năm YEAR rất tốt trong thế kỷ 21 có hệ tuyến tính không duy nhất nghiệm, bất đẳng thức tích phân cho 2f′(x) + xf″(x) ≥ 1, tính nguyên của dãy truy hồi qua hàm sinh, sự tồn tại ma trận nguyên với A⁴ + 4A²B² + 16B⁴ = 2019I. Kèm lời giải."
+    summary_en: "5 problems: telescoping infinite product of (n³ + 3n)²/(n⁶ − 64), very good YEARs in the 21st century whose linear system has at least two solutions, integral inequality from 2f′(x) + xf″(x) ≥ 1, integrality of a recursive sequence via generating functions, non-existence of integer matrices with A⁴ + 4A²B² + 16B⁴ = 2019I. With solutions."
+  - slug: imc-2019-ngay-2
+    url: /de-thi/imc/imc-2019-ngay-2/
+    year: 2019
+    day: 2
+    badge: "IMC 2019 · Ngày 2 · 31/7/2019"
+    badge_en: "IMC 2019 · Day 2 · 31 July 2019"
+    title: "IMC 2019, ngày thi thứ hai (31/7/2019)"
+    title_en: "IMC 2019, Day 2 (31 July 2019)"
+    problems: 5
+    summary: "5 bài (bài 6–10): tồn tại c ∈ (0, 1) sao cho f(c) = g′(c), sự hội tụ của chuỗi (aₙ/n)ⁿ trên tập hợp số, chặn số tập con có tổng bằng 2019 khi có ít nhất 1.8ⁿ tổng phân biệt, ma trận thực khả nghịch thỏa mãn AB − BA = B²A, so sánh xác suất bao lồi của 2019 điểm ngẫu nhiên là tam giác hay tứ giác. Kèm lời giải."
+    summary_en: "5 problems (Problems 6–10): existence of c ∈ (0, 1) with f(c) = g′(c), convergence of the series (aₙ/n)ⁿ over composite numbers, bounding subsets summing to 2019 when at least 1.8ⁿ distinct sums occur, invertible real matrices satisfying AB − BA = B²A, comparing probabilities that the convex hull of 2019 random points in a disc is a triangle or quadrilateral. With solutions."
+  - slug: imc-2018-ngay-1
+    url: /de-thi/imc/imc-2018-ngay-1/
+    year: 2018
+    day: 1
+    badge: "IMC 2018 · Ngày 1 · 24/7/2018"
+    badge_en: "IMC 2018 · Day 1 · 24 July 2018"
+    title: "IMC 2018, ngày thi thứ nhất (24/7/2018)"
+    title_en: "IMC 2018, Day 1 (24 July 2018)"
+    problems: 5
+    summary: "5 bài: điều kiện tương đương để chuỗi √(aₙ/bₙ) hội tụ, không tồn tại trường có nhóm nhân đẳng cấu với nhóm cộng, ma trận 4 × 4 phụ thuộc tham số a là bình phương của ma trận hữu tỉ, phương trình hàm f(b) − f(a) = (b − a)f′(√(ab)), bất đẳng thức cho tổng độ dài k cạnh liên tiếp của đa giác lồi pq cạnh đều góc. Kèm lời giải."
+    summary_en: "5 problems: equivalent condition for convergence of Σ √(aₙ/bₙ), non-existence of a field with isomorphic additive and multiplicative groups, rational a making a 4 × 4 matrix a square of a rational matrix, functional equation f(b) − f(a) = (b − a)f′(√(ab)), lower bound on k consecutive sides of an equiangular pq-gon with distinct integer sides. With solutions."
+  - slug: imc-2018-ngay-2
+    url: /de-thi/imc/imc-2018-ngay-2/
+    year: 2018
+    day: 2
+    badge: "IMC 2018 · Ngày 2 · 25/7/2018"
+    badge_en: "IMC 2018 · Day 2 · 25 July 2018"
+    title: "IMC 2018, ngày thi thứ hai (25/7/2018)"
+    title_en: "IMC 2018, Day 2 (25 July 2018)"
+    problems: 5
+    summary: "5 bài (bài 6–10): số chiều nhỏ nhất của không gian chứa k vectơ khác không trực giao khi |i − j| > 1, sự hội tụ của Σ |aₙ₊₁ − aₙ| với aₙ₊₁³ = aₙ² − 8, số đường đi của con ếch trong miền nguyên ba chiều từ (0, 0, 0) đến (n, n, n), cặp đa thức phức monic sao cho P | Q² + 1 và Q | P² + 1, giới hạn tổng (−1)ᵃ⁺ᵇ/(a² + b²) trên các điểm nguyên trong hình tròn. Kèm lời giải."
+    summary_en: "5 problems (Problems 6–10): smallest dimension for k nonzero vectors with vᵢ ⟂ vⱼ for |i − j| > 1, convergence of Σ |aₙ₊₁ − aₙ| for aₙ₊₁³ = aₙ² − 8, counting frog paths in a 3D lattice domain from (0, 0, 0) to (n, n, n), monic complex polynomials with P | Q² + 1 and Q | P² + 1, limit of Σ (−1)ᵃ⁺ᵇ/(a² + b²) over lattice points in a disc. With solutions."
+  - slug: imc-2017-ngay-1
+    url: /de-thi/imc/imc-2017-ngay-1/
+    year: 2017
+    day: 1
+    badge: "IMC 2017 · Ngày 1 · 2/8/2017"
+    badge_en: "IMC 2017 · Day 1 · 2 August 2017"
+    title: "IMC 2017, ngày thi thứ nhất (2/8/2017)"
+    title_en: "IMC 2017, Day 1 (2 August 2017)"
+    problems: 5
+    summary: "5 bài: giá trị riêng của ma trận thực thỏa mãn A² = Aᵀ, bất đẳng thức (f′(x))² < 2Lf(x) khi f′ là hàm L-Lipschitz, dãy lặp phép lấy tích các ước và tính chính phương, chọn nhóm S có ít nhất n/2017 người có đúng 2 bạn trong S từ đồ thị 1000-đều, số nghiệm chung tối đa của f(z) và zⁿ − 1. Kèm lời giải."
+    summary_en: "5 problems: eigenvalues of a real matrix satisfying A² = Aᵀ, inequality (f′(x))² < 2Lf(x) for positive functions with L-Lipschitz derivative, iterating the product-of-divisors function and matching square positions, selecting a subset S in a 1000-regular graph with at least n/2017 vertices of degree 2 in S, maximum common roots of f(z) and zⁿ − 1. With solutions."
+  - slug: imc-2017-ngay-2
+    url: /de-thi/imc/imc-2017-ngay-2/
+    year: 2017
+    day: 2
+    badge: "IMC 2017 · Ngày 2 · 3/8/2017"
+    badge_en: "IMC 2017 · Day 2 · 3 August 2017"
+    title: "IMC 2017, ngày thi thứ hai (3/8/2017)"
+    title_en: "IMC 2017, Day 2 (3 August 2017)"
+    problems: 5
+    summary: "5 bài (bài 6–10): giới hạn tích phân ∫₀¹ f(nx) dx khi lim f(x) = L, chỉ hữu hạn n để qₙ(x) = (x + 1)ⁿp(x) + xⁿp(x + 1) chỉ có nghiệm thực, giá trị riêng và bội của dãy ma trận khối Aₙ, giới hạn của dãy hàm thỏa mãn f′ₙ₊₁ = fₙfₙ₊₁ và fₙ₊₁(0) = 1, tổng chu vi các tam giác vị tự tỉ số âm lấp gần kín tam giác đều K. Kèm lời giải."
+    summary_en: "5 problems (Problems 6–10): limit of ∫₀¹ f(nx) dx when lim f(x) = L, only finitely many n such that qₙ(x) = (x + 1)ⁿp(x) + xⁿp(x + 1) has all real roots, eigenvalues and multiplicities of a recursively defined block matrix sequence Aₙ, pointwise limit of functions satisfying f′ₙ₊₁ = fₙfₙ₊₁ with fₙ₊₁(0) = 1, unbounded total perimeter of negatively homothetic triangles nearly filling an equilateral triangle. With solutions."
+  - slug: imc-2016-ngay-1
+    url: /de-thi/imc/imc-2016-ngay-1/
+    year: 2016
+    day: 1
+    badge: "IMC 2016 · Ngày 1 · 27/7/2016"
+    badge_en: "IMC 2016 · Day 1 · 27 July 2016"
+    title: "IMC 2016, ngày thi thứ nhất (27/7/2016)"
+    title_en: "IMC 2016, Day 1 (27 July 2016)"
+    problems: 5
+    summary: "5 bài: hàm khả vi có vô hạn không điểm không trùng với điểm dừng, dãy ma trận ưa thích của Ivan, bất đẳng thức phân thức với hai dãy số thực, họ tập hợp đóng với phép hợp, số hoán vị có số nghịch thế chia hết cho n+1. Kèm lời giải."
+    summary_en: "5 problems: a differentiable function with infinitely many zeros and no critical zeros, Ivan's preferred sequences of matrices, a fractional inequality for two real sequences, a union-closed family of finite sets, permutations with inversion number divisible by n+1. With solutions."
+  - slug: imc-2016-ngay-2
+    url: /de-thi/imc/imc-2016-ngay-2/
+    year: 2016
+    day: 2
+    badge: "IMC 2016 · Ngày 2 · 28/7/2016"
+    badge_en: "IMC 2016 · Day 2 · 28 July 2016"
+    title: "IMC 2016, ngày thi thứ hai (28/7/2016)"
+    title_en: "IMC 2016, Day 2 (28 July 2016)"
+    problems: 5
+    summary: "5 bài: bất đẳng thức chuỗi kép với Σ xₙ/(2n − 1) = 1, giá trị nhỏ nhất của ∫₀¹ f với f(x) + f(y) ≥ |x − y|, hàm đối hợp trên Zₙ suy ra n ≡ 2 (mod 4), tính lõm logarit của số điểm nguyên trong hình cầu L¹ chiều k, bất đẳng thức chuẩn toán tử ‖Aⁿ‖ ≤ (n/ln 2)‖A‖ⁿ⁻¹. Kèm lời giải."
+    summary_en: "5 problems: double series inequality given Σ xₙ/(2n − 1) = 1, minimum of ∫₀¹ f subject to f(x) + f(y) ≥ |x − y|, involution on Zₙ implying n ≡ 2 (mod 4), log-concavity of lattice points in the k-dimensional L¹ ball, operator norm bound ‖Aⁿ‖ ≤ (n/ln 2)‖A‖ⁿ⁻¹. With solutions."
+  - slug: imc-2015-ngay-1
+    url: /de-thi/imc/imc-2015-ngay-1/
+    year: 2015
+    day: 1
+    badge: "IMC 2015 · Ngày 1 · 29/7/2015"
+    badge_en: "IMC 2015 · Day 1 · 29 July 2015"
+    title: "IMC 2015, ngày thi thứ nhất (29/7/2015)"
+    title_en: "IMC 2015, Day 1 (29 July 2015)"
+    problems: 5
+    summary: "5 bài: ma trận thỏa mãn A⁻¹ + B⁻¹ = (A+B)⁻¹, tổng hàm đảo bit nhị phân, chuỗi nghịch đảo dãy truy hồi, phương trình với arctan(k), số góc tù trong đơn hình n chiều. Kèm lời giải."
+    summary_en: "5 problems: matrices satisfying A⁻¹ + B⁻¹ = (A+B)⁻¹, sum of binary bit-flip values, reciprocal series of a recurrence, an arctan integer relation, obtuse angles in an n-simplex. With solutions."
+  - slug: imc-2015-ngay-2
+    url: /de-thi/imc/imc-2015-ngay-2/
+    year: 2015
+    day: 2
+    badge: "IMC 2015 · Ngày 2 · 30/7/2015"
+    badge_en: "IMC 2015 · Day 2 · 30 July 2015"
+    title: "IMC 2015, ngày thi thứ hai (30/7/2015)"
+    title_en: "IMC 2015, Day 2 (30 July 2015)"
+    problems: 5
+    summary: "5 bài (bài 6–10): bất đẳng thức chuỗi với căn bậc hai, giới hạn tích phân của A^(1/x), tổng trọng số các từ độ dài 26, số chiều lớn nhất của không gian ma trận t-normal, cận dưới cho cực đại đa thức hệ số nguyên trên [0,1]. Kèm lời giải."
+    summary_en: "5 problems (Problems 6–10): a telescoping series inequality, the limit of an integral of A^(1/x), sum of weights of 26-letter words, maximum dimension of a space of t-normal matrices, lower bound for the sup norm of integer polynomials on [0,1]. With solutions."
+  - slug: imc-2014-ngay-1
+    url: /de-thi/imc/imc-2014-ngay-1/
+    year: 2014
+    day: 1
+    badge: "IMC 2014 · Ngày 1 · 31/7/2014"
+    badge_en: "IMC 2014 · Day 1 · 31 July 2014"
+    title: "IMC 2014, ngày thi thứ nhất (31/7/2014)"
+    title_en: "IMC 2014, Day 1 (31 July 2014)"
+    problems: 5
+    summary: "5 bài: ma trận đối xứng 2×2 duy nhất theo vết và định thức, giới hạn tổng dãy lặp 1, 1, 2, 1, 2, 3,..., đa thức luôn có n nghiệm thực với mọi lựa chọn dấu, số mũ nguyên tố nhỏ nhất của số hoàn hảo > 6, số tự giao điểm của đường gấp khúc góc 60°. Kèm lời giải."
+    summary_en: "5 problems: unique real symmetric 2×2 matrix with given trace and determinant, limit of partial sums of 1, 1, 2, 1, 2, 3,..., polynomials with n distinct real roots for all sign choices, evenness of the smallest prime exponent in a perfect number > 6, self-intersections of a closed 60° broken line. With solutions."
+  - slug: imc-2014-ngay-2
+    url: /de-thi/imc/imc-2014-ngay-2/
+    year: 2014
+    day: 2
+    badge: "IMC 2014 · Ngày 2 · 1/8/2014"
+    badge_en: "IMC 2014 · Day 2 · 1 August 2014"
+    title: "IMC 2014, ngày thi thứ hai (1/8/2014)"
+    title_en: "IMC 2014, Day 2 (1 August 2014)"
+    problems: 5
+    summary: "5 bài: chữ số thập phân thứ n của dãy số nguyên dương, bất đẳng thức giữa phần tử đường chéo và giá trị riêng của ma trận đối xứng, cận trên đạo hàm cấp n của sin(x)/x, tập con k-tổng quát tối tiểu trong không gian n chiều, đồng nhất thức cho số hoán vị mất thứ tự có ràng buộc. Kèm lời giải."
+    summary_en: "5 problems: n-th decimal digits of a sequence, diagonal vs eigenvalue elementary symmetric inequality for symmetric matrices, bound on the n-th derivative of sin(x)/x, minimal k-generic subsets in Euclidean n-space, a derangement identity. With solutions."
+  - slug: imc-2013-ngay-1
+    url: /de-thi/imc/imc-2013-ngay-1/
+    year: 2013
+    day: 1
+    badge: "IMC 2013 · Ngày 1 · 8/8/2013"
+    badge_en: "IMC 2013 · Day 1 · 8 August 2013"
+    title: "IMC 2013, ngày thi thứ nhất (8/8/2013)"
+    title_en: "IMC 2013, Day 1 (8 August 2013)"
+    problems: 5
+    summary: "5 bài: giá trị riêng thực của tích AB với A, B đối xứng có mọi giá trị riêng > 1, định lý Rolle cho f″(ξ) = f(ξ)(1 + 2tan²ξ), số chuyến đi tối thiểu để mọi cặp trong 2n học sinh đi chung ít nhất một lần, bất đẳng thức đối xứng theo tổng lũy thừa bậc 1, 2, 3, dãy số phức mà chuỗi Σ aₙᵖ hội tụ khi và chỉ khi p hợp số hoặc 1. Kèm lời giải."
+    summary_en: "5 problems: real eigenvalues of AB for symmetric A, B with all eigenvalues > 1, Rolle's theorem for f″(ξ) = f(ξ)(1 + 2tan²ξ), minimum trips so every pair among 2n students travels together, a symmetric inequality in power sums of degrees 1, 2, 3, a complex sequence where Σ aₙᵖ converges iff p is not prime. With solutions."
+  - slug: imc-2013-ngay-2
+    url: /de-thi/imc/imc-2013-ngay-2/
+    year: 2013
+    day: 2
+    badge: "IMC 2013 · Ngày 2 · 9/8/2013"
+    badge_en: "IMC 2013 · Day 2 · 9 August 2013"
+    title: "IMC 2013, ngày thi thứ hai (9/8/2013)"
+    title_en: "IMC 2013, Day 2 (9 August 2013)"
+    problems: 5
+    summary: "5 bài: bất đẳng thức số phức |z + 1| > 2 suy ra |z³ + 1| > 1, tổng dấu (−1)^(⌊k/p⌋ + ⌊k/q⌋) với gcd(p, q) = 1, tồn tại vectơ đơn vị u với |u · vᵢ| ≤ 1/√d, tập vô hạn số nguyên dương mà mọi tổng hai phần tử đều không có ước chính phương, tính lẻ của số cách tô màu vòng cổ 2013 hạt. Kèm lời giải."
+    summary_en: "5 problems: |z + 1| > 2 implies |z³ + 1| > 1, the alternating sum of (−1)^(⌊k/p⌋ + ⌊k/q⌋) for coprime p, q, existence of a unit vector u with |u · vᵢ| ≤ 1/√d, an infinite set of positive integers with all pairwise sums square-free, oddness of the number of good colorings of a 2013-bead necklace. With solutions."
+  - slug: imc-2012-ngay-1
+    url: /de-thi/imc/imc-2012-ngay-1/
+    year: 2012
+    day: 1
+    badge: "IMC 2012 · Ngày 1 · 28/7/2012"
+    badge_en: "IMC 2012 · Day 1 · 28 July 2012"
+    title: "IMC 2012, ngày thi thứ nhất (28/7/2012)"
+    title_en: "IMC 2012, Day 1 (28 July 2012)"
+    problems: 5
+    summary: "5 bài: hiệu số phân hoạch p(n) − p(n − 1), hạng nhỏ nhất của ma trận đường chéo 0 và ngoài đường chéo dương, trò chơi chọn phần tử sinh nhóm đối xứng Sₙ, bất đẳng thức vi phân f′(t) > f(f(t)) suy ra f(f(f(t))) ≤ 0 với t ≥ 0, tính bất khả quy của đa thức X^(2ⁿ)(X + a)^(2ⁿ) + 1 trên Q[X]. Kèm lời giải."
+    summary_en: "5 problems: the partition difference p(n) − p(n − 1), minimum rank of a matrix with zeros on the diagonal and positive entries off it, a game of selecting generators of Sₙ, the differential inequality f′(t) > f(f(t)) implies f(f(f(t))) ≤ 0 for t ≥ 0, irreducibility of X^(2ⁿ)(X + a)^(2ⁿ) + 1 over Q[X]. With solutions."
+  - slug: imc-2012-ngay-2
+    url: /de-thi/imc/imc-2012-ngay-2/
+    year: 2012
+    day: 2
+    badge: "IMC 2012 · Ngày 2 · 29/7/2012"
+    badge_en: "IMC 2012 · Day 2 · 29 July 2012"
+    title: "IMC 2012, ngày thi thứ hai (29/7/2012)"
+    title_en: "IMC 2012, Day 2 (29 July 2012)"
+    problems: 5
+    summary: "5 bài: trò chơi gán hệ số đa thức để chia hết cho x − 2012 hoặc x² + 1, tổng chuỗi Σ aₖ₊₁/aₖ cho một dãy truy hồi, hữu hạn các số nguyên dương n thỏa mãn n! + 1 chia hết (2012n)!, tìm a để hệ xᵢ(1 − xᵢ₊₁) = a có nghiệm thực vòng, bất đẳng thức Plünnecke |kA| ≤ cᵏ|A|. Kèm lời giải."
+    summary_en: "5 problems: a coefficient-choosing game for divisibility by x − 2012 or x² + 1, sum of Σ aₖ₊₁/aₖ for a recursive sequence, finiteness of positive integers n with n! + 1 dividing (2012n)!, finding a for cyclic real solutions of xᵢ(1 − xᵢ₊₁) = a, Plünnecke's inequality |kA| ≤ cᵏ|A|. With solutions."
+  - slug: imc-2011-ngay-1
+    url: /de-thi/imc/imc-2011-ngay-1/
+    year: 2011
+    day: 1
+    badge: "IMC 2011 · Ngày 1 · 30/7/2011"
+    badge_en: "IMC 2011 · Day 1 · 30 July 2011"
+    title: "IMC 2011, ngày thi thứ nhất (30/7/2011)"
+    title_en: "IMC 2011, Day 1 (30 July 2011)"
+    problems: 5
+    summary: "5 bài: tính chất điểm bóng râm của hàm số liên tục, không tồn tại ma trận thực 3 × 3 có tr(A) = 0 và A² + Aᵗ = I, số thú vị sao cho xⁿ − 1 chia hết cho xᵖ − x + 1 trên Fₚ, tính không giảm của hàm bao hàm – loại trừ trên [0, 1], chọn 2n trong 4n − 1 vectơ của F₂^(2n−1) có tổng bằng 0. Kèm lời giải."
+    summary_en: "5 problems: shadow points of a continuous function, nonexistence of a real 3 × 3 matrix with tr(A) = 0 and A² + Aᵗ = I, interesting numbers where xᵖ − x + 1 divides xⁿ − 1 over Fₚ, monotonicity of an inclusion-exclusion polynomial on [0, 1], choosing 2n of 4n − 1 vectors in F₂^(2n−1) summing to 0. With solutions."
+  - slug: imc-2011-ngay-2
+    url: /de-thi/imc/imc-2011-ngay-2/
+    year: 2011
+    day: 2
+    badge: "IMC 2011 · Ngày 2 · 31/7/2011"
+    badge_en: "IMC 2011 · Day 2 · 31 July 2011"
+    title: "IMC 2011, ngày thi thứ hai (31/7/2011)"
+    title_en: "IMC 2011, Day 2 (31 July 2011)"
+    problems: 5
+    summary: "5 bài: giới hạn của dãy xₙ₊₁ = (aₙ₊₁ + xₙ)/(1 + aₙ₊₁xₙ) với 1/2 < aₙ < 1, ghép bộ ba kết hôn trong đồ thị ba phần (k = n/2 và k ≥ 3n/4), tính tổng Σ ln(1 + 1/n)ln(1 + 1/(2n))ln(1 + 1/(2n + 1)), đa thức bậc n có (f(k) − f(m))/(k − m) nguyên trên {0, …, n}, tính tuần hoàn của phép đối xứng đỉnh đa giác lồi. Kèm lời giải."
+    summary_en: "5 problems: limit of xₙ₊₁ = (aₙ₊₁ + xₙ)/(1 + aₙ₊₁xₙ) with 1/2 < aₙ < 1, married triples in a tripartite graph (k = n/2 and k ≥ 3n/4), evaluating Σ ln(1 + 1/n)ln(1 + 1/(2n))ln(1 + 1/(2n + 1)), degree-n polynomials with integer divided differences on {0, …, n}, periodicity of vertex-reflection operations on convex polygons. With solutions."
+  - slug: imc-2010-ngay-1
+    url: /de-thi/imc/imc-2010-ngay-1/
+    year: 2010
+    day: 1
+    badge: "IMC 2010 · Ngày 1 · 26/7/2010"
+    badge_en: "IMC 2010 · Day 1 · 26 July 2010"
+    title: "IMC 2010, ngày thi thứ nhất (26/7/2010)"
+    title_en: "IMC 2010, Day 1 (26 July 2010)"
+    problems: 5
+    summary: "5 bài: bất đẳng thức tích phân cho (x² + 1)e^(−x²), tính tổng chuỗi Σ 1/((4k + 1)(4k + 2)(4k + 3)(4k + 4)), giới hạn (x₁⋯xₙ)/xₙ₊₁ của dãy xₙ₊₁ = xₙ² − 2, biểu diễn hầu hết số nguyên dạng axⁿ + byⁿ suy ra n = 1, bất đẳng thức 1 + 2abc ≥ a² + b² + c² suy ra 1 + 2(abc)ⁿ ≥ a^(2n) + b^(2n) + c^(2n). Kèm lời giải."
+    summary_en: "5 problems: an integral inequality for (x² + 1)e^(−x²), sum of Σ 1/((4k + 1)(4k + 2)(4k + 3)(4k + 4)), limit of (x₁⋯xₙ)/xₙ₊₁ for xₙ₊₁ = xₙ² − 2, representing almost all integers as axⁿ + byⁿ forces n = 1, 1 + 2abc ≥ a² + b² + c² implies 1 + 2(abc)ⁿ ≥ a^(2n) + b^(2n) + c^(2n). With solutions."
+  - slug: imc-2010-ngay-2
+    url: /de-thi/imc/imc-2010-ngay-2/
+    year: 2010
+    day: 2
+    badge: "IMC 2010 · Ngày 2 · 27/7/2010"
+    badge_en: "IMC 2010 · Day 2 · 27 July 2010"
+    title: "IMC 2010, ngày thi thứ hai (27/7/2010)"
+    title_en: "IMC 2010, Day 2 (27 July 2010)"
+    problems: 5
+    summary: "5 bài: hội tụ của hai dãy truy hồi xₙ₊₁ = xₙcos xₙ và yₙ₊₁ = yₙsin yₙ, bất đẳng thức tích với dãy tăng cách nhau ít nhất 1, nhóm con của Sₙ mà mọi phần tử khác đơn vị đều có đúng một điểm bất động, mỗi cột của Aⁿ có phần tử 0 với ma trận đối xứng A trên F₂ đường chéo 0, hàm triệt tiêu trên (a, b) có tổng dịch chuyển theo số nguyên tố bằng 0. Kèm lời giải."
+    summary_en: "5 problems: convergence of xₙ₊₁ = xₙcos xₙ and yₙ₊₁ = yₙsin yₙ, a product inequality for a sequence with gaps ≥ 1, subgroups of Sₙ whose non-identity elements each fix a unique point, zero entries in columns of Aⁿ for a symmetric zero-diagonal matrix over F₂, a function vanishing on (a, b) with zero prime-shift sums. With solutions."
