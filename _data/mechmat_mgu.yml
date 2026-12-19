@@ -88,6 +88,115 @@ exams:
     problems: 8
     summary: "8 bài: cấp chẵn và cấp lẻ của hoán vị, đếm hệ phương trình tuyến tính trên trường năm phần tử, ánh xạ tuyến tính giữ nguyên định thức, ma trận khả nghịch trên thực tế, đa thức thuần nhất là tổng các lũy thừa của dạng tuyến tính, trường đóng đại số trên thực tế, điểm bất động trong tác động bắc cầu, nhóm có đúng bốn nhóm con Sylow. Kèm lời giải."
     summary_en: "8 problems: even and odd orders of permutations, counting linear systems over the field of five elements, a linear mapping preserving the determinant, practically invertible matrices, a homogeneous polynomial as a sum of powers of linear forms, practically algebraically closed fields, fixed points in a transitive action, groups with exactly four Sylow subgroups. With solutions."
+  - slug: algebra-2007
+    url: /de-thi/mechmat-mgu/algebra-2007/
+    series: algebra
+    year: 2007
+    badge: "Đại số · Lần thứ II · 26/11/2007"
+    badge_en: "Algebra · 2nd · 26 November 2007"
+    title: "Olympic Đại số sinh viên lần thứ II, Mechmat MGU, 26/11/2007"
+    title_en: "2nd Student Algebra Olympiad, Mechmat MGU, 26 November 2007"
+    title_ru: "Вторая студенческая олимпиада по алгебре, мехмат МГУ, 26 ноября 2007 года"
+    problems: 8
+    summary: "8 bài: ma trận lũy đẳng qua hạng và vết, tổng lũy thừa bậc 100 của mọi ma trận 17x17 trên trường 17 phần tử, điểm kiểm tra và định thức ma trận 10x10, tính hữu hạn sinh của đại số con đa thức, độ phức tạp của từ nhị phân và từ Fibonacci, vành tá, nhóm có lũy thừa bậc m và n giao hoán, tác động nhóm với điểm bất động duy nhất. Kèm lời giải."
+    summary_en: "8 problems: idempotent matrices via rank and trace, sum of 100th powers of all 17x17 matrices over the field of 17 elements, test grades and a 10x10 determinant, finite generation of polynomial subalgebras, complexity of binary words and the Fibonacci word, dozenal rings, groups with commuting m-th and n-th powers, group actions with a unique fixed point per non-identity element. With solutions."
+  - slug: algebra-2008
+    url: /de-thi/mechmat-mgu/algebra-2008/
+    series: algebra
+    year: 2008
+    badge: "Đại số · Lần thứ III · 14/11/2008"
+    badge_en: "Algebra · 3rd · 14 November 2008"
+    title: "Olympic Đại số sinh viên lần thứ III, Mechmat MGU, 14/11/2008"
+    title_en: "3rd Student Algebra Olympiad, Mechmat MGU, 14 November 2008"
+    title_ru: "Третья студенческая олимпиада по алгебре, мехмат МГУ, 14 ноября 2008 года"
+    problems: 8
+    summary: "8 bài: tử số tổng nghịch đảo chia hết cho 1201, bài toán gián bò trên các mặt hình hộp chữ nhật, số chiều không gian ma trận ma phương, bất đẳng thức hạng ma trận ngẫu nhiên trên trường 101 phần tử, thương iđêan và đa thức nhiều biến, nhóm giao hoán cân bằng cấp không quá 2008, nhóm có đúng 2, 3, 4 nhóm con không chuẩn tắc, phương trình ma trận thực với chuyển vị. Kèm lời giải."
+    summary_en: "8 problems: numerator of the harmonic sum divisible by 1201, cockroaches crawling on faces of a parallelepiped, dimension of the space of magic matrices, matrix rank inequality over the field of 101 elements, polynomial syzygies and ideal quotients, balanced finite abelian groups of order at most 2008, groups with exactly 2, 3, or 4 non-normal subgroups, a real matrix equation with transpose. With solutions."
+  - slug: algebra-2009
+    url: /de-thi/mechmat-mgu/algebra-2009/
+    series: algebra
+    year: 2009
+    badge: "Đại số · Lần thứ IV · 2/12/2009"
+    badge_en: "Algebra · 4th · 2 December 2009"
+    title: "Olympic Đại số sinh viên lần thứ IV, Mechmat MGU, 2/12/2009"
+    title_en: "4th Student Algebra Olympiad, Mechmat MGU, 2 December 2009"
+    title_ru: "Четвертая студенческая олимпиада по алгебре, мехмат МГУ, 2 декабря 2009 года"
+    problems: 8
+    summary: "8 bài: hạng của ma trận 23x53 tạo thành dòng chữ МЫ ♥ АЛГЕБРУ, hạng của ma trận mong manh 2009x2009, số hạng khác không của nhị thức bậc 2009 môđun 2, gộp hệ phương trình đa thức trên trường không đóng đại số, vành kỳ diệu hữu hạn, gián trong ký túc xá 100 phòng, phần tử càu nhàu trong nhóm, định lý Cantor-Bernstein cho nhóm giao hoán. Kèm lời giải."
+    summary_en: "8 problems: rank of the 23x53 matrix spelling МЫ ♥ АЛГЕБРУ, ranks of tender 2009x2009 matrices, nonzero terms of the 2009th binomial power mod 2, combining polynomial systems over non-algebraically closed fields, finite magical rings, cockroaches in a 100-room dormitory, gloomy elements of a group, Cantor-Bernstein property for abelian groups. With solutions."
+  - slug: algebra-2010
+    url: /de-thi/mechmat-mgu/algebra-2010/
+    series: algebra
+    year: 2010
+    badge: "Đại số · Lần thứ V · 3/12/2010"
+    badge_en: "Algebra · 5th · 3 December 2010"
+    title: "Olympic Đại số sinh viên lần thứ V, Mechmat MGU, 3/12/2010"
+    title_en: "5th Student Algebra Olympiad, Mechmat MGU, 3 December 2010"
+    title_ru: "Пятая студенческая олимпиада по алгебре, мехмат МГУ, 3 декабря 2010 года"
+    problems: 8
+    summary: "8 bài: lực lượng nhỏ nhất của tâm hóa tử của phép thế, tự đẳng cấu bảo toàn môđun của vành con của trường số phức, số dư của hệ số nhị thức bậc hai, chỉ số nhóm con đa thức hệ số nguyên trong đa thức nhận giá trị nguyên, bảng 2010x2010 trên trường ba phần tử, dạng song tuyến tính có đa thức đặc trưng bất biến, phần tử bền vững của nhóm hữu hạn, phản định lý Wedderburn cho phản thể hữu hạn. Kèm lời giải."
+    summary_en: "8 problems: minimum size of the centralizer of a permutation, modulus-preserving automorphisms of subrings of the complex numbers, remainders of binomial coefficients, index of integer polynomials in integer-valued polynomials, a 2010x2010 table over the field of three elements, bilinear forms with invariant characteristic polynomial, resilient elements of a finite group, anti-Wedderburn theorem for finite anti-division rings. With solutions."
+  - slug: algebra-2011
+    url: /de-thi/mechmat-mgu/algebra-2011/
+    series: algebra
+    year: 2011
+    badge: "Đại số · Lần thứ VI · 2/12/2011"
+    badge_en: "Algebra · 6th · 2 December 2011"
+    title: "Olympic Đại số sinh viên lần thứ VI, Mechmat MGU, 2/12/2011"
+    title_en: "6th Student Algebra Olympiad, Mechmat MGU, 2 December 2011"
+    title_ru: "Шестая студенческая олимпиада по алгебре, мехмат МГУ, 2 декабря 2011 года"
+    problems: 8
+    summary: "8 bài: nhân phần tử ma trận thực với số dương để suy biến, biến đổi ma trận 2011x2011 thành đối của nó bằng phép cộng hàng, trò chơi điền số lên bàn cờ vua để đạt hạng r, đa thức biến căn đơn vị thành căn đơn vị, nhóm giải được có nhóm con giao hoán tử là thừa số trực tiếp, tổng trực tiếp các mở rộng hữu hạn sinh bởi một phần tử, nhóm đơn và nhóm con chỉ số nguyên tố, độ dài tích ma trận 3x3 và 2x2. Kèm lời giải."
+    summary_en: "8 problems: scaling real matrix entries by positive numbers to make it singular, transforming a 2011x2011 matrix into its negative via row additions, filling white chessboard squares to achieve rank r, polynomials mapping roots of unity to roots of unity, solvable groups with direct-factor commutator subgroup, single-generator direct sums of finite extensions, simple groups with subgroups of prime index, product lengths of 3x3 and 2x2 matrices. With solutions."
+  - slug: algebra-2012
+    url: /de-thi/mechmat-mgu/algebra-2012/
+    series: algebra
+    year: 2012
+    badge: "Đại số · Lần thứ VII · 6/12/2012"
+    badge_en: "Algebra · 7th · 6 December 2012"
+    title: "Olympic Đại số sinh viên lần thứ VII, Mechmat MGU, 6/12/2012"
+    title_en: "7th Student Algebra Olympiad, Mechmat MGU, 6 December 2012"
+    title_ru: "Седьмая студенческая олимпиада по алгебре, мехмат МГУ, 6 декабря 2012 года"
+    problems: 8
+    summary: "8 bài: phân tích ma trận suy biến thành tích có thể hoán vị thành không, số người tối đa một phao thi đi qua sau 100 lượt đổi, tính chẵn của tổng các chỉ số nhóm con tuần hoàn, lũy thừa bậc |G| của tập con là nhóm con, đẳng thức lũy thừa đa thức trên vành lớp thặng dư, số chiều không gian ma trận lũy linh 3x3, ma trận cấp hữu hạn trên vành Boole, tự đẳng cấu biến hơn ba phần tư phần tử thành nghịch đảo. Kèm lời giải."
+    summary_en: "8 problems: factoring a singular matrix into a product that vanishes in another order, maximum hands a cheat sheet visits in 100 swaps, parity of a sum of cyclic subgroup indices, the |G|-th power of a nonempty subset is a subgroup, polynomial power identities over residue rings, dimensions of spaces of nilpotent 3x3 matrices, finite-order matrices over Boolean rings, automorphisms inverting more than three-quarters of a group. With solutions."
+  - slug: algebra-2014
+    url: /de-thi/mechmat-mgu/algebra-2014/
+    series: algebra
+    year: 2014
+    solutions: false
+    badge: "Đại số · Lần thứ VIII · 20/2/2014"
+    badge_en: "Algebra · 8th · 20 February 2014"
+    title: "Olympic Đại số sinh viên lần thứ VIII, Mechmat MGU, 20/2/2014"
+    title_en: "8th Student Algebra Olympiad, Mechmat MGU, 20 February 2014"
+    title_ru: "Восьмая студенческая олимпиада по алгебре, мехмат МГУ, 20 февраля 2014 года"
+    problems: 8
+    summary: "8 bài: tính bất khả quy của đa thức đối xứng cơ bản trên C, hai phép toán nhóm kết hợp chung, tập con không bất biến dưới mọi toán tử tuyến tính khác đơn vị, phân tích ma trận thành tổng các ma trận đặc biệt, biểu thức chữ cái trên mẩu giấy, nhóm có giao hoán tử cấp 2, vành con thực sự chỉ số hữu hạn của trường vô hạn, nhúng nhóm hữu hạn vào GL_2014(F). Chỉ có đề."
+    summary_en: "8 problems: irreducibility of elementary symmetric polynomials over C, two jointly associative group operations, subsets invariant under no non-identity linear operator, expressing matrices as sums of special matrices, expressions on paper slips, finite groups with commutator subgroup of order 2, proper finite-index subrings of infinite fields, embedding finite groups into GL_2014(F). Problems only."
+  - slug: algebra-2015
+    url: /de-thi/mechmat-mgu/algebra-2015/
+    series: algebra
+    year: 2015
+    badge: "Đại số · Lần thứ X · 11/12/2015"
+    badge_en: "Algebra · 10th · 11 December 2015"
+    title: "Olympic Đại số sinh viên lần thứ X trên Mechmat MGU, 11/12/2015"
+    title_en: "10th Student Algebra Olympiad at Mechmat MGU, 11 December 2015"
+    title_ru: "Десятая студенческая олимпиада по алгебре на мехмате МГУ, 11 декабря 2015 года"
+    problems: 8
+    summary: "8 bài: nhóm con S_n không điểm bất động trong S_(n+2), ma trận có hạng bằng số định thức con khác không, vết không đổi của mọi lũy thừa ma trận phức là số nguyên, hoán vị vừa là bình phương vừa là lập phương, tập điểm cắt mỗi đường thẳng afin trên trường hữu hạn, phần tử lũy đẳng giao hoán với mọi phần tử khả nghịch, trường nhỏ hữu hạn (polyushko) 25 phần tử, phần tử nguyên tố trong nhóm hữu hạn. Kèm lời giải."
+    summary_en: "8 problems: fixed-point-free S_n subgroup in S_(n+2), matrices whose rank equals their number of nonzero minors, constant trace of all powers of a complex matrix is an integer, permutations that are both squares and cubes, blocking sets on finite affine planes, idempotents commuting with all units, finite 25-element division-like rings (polyushko), prime elements in finite groups. With solutions."
+  - slug: algebra-2016
+    url: /de-thi/mechmat-mgu/algebra-2016/
+    series: algebra
+    year: 2016
+    badge: "Đại số · Lần thứ XI · 7/12/2016"
+    badge_en: "Algebra · 11th · 7 December 2016"
+    title: "Olympic Đại số sinh viên lần thứ XI trên Mechmat MGU, 7/12/2016"
+    title_en: "11th Student Algebra Olympiad at Mechmat MGU, 7 December 2016"
+    title_ru: "Одиннадцатая студенческая олимпиада по алгебре на мехмате МГУ, 7 декабря 2016 года"
+    problems: 8
+    summary: "8 bài: ma trận thực hoàn toàn khả nghịch, hai tập con rời nhau của S_100, tính bất khả quy của đa thức bậc 100 hệ số nguyên lẻ trên Q, độ tuần hoàn của các nhóm cấp 1024, hạng và định thức ma trận đặc biệt, đồng nhất thức đại số, ma trận thực lũy đẳng và lũy linh hạng 2017 không giao hoán, nhóm cộng và nhóm nhân của trường vô hạn không thể hữu hạn sinh. Kèm lời giải."
+    summary_en: "8 problems: totally invertible real matrices, two disjoint subsets of S_100, irreducibility of degree-100 odd-integer polynomials over Q, cyclicity of all groups of order 1024, special matrix problem, algebraic identity, non-commuting idempotent and square-zero real matrices of rank 2017, additive and multiplicative groups of an infinite field cannot be finitely generated. With solutions."
   - slug: algebra-2017
     url: /de-thi/mechmat-mgu/algebra-2017/
     series: algebra
