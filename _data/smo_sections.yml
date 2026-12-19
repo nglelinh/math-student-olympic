@@ -56,10 +56,11 @@ sections:
         title_en: "Vietnam National Student Mathematics Olympiad"
         source: "Ban tổ chức kỳ thi"
         source_en: "Competition organisers"
-        status: "Chưa số hóa"
-        status_en: "Not yet digitized"
-        note: "Mục dành sẵn để số hóa cùng các nguồn trên."
-        note_en: "Reserved for digitization alongside the sources above."
+        status: "Đã số hóa 2 đề (đợt OSV VN 1)"
+        status_en: "2 exams digitized (batch OSV VN 1)"
+        url: /de-thi/olympic-sinh-vien-viet-nam/
+        note: "Đề thi chính thức bậc đại học (Đại số, Giải tích, Bảng A và B) kèm hướng dẫn giải, lấy từ các cuốn kỷ yếu của kỳ thi."
+        note_en: "Official university-level exams (Algebra and Analysis, Divisions A and B) with solutions, from the competition proceedings."
   - slug: tuyen-tap
     label: "Tuyển tập"
     title: "Sách tuyển tập bài toán"

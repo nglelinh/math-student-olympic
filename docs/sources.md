@@ -13,7 +13,7 @@ Danh sách nguồn theo ghi chú ngày 18/12/2026. Không đưa thư mục docs 
 - **Viện Vật lý và Công nghệ Moscow (MIPT / Физтех)**: <https://hedclub.com/vi/university/325>. Mạnh về Giải tích và Đại số tuyến tính.
 - **Đại học Tổng hợp Saint Petersburg (SPbSU)**: các kỳ thi Olympic sinh viên truyền thống, độ khó tương đương IMC.
 - **Olympic Toán Sinh viên Quốc tế (IMC)**: <https://mmf.bsu.by/ru/olimpiady/mezhdunarodnaya-studencheskaya-olimpiada-po-matematike-imc/>. Tài liệu ôn luyện IMC của các đội tuyển sinh viên Nga (MGU, MIPT, HSE), tiếng Nga và tiếng Anh.
-- **Olympic Toán Sinh viên toàn quốc (Việt Nam)**: mục dành sẵn trong cấu trúc.
+- **Olympic Toán Sinh viên toàn quốc (Việt Nam)**: kỷ yếu các kỳ thi lần thứ 29 (2023), 2022, 2019, 2018, 2017, 2016, 2015, 2014 (thư mục Drive do chủ kho cung cấp). Đã số hóa Đại số Bảng A và B năm 2023 tại /de-thi/olympic-sinh-vien-viet-nam/. Xem docs/osv-vn-catalog.md.
 
 ## 3. Sách tuyển tập (Сборники задач)
 

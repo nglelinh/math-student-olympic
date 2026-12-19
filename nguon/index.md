@@ -18,7 +18,7 @@ Danh sách các nguồn dự kiến số hóa cho trang Olympic Toán Sinh viên
 - **Viện Vật lý và Công nghệ Moscow (MIPT).** Đề thi Olympic Toán sinh viên của viện.
 - **Đại học Tổng hợp Saint Petersburg (SPbSU).** Các kỳ thi Olympic sinh viên truyền thống.
 - **Olympic Toán Sinh viên Quốc tế (IMC).** Đề thi và tài liệu ôn luyện.
-- **Olympic Toán Sinh viên toàn quốc (Việt Nam).** Mục dành sẵn để số hóa cùng các nguồn trên.
+- **Olympic Toán Sinh viên toàn quốc (Việt Nam).** Đề thi chính thức bậc đại học và hướng dẫn giải, lấy từ các cuốn kỷ yếu của kỳ thi.
 
 ## Sách tuyển tập
 

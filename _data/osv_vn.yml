@@ -1,0 +1,22 @@
+# Đề thi Olympic Toán sinh viên Việt Nam đã số hóa trong mục /de-thi/olympic-sinh-vien-viet-nam/. Thứ tự ở đây là thứ tự hiển thị.
+exams:
+  - slug: osv-2023-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2023-dai-so-bang-a/
+    year: 2023
+    badge: "Kỳ thi lần thứ 29 · 2023 · Huế"
+    badge_en: "29th competition · 2023 · Huế"
+    title: "OSV 2023, Đại số Bảng A"
+    title_en: "OSV 2023, Algebra Division A"
+    problems: 5
+    summary: "5 bài: ảnh và hạt nhân của hợp 870 lần phép lấy đạo hàm cấp hai trên không gian đa thức, mô hình hai nhà máy điện và nước, các căn bậc ba của bốn nghiệm phức của một đa thức bậc 4, ma trận sin A, đếm các ma trận 0-1 khả nghịch có nghịch đảo cũng là ma trận 0-1. Kèm hướng dẫn giải."
+    summary_en: "5 problems: image and kernel of the 870-fold composition of the second derivative on a space of polynomials, a model of a power plant and a water plant, cubes of the four complex roots of a degree-4 polynomial, the matrix sin A, counting invertible 0-1 matrices whose inverse is also a 0-1 matrix. With solutions."
+  - slug: osv-2023-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2023-dai-so-bang-b/
+    year: 2023
+    badge: "Kỳ thi lần thứ 29 · 2023 · Huế"
+    badge_en: "29th competition · 2023 · Huế"
+    title: "OSV 2023, Đại số Bảng B"
+    title_en: "OSV 2023, Algebra Division B"
+    problems: 5
+    summary: "5 bài: định thức và hạng của một ma trận cấp 3 phụ thuộc tham số, hạt nhân và ảnh của một ánh xạ tuyến tính từ R^4 vào R^3, đa thức nhận các lập phương của bốn nghiệm làm nghiệm, chéo hóa và ma trận mũ e^A, song ánh giữa các ma trận 0-1 khả nghịch và các hoán vị. Kèm hướng dẫn giải."
+    summary_en: "5 problems: determinant and rank of a 3 by 3 matrix depending on a parameter, kernel and image of a linear map from R^4 to R^3, a polynomial whose roots are the cubes of four given roots, diagonalization and the matrix exponential e^A, a bijection between invertible 0-1 matrices and permutations. With solutions."
