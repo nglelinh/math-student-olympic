@@ -266,7 +266,7 @@ which also holds trivially for $$x = 0$$. Transitivity then yields the equivalen
     <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-2007/' | relative_url }}">&larr; SPbPU 2007</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/' | relative_url }}">Back to SPbPU Index &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/en/tuyen-tap/spbpu-yanovich/spbpu-tech-2004/' | relative_url }}">SPb Tech 2004 &rarr;</a>
   </div>
 </nav>
 

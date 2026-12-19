@@ -7,4 +7,4 @@ lang: vi
 permalink: /tuyen-tap/
 ---
 
-Mục này đang được số hóa theo từng đợt. Đợt 1–2 đã hoàn tất Phần 1 gồm 5 đề (2004–2008, 43 bài kèm lời giải) từ tuyển tập *Задачи студенческих математических олимпиад* của E. A. Yanovich (SPbPU, 2009). Các đề còn lại và tuyển tập KFU sẽ được bổ sung tiếp ở các đợt sau.
+Mục này đang được số hóa theo từng đợt. Đợt 1–3 đã số hóa 7 đề (67 bài kèm lời giải): toàn bộ Phần 1 (SPbPU 2004–2008, 43 bài) và 2 đề đầu Phần 2 (liên trường kỹ thuật Saint Petersburg 2004–2005, 24 bài) từ tuyển tập *Задачи студенческих математических олимпиад* của E. A. Yanovich (SPbPU, 2009). Các đề còn lại và tuyển tập KFU sẽ được bổ sung tiếp ở các đợt sau.

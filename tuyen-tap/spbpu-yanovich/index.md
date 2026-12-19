@@ -26,4 +26,4 @@ Cuốn *Задачи студенческих математических ол�
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Phần 1 (2004–2008) đã hoàn tất; Phần 2 (liên trường kỹ thuật Saint Petersburg 2004–2008) và Phần 3–4 sẽ được bổ sung ở các đợt tiếp theo.
+Mỗi trang đề cần đăng nhập. Đã số hóa 7 đề (67 bài kèm lời giải): hoàn tất Phần 1 (2004–2008, 43 bài) và 2 đề đầu Phần 2 (liên trường kỹ thuật Saint Petersburg 2004–2005, 24 bài). Các đề còn lại của Phần 2 (2006–2008) và Phần 3–4 sẽ được bổ sung ở các đợt tiếp theo.
