@@ -336,7 +336,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2007/' | relative_url }}">&larr; Liên trường KT 2007</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-formulas/' | relative_url }}">Phần 3 · Công thức &amp; định lý &rarr;</a>
   </div>
 </nav>
 

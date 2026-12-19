@@ -19,11 +19,11 @@ Cuốn *Задачи студенческих математических ол�
     <div class="thtt-issue-card-body">
       <span class="thtt-issue-badge">{{ a.badge }}</span>
       <h3 class="thtt-issue-card-title">{{ a.title }}</h3>
-      <p class="thtt-issue-card-meta">{{ a.problems }} bài, kèm lời giải</p>
+      <p class="thtt-issue-card-meta">{% if a.problems > 0 %}{{ a.problems }} bài, kèm lời giải{% else %}Cẩm nang công thức &amp; định lý{% endif %}</p>
       <p style="font-size:0.9rem;color:#555;margin-top:6px;">{{ a.summary }}</p>
     </div>
   </a>
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Đã hoàn tất 100% Phần 1 và Phần 2 gồm 10 đề (103 bài kèm lời giải, 2 hình SVG): SPbPU 2004–2008 (43 bài) và liên trường kỹ thuật Saint Petersburg 2004–2008 (60 bài). Phần 3–4 và tuyển tập KFU Kazan sẽ được bổ sung ở các đợt tiếp theo.
+Mỗi trang đề cần đăng nhập. Đã hoàn tất 100% Phần 1 và Phần 2 gồm 10 đề (103 bài kèm lời giải, 2 hình SVG): SPbPU 2004–2008 (43 bài) và liên trường kỹ thuật Saint Petersburg 2004–2008 (60 bài). Phần 3 (cẩm nang 37 công thức và định lý) đã hoàn tất. Phần 4 (bài tập tự luyện) và tuyển tập KFU Kazan sẽ được bổ sung tiếp.

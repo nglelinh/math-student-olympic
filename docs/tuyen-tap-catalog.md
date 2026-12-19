@@ -82,8 +82,16 @@ Ghi chú đối chiếu:
 
 - Ở **Liên trường KT 2008, bài 12**: bản PDF gốc ghi công thức chuẩn Frobenius `||A||² = Σ|a_ij|²` nhưng lại khẳng định `||A|| = ||B|| = ||A+B|| = 1` (điều này chỉ đúng với chuẩn toán tử/phổ khi ma trận khác không). Bản số hóa chứng minh trực tiếp bằng `X*QX = ||QX||² ∈ [0, 1]` nên chặt chẽ cho mọi hạng ma trận, kể cả `A = 0` hoặc `B = 0`.
 
+## Đợt 6 (đã làm)
+
+| Phần | Nội dung | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| Phần 3 (tr. 72–84) | 37 công thức & định lý (Giới hạn, Bất đẳng thức, Chuỗi, Khác) | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-formulas/` |
+
+Tổng lũy kế đến hết Đợt 6: 10 đề (103 bài kèm lời giải) + Phần 3 (cẩm nang 37 công thức & định lý), song ngữ Việt–Anh, 2 hình vector SVG.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 6: Phần 3–4 sách Yanovich hoặc chuyển sang tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
+- Đợt 7: Phần 4 sách Yanovich (22 bài tự luyện + Olympic Internet toàn Nga 2009) hoặc chuyển sang tuyển tập KFU Kazan (Grigoryeva, 2011).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).
