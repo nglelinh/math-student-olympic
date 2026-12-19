@@ -1,0 +1,134 @@
+# Đề thi Olympic Toán sinh viên MIPT (МФТИ) đã số hóa trong mục /de-thi/mipt/.
+exams:
+  - slug: mipt-2026-12
+    url: /de-thi/mipt/mipt-2026-12/
+    year: 2026
+    month: 12
+    badge: "MIPT · 13/12/2026"
+    badge_en: "MIPT · 13 Dec 2026"
+    title: "Olympic Toán Sinh viên MIPT 12/2026 (13/12/2026)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2026 (13 December 2026)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 13 декабря 2026 года"
+    problems: 4
+    summary: "4 bài: ma trận có tích hoán vị bằng dấu hoán vị, hàm có đồ thị không đo được theo Jordan, trị riêng dương của ma trận khoảng cách trên mặt cầu và hội tụ của toán tử đối xứng co ngặt trên không gian Hilbert. Kèm lời giải."
+    summary_en: "4 problems: matrices whose permutation products equal permutation signs, functions with Jordan-nonmeasurable graphs, positive eigenvalues of spherical distance matrices, and convergence of strictly contracting symmetric operators on Hilbert spaces. With solutions."
+  - slug: mipt-2026-05
+    url: /de-thi/mipt/mipt-2026-05/
+    year: 2026
+    month: 5
+    badge: "MIPT · 17/05/2026"
+    badge_en: "MIPT · 17 May 2026"
+    title: "Olympic Toán Sinh viên MIPT 05/2026 (17/5/2026)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2026 (17 May 2026)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 17 мая 2026 года"
+    problems: 4
+    summary: "4 bài: mêtric bất biến tịnh tiến liên tục trên đường thẳng thực, phân tích cực và tổng bình phương đường chéo, ellipsoid tách đỉnh và tâm mặt của đơn hình đều, và tính dương của biến đổi Fourier. Kèm lời giải."
+    summary_en: "4 problems: continuous translation-invariant metrics on the real line, polar decomposition diagonal bounds, ellipsoids separating vertices from face-center projections of a regular simplex, and positivity of a Fourier transform. With solutions."
+  - slug: mipt-2025-12
+    url: /de-thi/mipt/mipt-2025-12/
+    year: 2025
+    month: 12
+    badge: "MIPT · 21/12/2025"
+    badge_en: "MIPT · 21 Dec 2025"
+    title: "Olympic Toán Sinh viên MIPT 12/2025 (21/12/2025)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2025 (21 December 2025)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 21 декабря 2025 года"
+    problems: 4
+    summary: "4 bài: bất đẳng thức giải tích qua đạo hàm cấp bốn, phương trình vi phân hàm cho hàm khả vi vô hạn, nhân tái tạo qua ma trận Gram và chặn dưới số hình chữ nhật bằng hạng tenxơ. Kèm lời giải."
+    summary_en: "4 problems: analytic inequality via the fourth derivative, functional differential equation for smooth functions, Gram matrix obstruction for kernel representations, and tensor-rank lower bound for axis-aligned rectangle dissections. With solutions."
+  - slug: mipt-2025-05
+    url: /de-thi/mipt/mipt-2025-05/
+    year: 2025
+    month: 5
+    badge: "MIPT · 11/05/2025"
+    badge_en: "MIPT · 11 May 2025"
+    title: "Olympic Toán Sinh viên MIPT 05/2025 (11/5/2025)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2025 (11 May 2025)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 11 мая 2025 года"
+    problems: 4
+    summary: "4 bài: giới hạn của hàm khả vi qua quy tắc L'Hôpital, tính khả nghịch và trội đường chéo của ma trận ngược, tích phân Riemann của hiệu hàm tuần hoàn, và chia hình tròn thành các mảnh lồi cùng chu vi. Kèm lời giải."
+    summary_en: "4 problems: limits via L'Hôpital's rule, invertibility and column dominance of the inverse of M-type matrices, Riemann integral of periodic differences, and dissecting a disk into equal-perimeter convex pieces. With solutions."
+  - slug: mipt-2024-12
+    url: /de-thi/mipt/mipt-2024-12/
+    year: 2024
+    month: 12
+    badge: "MIPT · 08/12/2024"
+    badge_en: "MIPT · 8 Dec 2024"
+    title: "Olympic Toán Sinh viên MIPT 12/2024 (8/12/2024)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2024 (8 December 2024)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 08 декабря 2024 года"
+    problems: 4
+    summary: "4 bài: nhóm nhân hữu hạn sinh của trường là cyclic, đồng nhất thức vết ma trận 2×2, hàm liên tục có thương sai phân tiến tới +∞, tổng bán trục chính của ellipsoid trong đơn hình. Kèm lời giải."
+    summary_en: "4 problems: finitely generated multiplicative group of a field is cyclic, 2×2 matrix trace identity, continuous function with infinite difference quotients, sum of semi-axes of an ellipsoid inside a simplex. With solutions."
+  - slug: mipt-2024-05
+    url: /de-thi/mipt/mipt-2024-05/
+    year: 2024
+    month: 5
+    badge: "MIPT · 19/05/2024"
+    badge_en: "MIPT · 19 May 2024"
+    title: "Olympic Toán Sinh viên MIPT 05/2024 (19/5/2024)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2024 (19 May 2024)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 19 мая 2024 года"
+    problems: 4
+    summary: "4 bài: tích phân e^x cos y trên hình tròn đơn vị, bất biến của x^T(I − S)⁻¹x với ma trận trực giao S, hàm liên tục không khả vi nhận giá trị hữu tỉ tại điểm hữu tỉ, bộ số dương có tỉ số hữu tỉ. Kèm lời giải."
+    summary_en: "4 problems: integral of e^x cos y over the unit disk, invariance of x^T(I − S)⁻¹x for orthogonal S, continuous nowhere differentiable function rational at rationals, positive numbers with a rational ratio. With solutions."
+  - slug: mipt-2023-05
+    url: /de-thi/mipt/mipt-2023-05/
+    year: 2023
+    month: 5
+    badge: "MIPT · 21/05/2023"
+    badge_en: "MIPT · 21 May 2023"
+    title: "Olympic Toán Sinh viên MIPT 05/2023 (21/5/2023)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2023 (21 May 2023)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 21 мая 2023 года"
+    problems: 4
+    summary: "4 bài: thể tích hình hộp (n − 1)-chiều nguyên, bất đẳng thức vết cho ma trận thực đối xứng, phủ mặt cầu bằng đoạn trắc địa, tổng của hai không gian con đóng trong không gian Hilbert. Kèm lời giải."
+    summary_en: "4 problems: volume of an integer (n − 1)-parallelepiped, trace inequality for real symmetric matrices, covering the sphere by geodesic segments, sum of two closed subspaces in a Hilbert space. With solutions."
+  - slug: mipt-2022-12
+    url: /de-thi/mipt/mipt-2022-12/
+    year: 2022
+    month: 12
+    badge: "MIPT · 11/12/2022"
+    badge_en: "MIPT · 11 Dec 2022"
+    title: "Olympic Toán Sinh viên MIPT 12/2022 (11/12/2022)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2022 (11 December 2022)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 11 декабря 2022 года"
+    problems: 4
+    summary: "4 bài: hàm bị chặn có đồ thị đóng thì liên tục, bậc nhỏ nhất của phương trình đa thức cho n-giác đều, số cách biểu diễn 1 theo lũy thừa tỉ lệ vàng, định lý Helly cho hình cầu đơn vị tránh gốc. Kèm lời giải."
+    summary_en: "4 problems: bounded function with closed graph is continuous, minimal degree polynomial equation for a regular n-gon, representations of 1 by powers of the golden ratio, Helly-type theorem for unit balls avoiding the origin. With solutions."
+  - slug: mipt-2022-05
+    url: /de-thi/mipt/mipt-2022-05/
+    year: 2022
+    month: 5
+    badge: "MIPT · 15/05/2022"
+    badge_en: "MIPT · 15 May 2022"
+    title: "Olympic Toán Sinh viên MIPT 05/2022 (15/5/2022)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2022 (15 May 2022)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 15 мая 2022 года"
+    problems: 4
+    summary: "4 bài: giới hạn đều của dãy hàm liên tục đều, đường kính thiết diện lập phương, phép biến đổi trực giao hoán đổi hai không gian con cùng chiều và trung bình Cesàro của toán tử dịch trong không gian l². Kèm lời giải."
+    summary_en: "4 problems: uniform limits of uniformly continuous functions, diameter of cube sections, orthogonal involution swapping equal-dimensional subspaces, and Cesàro averages of shift operators in l². With solutions."
+  - slug: mipt-2021-12
+    url: /de-thi/mipt/mipt-2021-12/
+    year: 2021
+    month: 12
+    badge: "MIPT · 12/12/2021"
+    badge_en: "MIPT · 12 Dec 2021"
+    title: "Olympic Toán Sinh viên MIPT 12/2021 (12/12/2021)"
+    title_en: "MIPT Student Mathematics Olympiad 12/2021 (12 December 2021)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 12 декабря 2021 г."
+    problems: 8
+    summary: "Gồm 2 bảng (Năm 1–2 và Năm 3–6, 8 vị trí bài / 5 bài phân biệt): số vectơ dấu trên không gian con, phủ nhóm abel bằng phép tịnh tiến, tính khả vi tại điểm vô tỉ, khoảng cách từ cực đại tới nghiệm của đa thức lượng giác (1–2) và đa thức thuần nhất trên mặt cầu S³ (3–6). Kèm lời giải."
+    summary_en: "Two divisions (Years 1–2 and Years 3–6, 8 problem slots / 5 distinct): sign vectors on linear subspaces, covering abelian groups by translates, differentiability at irrationals, distance from maximum to zeros of trigonometric polynomials (1–2) and homogeneous polynomials on S³ (3–6). With solutions."
+  - slug: mipt-2021-05
+    url: /de-thi/mipt/mipt-2021-05/
+    year: 2021
+    month: 5
+    badge: "MIPT · 16/05/2021"
+    badge_en: "MIPT · 16 May 2021"
+    title: "Olympic Toán Sinh viên MIPT 05/2021 (16/5/2021)"
+    title_en: "MIPT Student Mathematics Olympiad 05/2021 (16 May 2021)"
+    title_ru: "Студенческая олимпиада по математике МФТИ, 16 мая 2021 года"
+    problems: 4
+    summary: "4 bài: định thức ma trận 0–1 có các số 1 liên tiếp theo hàng, định lý chọn dãy Helly cho hàm đơn điệu bị chặn đều, số điểm nguyên lớn nhất trong phép tịnh tiến vật thể lồi đối xứng tâm và tính nửa xác định dương của ma trận bình phương tích vô hướng. Kèm lời giải."
+    summary_en: "4 problems: determinants of 0–1 matrices with consecutive ones per row, Helly selection theorem for uniformly bounded monotone functions, lattice points in translates of centrally symmetric convex bodies, and positive semidefiniteness of squared Gram matrices minus the all-ones matrix. With solutions."
