@@ -55,8 +55,23 @@ Ghi chú đối chiếu:
 
 - Ở **Liên trường KT 2005, bài 5** (`∫₀¹ φ(ax) da = n φ(x)`): đổi biến `t = ax` thu được `∫₀ˣ φ(t) dt = n x φ(x)`, lấy đạo hàm hai vế cho `n x φ'(x) = (1 - n) φ(x)`, nên nghiệm đúng (với `n > 0`) là `φ(x) = C |x|^{(1-n)/n}`. Bản PDF gốc bị in nhầm thành `C exp((1-n)/(2n) x^2)` (giải nhầm phương trình `n φ' = (1-n) x φ`); bản số hóa tiếng Việt và tiếng Anh đã hiệu đính lời giải đúng và kèm chú thích.
 
+## Đợt 4 (đã làm)
+
+| Phần | Số bài | Hình SVG | Đường dẫn |
+|---|---|---|---|
+| Liên trường KT 2006 (Mục 2.3) | 12 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-tech-2006/` |
+| Liên trường KT 2007 (Mục 2.4) | 12 | không có hình | `/tuyen-tap/spbpu-yanovich/spbpu-tech-2007/` |
+
+Tổng lũy kế đến hết Đợt 4: 9 đề (91 bài kèm lời giải, song ngữ Việt–Anh) và 1 hình vector SVG.
+
+Ghi chú đối chiếu:
+
+- Ở **Liên trường KT 2006, bài 5**: công thức hoành độ/tung độ giao điểm thứ hai `y₁` trong bản PDF gốc thiếu hệ số `2` ở `p²/y₀` (đúng là `y₁ = -2p²/y₀ - y₀`), nhưng đáp số cuối `(p/2, ±p)` chính xác; bản số hóa chứng minh ngắn gọn bằng AM–GM.
+- Ở **Liên trường KT 2006, bài 10**: bản PDF gốc đổi biến nhầm `x + y = ±2√(a²+b²)` thành `z/a + t/b = ±2√(a²+b²)` nên bị hoán đổi `a, b` trong kết quả; phép đúng là `az + bt = ±2√(a²+b²)`, cho `x = 2a²/√(a²+b²), y = 2b²/√(a²+b²)`. Đã hiệu đính trong cả bản VI và EN.
+- Ở **Liên trường KT 2007, bài 2**: đề in trên trang 57 là `e^{x²}(5x + 1)` trong khi lời giải trang 59 dùng `e^{x²}(5x + 4)` (ra `x = 3, -1/2`); bản số hóa giải đúng theo đề bài gốc (`x₁ = 0, x₂ = 5/2`) và kèm chú thích.
+
 ## Đề xuất đợt tiếp theo
 
 - Đợt 2: SPbPU 2007 và 2008 (hoàn thành Phần 1 sách Yanovich).
-- Đợt 4: Phần 2 sách Yanovich (liên trường kỹ thuật Saint Petersburg 2006–2008, Mục 2.3–2.5).
+- Đợt 5: Liên trường kỹ thuật Saint Petersburg 2008 (Mục 2.5 — hoàn tất toàn bộ Phần 2 sách Yanovich).
 - Đợt 4: Tuyển tập KFU Kazan (Grigoryeva, 2011 — 11 năm 1999, 2001–2010).

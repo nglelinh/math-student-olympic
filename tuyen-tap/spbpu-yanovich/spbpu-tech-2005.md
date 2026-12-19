@@ -329,7 +329,7 @@ $$
     <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2004/' | relative_url }}">&larr; Liên trường KT 2004</a>
   </div>
   <div>
-    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/' | relative_url }}">Về mục lục SPbPU &rarr;</a>
+    <a class="thtt-nav-btn" href="{{ '/tuyen-tap/spbpu-yanovich/spbpu-tech-2006/' | relative_url }}">Liên trường KT 2006 &rarr;</a>
   </div>
 </nav>
 
