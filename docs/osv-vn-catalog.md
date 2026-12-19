@@ -27,7 +27,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 
 | Năm | Đại số A | Đại số B | Giải tích A | Giải tích B |
 |---|---|---|---|---|
-| 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | chưa | chưa |
+| 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
 | 2022 | chưa | chưa | chưa | chưa |
 | 2019 | chưa | chưa | chưa | chưa |
 | 2018 | chưa | chưa | chưa | chưa |
@@ -51,3 +51,21 @@ Ghi chú đối chiếu (lỗi in trong kỷ yếu, đã sửa trên trang):
 - Đại số A, Bài 2(b): kỷ yếu ghi a_1 = a_1 a_11 − a_2 a_21, nhưng từ phương trình thứ nhất phải là a_1 = a_1 a_11 + a_2 a_21; bước lấy trị tuyệt đối sau đó vẫn đúng. Đã sửa dấu. Chỗ max{|a_1|, |a_2| > 0 thiếu dấu ngoặc, đã viết lại max{|a_1|, |a_2|}.
 - Đại số B, Bài 1(a): kỷ yếu viết f(x) = −(x + 2a + 1) det(...), nhưng cộng hàng 2 và hàng 3 vào hàng 1 cho hệ số +(x + 2a + 1); dấu trừ nằm ở định thức con, bằng −(x^2 − (2a+1)x + a^2 + a + 1). Kết quả cuối −(x + 4045)(x^2 − 4045x + 4090507) đúng (đã kiểm tra bằng sympy). Đã viết lại bước trung gian cho đúng dấu.
 - Đề Đại số Bảng B trong kỷ yếu khớp với OSV23_DaisoB.pdf.
+
+## Đợt OSV VN 2 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2023, Giải tích Bảng A | 5 | hình dòng sông của Bài 3 (có trong bản gốc) |
+| OSV 2023, Giải tích Bảng B | 5 | hình dòng sông của Bài 3 và hình đồ thị f, f′ của Bài 5 (có trong bản gốc) |
+
+Hình lời giải của Bài 4 (đa thức P và hàm f, hàm g hình tam giác) không vẽ lại.
+
+Ghi chú đối chiếu (đã sửa trên trang):
+
+- Giải tích B, Bài 5: đề trong kỷ yếu đánh số các ý là (b), (c), (c). Đáp án chính thức DapAn2023-GT.pdf và hướng dẫn giải đánh số (a), (b), (c); đã dùng (a), (b), (c).
+- Giải tích A, Bài 4(b): kỷ yếu và đáp án ghi “kết quả của ý (b) vẫn đúng”, phải là “ý (a)”.
+- Giải tích B, Bài 4(b): kỷ yếu ghi “các hàm trong lời giải ý (b)”, phải là “ý (a)”.
+- Giải tích A, Bài 5(c): bước cuối ghi f′(c)/f(c) = f′(c)/f(c) ≥ M, chưa nói vì sao suy ra f(c)^2 ≤ f′(c). Đã viết rõ: vì −1/2 < x_0 − 1/2 < 0 nên f′(c)/f(c) > M, và vì f(c) ≤ M nên f′(c)/f(c) ≥ f(c).
+
+**Đề thi chính thức bậc đại học của Kỷ yếu 2023 đã hoàn thành** (Đại số A, B, Giải tích A, B). Tiếp theo: đề thi chính thức bậc đại học của Kỷ yếu 2022, để phủ đề chính thức của cả 8 năm trước; các bài đề xuất trong kỷ yếu để sau.

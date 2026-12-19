@@ -20,3 +20,23 @@ exams:
     problems: 5
     summary: "5 bài: định thức và hạng của một ma trận cấp 3 phụ thuộc tham số, hạt nhân và ảnh của một ánh xạ tuyến tính từ R^4 vào R^3, đa thức nhận các lập phương của bốn nghiệm làm nghiệm, chéo hóa và ma trận mũ e^A, song ánh giữa các ma trận 0-1 khả nghịch và các hoán vị. Kèm hướng dẫn giải."
     summary_en: "5 problems: determinant and rank of a 3 by 3 matrix depending on a parameter, kernel and image of a linear map from R^4 to R^3, a polynomial whose roots are the cubes of four given roots, diagonalization and the matrix exponential e^A, a bijection between invertible 0-1 matrices and permutations. With solutions."
+  - slug: osv-2023-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2023-giai-tich-bang-a/
+    year: 2023
+    badge: "Kỳ thi lần thứ 29 · 2023 · Huế"
+    badge_en: "29th competition · 2023 · Huế"
+    title: "OSV 2023, Giải tích Bảng A"
+    title_en: "OSV 2023, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy tích hữu hạn và giới hạn của nó, hàm số kiểu Thomae không liên tục ngoài 0, đường đi của thuyền qua sông, tích phân của f nhân lũy thừa của đa thức, bất đẳng thức giữa đạo hàm và bình phương của hàm. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a finite-product sequence and its limit, a Thomae-type function discontinuous away from 0, the path of a boat crossing a river, integrals of f times powers of a polynomial, an inequality between the derivative and the square of a function. With solutions."
+  - slug: osv-2023-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2023-giai-tich-bang-b/
+    year: 2023
+    badge: "Kỳ thi lần thứ 29 · 2023 · Huế"
+    badge_en: "29th competition · 2023 · Huế"
+    title: "OSV 2023, Giải tích Bảng B"
+    title_en: "OSV 2023, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy tích hữu hạn và sự hội tụ, hàm số kiểu Thomae và giá trị nhỏ nhất, đường đi của thuyền qua sông, tích phân của f nhân hàm liên tục triệt tiêu tại hai đầu mút, đồ thị của một hàm và đạo hàm cùng diện tích phần gạch chéo. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a finite-product sequence and its convergence, a Thomae-type function and its minimum value, the path of a boat crossing a river, integrals of f times continuous functions vanishing at the endpoints, the graphs of a function and its derivative with a shaded area. With solutions."
