@@ -27,4 +27,4 @@ Viện Vật lý và Công nghệ Moskva (МФТИ — MIPT) tổ chức Olympic
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Các kỳ thi giai đoạn 2012–2020 sẽ tiếp tục được bổ sung ở đợt sau.
+Mỗi trang đề cần đăng nhập. Chuyên mục đã hoàn tất toàn bộ 26 kỳ thi chính thức giai đoạn 2012–2026.
