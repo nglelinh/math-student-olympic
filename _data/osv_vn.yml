@@ -100,3 +100,23 @@ exams:
     problems: 5
     summary: "5 bài: hạng của một ma trận cấp 4, kế hoạch sản xuất của một nhà máy, độc lập tuyến tính của các đa thức Bernstein và đạo hàm của chúng, đếm các dãy răng cưa, định thức và giá trị riêng của ma trận 0-1 cấp 3. Kèm hướng dẫn giải."
     summary_en: "5 problems: rank of a 4 by 4 matrix, a factory production plan, linear independence of Bernstein polynomials and their derivatives, counting zigzag sequences, determinants and eigenvalues of 3 by 3 matrices with entries 0 and 1. With solutions."
+  - slug: osv-2019-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2019-giai-tich-bang-a/
+    year: 2019
+    badge: "Kỳ thi lần thứ 27 · 2019 · Khánh Hòa"
+    badge_en: "27th competition · 2019 · Khánh Hòa"
+    title: "OSV 2019, Giải tích Bảng A"
+    title_en: "OSV 2019, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy truy hồi với hàm logarit, giá trị lớn nhất của |f(x0) − f(y0)| trên lớp hàm không âm và Lipschitz, chi phí thấp nhất với hàm sản xuất Cobb-Douglas, bất đẳng thức tích phân cho hàm khả vi liên tục, điều kiện để x f(x) dần về 0. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a recurrence involving a logarithm, the maximum of |f(x0) − f(y0)| over non-negative Lipschitz functions, minimal cost for a Cobb-Douglas production function, an integral inequality for a continuously differentiable function, a condition for x f(x) to tend to 0. With solutions."
+  - slug: osv-2019-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2019-giai-tich-bang-b/
+    year: 2019
+    badge: "Kỳ thi lần thứ 27 · 2019 · Khánh Hòa"
+    badge_en: "27th competition · 2019 · Khánh Hòa"
+    title: "OSV 2019, Giải tích Bảng B"
+    title_en: "OSV 2019, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy truy hồi với hàm logarit, đạo hàm của ln(1 + x²) cos(1/x) và tính liên tục của đạo hàm tại 0, chi phí thấp nhất với hàm sản xuất Cobb-Douglas, bất đẳng thức tích phân cho hàm khả vi liên tục, điều kiện để x f(x) dần về 0. Kèm hướng dẫn giải."
+    summary_en: "5 problems: a recurrence involving a logarithm, the derivative of ln(1 + x²) cos(1/x) and its continuity at 0, minimal cost for a Cobb-Douglas production function, an integral inequality for a continuously differentiable function, a condition for x f(x) to tend to 0. With solutions."

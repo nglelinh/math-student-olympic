@@ -29,7 +29,7 @@ Chỉ số hóa đề thi chính thức bậc đại học (Đại số Bảng A
 |---|---|---|---|---|
 | 2023 | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 1) | đã số hóa (đợt OSV VN 2) | đã số hóa (đợt OSV VN 2) |
 | 2022 | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 3) | đã số hóa (đợt OSV VN 4) | đã số hóa (đợt OSV VN 4) |
-| 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | chưa | chưa |
+| 2019 | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 5) | đã số hóa (đợt OSV VN 6) | đã số hóa (đợt OSV VN 6) |
 | 2018 | chưa | chưa | chưa | chưa |
 | 2017 | chưa | chưa | chưa | chưa |
 | 2016 | chưa | chưa | chưa | chưa |
@@ -118,3 +118,24 @@ Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
 - Đại số A, Bài 1: det A = (a − b)²((a + b)² − 4) và kết luận về hạng đã kiểm tra bằng sympy. Bài 2: nghiệm x₁ = … = x₅ = 4 đã kiểm tra lại. Đại số B, Bài 1: hạng bằng 2 đã kiểm tra lại.
 
 Tiếp theo: Kỷ yếu 2019, Giải tích Bảng A và Bảng B.
+
+**Đề thi chính thức bậc đại học của Kỷ yếu 2019 đã hoàn thành** (Đại số A, B, Giải tích A, B).
+
+## Đợt OSV VN 6 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| OSV 2019, Giải tích Bảng A | 5 | không có hình |
+| OSV 2019, Giải tích Bảng B | 5 | không có hình |
+
+Ghi chú đối chiếu (đã kiểm tra bằng ảnh trang PDF và sympy):
+
+- Giải tích Bảng A và B, Bài 1: đạo hàm của hàm lặp f(x) = ln(1 + x) − 2x/(2 + x) bằng x²/((1 + x)(2 + x)²), giới hạn của dãy bằng 0; đã kiểm tra lại.
+- Giải tích Bảng B, Bài 2: công thức f'(x) in trong kỷ yếu đúng. Với dãy x_n = 1/(2πn) thì f'(x_n) → 0, với dãy y_n = 1/(π/2 + 2πn) thì f'(y_n) → 1, nên f' không liên tục tại 0; đã kiểm tra lại bằng sympy.
+- Giải tích Bảng A và B, Bài 4(b): với f(x) = x(1 − x) thì hai tích phân bằng 1/6 và 1/4, khớp với kỷ yếu.
+- Giải tích Bảng A và B, Bài 4, lời giải: câu "Từ (1) and (2)" có chữ tiếng Anh "and"; đã viết thành "và".
+- Giải tích Bảng A, Bài 2, Cách 1: dòng ước lượng trong kỷ yếu thiếu dấu giá trị tuyệt đối ở vế trái (ghi g(x) − g(y)). Trang viết đủ |g(x) − g(y)| và gộp câu hoán đổi x, y ngay sau đó.
+- Giải tích Bảng A và B, Bài 5(2), Cách 1: kỷ yếu chỉ nêu tích phân suy rộng phân kỳ. Trang thêm một câu: vì f ≥ 0 nên f(x) + ∫f cũng dần về +∞.
+- Hai ví dụ của Bài 5(2) đều giảm, x f(x) → 0 và tích phân phân kỳ; đã kiểm tra lại.
+
+Tiếp theo: Kỷ yếu OSV 2018, Đại số Bảng A và Bảng B.
