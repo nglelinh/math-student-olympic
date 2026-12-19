@@ -121,3 +121,14 @@ exams:
     problems: 4
     summary: "4 bài: nghiệm duy nhất của phương trình ma trận X + AX + XA² = A khi A³ = 0, xác suất min(Y) > max(X) của hai tập con ngẫu nhiên không phụ thuộc tham số a, cận trên đúng của các số d tốt đối với việc chia đoạn [0, d], hàm thỏa mãn một điều kiện liên tục địa phương là giới hạn từng điểm của các hàm liên tục. Kèm lời giải."
     summary_en: "4 problems: the unique solution of the matrix equation X + AX + XA² = A when A³ = 0, the probability min(Y) > max(X) for two random subsets does not depend on the parameter a, the least upper bound of the good numbers d for partitioning [0, d], a function satisfying a local continuity condition is a pointwise limit of continuous functions. With solutions."
+  - slug: imc-2021-ngay-2
+    url: /de-thi/imc/imc-2021-ngay-2/
+    year: 2021
+    day: 2
+    badge: "IMC 2021 · Ngày 2 · 4/8/2021"
+    badge_en: "IMC 2021 · Day 2 · 4 August 2021"
+    title: "IMC 2021, ngày thi thứ hai (4/8/2021)"
+    title_en: "IMC 2021, Day 2 (4 August 2021)"
+    problems: 4
+    summary: "4 bài: định thức của một ma trận thực mà 2021B = Aᵐ + B² có nghiệm B đối xứng với mọi m, không có đồng cấu đơn ánh từ GL₂(Z/pZ) vào Sₚ, bất đẳng thức |f(0)| ≤ max |f(z)p(z)| trên đường tròn đơn vị với p là đa thức monic, số lớn nhất các vectơ đơn vị mà trong ba vectơ bất kỳ có ít nhất hai vectơ vuông góc. Kèm lời giải."
+    summary_en: "4 problems: the determinant of a real matrix for which 2021B = Aᵐ + B² has a symmetric solution B for every m, no injective homomorphism from GL₂(Z/pZ) into Sₚ, the inequality |f(0)| ≤ max |f(z)p(z)| on the unit circle for a monic polynomial p, the largest number of unit vectors such that among any three at least two are orthogonal. With solutions."

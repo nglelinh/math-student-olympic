@@ -13,7 +13,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2024 | IMC_2024_Day_1_Questions.pdf, IMC_2024_Day_2_Questions.pdf | IMC_2024_Day_1_Solutions.pdf, IMC_2024_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 10**: /de-thi/imc/imc-2024-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 11**: /de-thi/imc/imc-2024-ngay-2/ (5 bài, kèm lời giải) |
 | 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 13**: /de-thi/imc/imc-2023-ngay-2/ (5 bài, kèm lời giải) |
 | 2022 | IMC_2022_Day_1_Questions.pdf, IMC_2022_Day_2_Questions.pdf | IMC_2022_Day_1_Solutions.pdf, IMC_2022_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 14**: /de-thi/imc/imc-2022-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 15**: /de-thi/imc/imc-2022-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
-| 2021 | IMC_2021_Day_1_Questions.pdf, IMC_2021_Day_2_Questions.pdf | IMC_2021_Day_1_Solutions.pdf (5 trang), IMC_2021_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 16**: /de-thi/imc/imc-2021-ngay-1/ (4 bài, kèm lời giải) |
+| 2021 | IMC_2021_Day_1_Questions.pdf, IMC_2021_Day_2_Questions.pdf | IMC_2021_Day_1_Solutions.pdf (5 trang), IMC_2021_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 16**: /de-thi/imc/imc-2021-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 17**: /de-thi/imc/imc-2021-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
 
 ## Đợt 6 (đã làm)
 
@@ -185,6 +185,22 @@ Ghi chú đối chiếu:
 - Ở lời giải 2 của bài 4, bản gốc viết “some of the sets is dense”; bản tiếng Anh giữ nguyên.
 - Bài 1 có ba lời giải và một nhận xét; bài 2 có hai lời giải; bài 3 có một nhận xét; bài 4 có ba lời giải. Tất cả được giữ lại.
 
+## Đợt 17 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2021, ngày 2, 4/8/2021 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 2 năm 2021 có 4 bài, đánh số từ 5 đến 8; bản số hóa giữ cách đánh số này. Đề có tiêu đề “IMC 2021 Online”.
+- File đề bài và file lời giải đều không có hình.
+- Ở bài 5, bản gốc có hai mục “Solution.”; mục thứ hai chỉ ghi “Different solution can be found in paper s2002”. Bản số hóa giữ cả hai mục.
+- Ở lời giải bài 5, bản gốc viết “less then or equal to 1”; bản tiếng Anh giữ nguyên.
+- Ở lời giải bài 7, công thức $$q(z) = z^n \cdot \overline{p\left(1/\overline{z}\right)}$$ dùng liên hợp phức; bản số hóa viết theo ảnh của bản gốc.
+- Ở lời giải 1 của bài 8, điều kiện tổng dưới dấu tổng được viết $$i \neq j \neq k \neq i$$ như bản gốc.
+- Bài 8 có hai lời giải. Tất cả được giữ lại.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2021, ngày 2 (kèm lời giải), sau đó IMC 2020 ngày 1.
+- IMC 2020, ngày 1 (kèm lời giải), sau đó IMC 2020 ngày 2.
