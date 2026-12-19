@@ -132,3 +132,14 @@ exams:
     problems: 4
     summary: "4 bài: định thức của một ma trận thực mà 2021B = Aᵐ + B² có nghiệm B đối xứng với mọi m, không có đồng cấu đơn ánh từ GL₂(Z/pZ) vào Sₚ, bất đẳng thức |f(0)| ≤ max |f(z)p(z)| trên đường tròn đơn vị với p là đa thức monic, số lớn nhất các vectơ đơn vị mà trong ba vectơ bất kỳ có ít nhất hai vectơ vuông góc. Kèm lời giải."
     summary_en: "4 problems: the determinant of a real matrix for which 2021B = Aᵐ + B² has a symmetric solution B for every m, no injective homomorphism from GL₂(Z/pZ) into Sₚ, the inequality |f(0)| ≤ max |f(z)p(z)| on the unit circle for a monic polynomial p, the largest number of unit vectors such that among any three at least two are orthogonal. With solutions."
+  - slug: imc-2020-ngay-1
+    url: /de-thi/imc/imc-2020-ngay-1/
+    year: 2020
+    day: 1
+    badge: "IMC 2020 · Ngày 1 · 26/7/2020"
+    badge_en: "IMC 2020 · Day 1 · 26 July 2020"
+    title: "IMC 2020, ngày thi thứ nhất (26/7/2020)"
+    title_en: "IMC 2020, Day 1 (26 July 2020)"
+    problems: 4
+    summary: "4 bài: đếm các từ độ dài n trên bảng chữ cái a, b, c, d có số chẵn chữ a và số chẵn chữ b, hệ thức trace(ABAB) − trace(A²B²) = n(n − 1)/2 khi AB − BA + I có hạng 1, xấp xỉ một khối đa diện lồi đối xứng bằng một khối đa diện có số đỉnh bị chặn, bất đẳng thức p(1 − t) ≥ p(t) cho đa thức thỏa mãn p(x + 1) − p(x) = x¹⁰⁰. Kèm lời giải."
+    summary_en: "4 problems: counting words of length n over a, b, c, d with an even number of a's and an even number of b's, the relation trace(ABAB) − trace(A²B²) = n(n − 1)/2 when AB − BA + I has rank 1, approximating a symmetric convex polytope by a polytope with a bounded number of vertices, the inequality p(1 − t) ≥ p(t) for a polynomial with p(x + 1) − p(x) = x¹⁰⁰. With solutions."

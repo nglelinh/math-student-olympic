@@ -14,6 +14,7 @@ Trang lưu trữ IMC: https://www.imc-math.org.uk/?item=archive. Mỗi năm có 
 | 2023 | IMC_2023_Day_1_Questions.pdf, IMC_2023_Day_2_Questions.pdf | IMC_2023_Day_1_Solutions.pdf (5 trang), IMC_2023_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 12**: /de-thi/imc/imc-2023-ngay-1/ (5 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 13**: /de-thi/imc/imc-2023-ngay-2/ (5 bài, kèm lời giải) |
 | 2022 | IMC_2022_Day_1_Questions.pdf, IMC_2022_Day_2_Questions.pdf | IMC_2022_Day_1_Solutions.pdf, IMC_2022_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 14**: /de-thi/imc/imc-2022-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 15**: /de-thi/imc/imc-2022-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
 | 2021 | IMC_2021_Day_1_Questions.pdf, IMC_2021_Day_2_Questions.pdf | IMC_2021_Day_1_Solutions.pdf (5 trang), IMC_2021_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 16**: /de-thi/imc/imc-2021-ngay-1/ (4 bài, kèm lời giải). **Ngày 2 đã số hóa đợt 17**: /de-thi/imc/imc-2021-ngay-2/ (4 bài, bài 5–8, kèm lời giải) |
+| 2020 | IMC_2020_Day_1_Questions.pdf, IMC_2020_Day_2_Questions.pdf | IMC_2020_Day_1_Solutions.pdf (5 trang), IMC_2020_Day_2_Solutions.pdf | **Ngày 1 đã số hóa đợt 18**: /de-thi/imc/imc-2020-ngay-1/ (4 bài, kèm lời giải) |
 
 ## Đợt 6 (đã làm)
 
@@ -201,6 +202,25 @@ Ghi chú đối chiếu:
 - Ở lời giải 1 của bài 8, điều kiện tổng dưới dấu tổng được viết $$i \neq j \neq k \neq i$$ như bản gốc.
 - Bài 8 có hai lời giải. Tất cả được giữ lại.
 
+## Đợt 18 (đã làm)
+
+| Đề | Số bài | Hình SVG |
+|---|---|---|
+| IMC 2020, ngày 1, 26/7/2020 | 4 | không có hình |
+
+Ghi chú đối chiếu:
+
+- Đề ngày 1 năm 2020 có 4 bài, đánh số từ 1 đến 4. Đề có tiêu đề “IMC 2020 Online”, ngày thi 26/7/2020.
+- File đề bài và file lời giải đều không có hình.
+- Trong bản gốc, tên người đề xuất được in ở cuối mỗi bài, không có chữ “proposed by”; bản số hóa đặt các dòng này ở đầu phần lời giải theo mẫu “Người đề xuất / Proposed by” như các trang IMC trước.
+- Ở lời giải 1 của bài 1, bản gốc viết “the set $$D = S \setminus C$$ is determined $$D$$ uniquely”, với chữ $$D$$ thừa; bản tiếng Anh giữ nguyên. Khi $$S = \varnothing$$ thì $$S \setminus C = \varnothing$$, nhưng kết luận vẫn đúng vì khi đó $$C = N$$.
+- Ở lời giải 2 của bài 1, bản gốc viết “diving by $$2^n$$”; bản tiếng Anh giữ nguyên.
+- Ở lời giải 3 của bài 1, công thức (∗) trong bản gốc là một phân số có mẫu số 4; bản số hóa viết dưới dạng $$(\ldots)/4$$.
+- Ở bài 2, bản gốc dùng kiểu chữ thẳng cho $$\operatorname{trace}(\mathrm{ABAB})$$ và $$\mathrm{n}$$; bản số hóa giữ kiểu chữ này.
+- Ở lời giải thứ nhất của bài 3, bản gốc viết “if $$k \in K$$, $$a > 0$$ and and $$ak \in K_i$$”; bản tiếng Anh giữ nguyên.
+- Ở lời giải 2 của bài 4, trong bước quy nạp bản gốc viết $$(p_{2n+1}(x) - p_{2n+1}(1-x))' = (2n+1)p_{2n}(x) + c_{2n} + (p_{2n}(1-x) + c_{2n})$$, thiếu hệ số $$2n+1$$ ở $$p_{2n}(1-x)$$; kết quả $$2c_{2n}$$ vẫn đúng. Bản số hóa giữ nguyên.
+- Bài 1 có ba lời giải; bài 3 có hai lời giải, một “in elementary terms” và một “in the language of Banach spaces”; bài 4 có hai lời giải. Tất cả được giữ lại.
+
 ## Đề xuất đợt tiếp theo
 
-- IMC 2020, ngày 1 (kèm lời giải), sau đó IMC 2020 ngày 2.
+- IMC 2020, ngày 2 (kèm lời giải), sau đó IMC 2019 ngày 1.
