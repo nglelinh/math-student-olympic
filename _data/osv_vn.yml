@@ -160,3 +160,23 @@ exams:
     problems: 5
     summary: "5 bài: dãy truy hồi bậc hai và một tổng kiểu chuỗi telescoping, đạo hàm của x² sin(1/x) và đạo hàm cấp hai tại 0, điểm c với f(c) bằng bội của một tích phân, góc nhìn lớn nhất từ một quan sát viên đến hai vận động viên, hàm bị chặn trên khi một giới hạn bằng vô cùng. Kèm hướng dẫn giải."
     summary_en: "5 problems: a quadratic recurrence and a telescoping-type sum, the derivative of x² sin(1/x) and its second derivative at 0, a point c where f(c) equals a multiple of an integral, the maximal viewing angle from an observer to two runners, a function bounded above when a limit is infinite. With solutions."
+  - slug: osv-2017-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2017-dai-so-bang-a/
+    year: 2017
+    badge: "Kỳ thi lần thứ 25 · 2017 · Phú Yên"
+    badge_en: "25th competition · 2017 · Phú Yên"
+    title: "OSV 2017, Đại số Bảng A"
+    title_en: "OSV 2017, Algebra Division A"
+    problems: 4
+    summary: "4 bài: dãy số cho bởi định thức ma trận ba đường chéo, lưu lượng xe trên một hệ thống đường một chiều, đếm cách chặt cây quanh một mảnh vườn, bậc nhỏ nhất của đa thức đổi dấu theo một dãy điểm. Kèm hướng dẫn giải."
+    summary_en: "4 problems: a sequence given by the determinant of a tridiagonal matrix, traffic flow on a one-way road network, counting ways to cut trees around a garden, the smallest degree of a polynomial with sign conditions at a sequence of points. With solutions."
+  - slug: osv-2017-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2017-dai-so-bang-b/
+    year: 2017
+    badge: "Kỳ thi lần thứ 25 · 2017 · Phú Yên"
+    badge_en: "25th competition · 2017 · Phú Yên"
+    title: "OSV 2017, Đại số Bảng B"
+    title_en: "OSV 2017, Algebra Division B"
+    problems: 4
+    summary: "4 bài: dãy số cho bởi định thức ma trận ba đường chéo, giải và biện luận hệ phương trình tuyến tính có tham số, đếm cách chặt cây quanh một mảnh vườn, các đa thức bậc 100 chia hết cho đạo hàm của nó. Kèm hướng dẫn giải."
+    summary_en: "4 problems: a sequence given by the determinant of a tridiagonal matrix, solving and discussing a linear system with a parameter, counting ways to cut trees around a garden, the degree-100 polynomials divisible by their derivative. With solutions."
