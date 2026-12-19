@@ -280,3 +280,43 @@ exams:
     problems: 5
     summary: "5 bài: sự hội tụ và giới hạn của dãy truy hồi bậc hai, tính liên tục và không khả vi tại 0 của hàm ghép nối với a^x + x^a, tích phân căn lồng nhau, đường bay tiết kiệm năng lượng nhất của chim từ đảo vào tổ, bất đẳng thức khai triển Taylor cho (1 + x)^α. Kèm hướng dẫn giải."
     summary_en: "5 problems: convergence and limit of a quadratic recurrence, continuity and non-differentiability at 0 of a piecewise function with a^x + x^a, a nested square-root integral, the least-energy flight path of a bird from an island to its nest, a Taylor-expansion inequality for (1 + x)^α. With solutions."
+  - slug: osv-2016-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2016-dai-so-bang-a/
+    year: 2016
+    badge: "Kỳ thi lần thứ 24 · 2016 · Quy Nhơn"
+    badge_en: "24th competition · 2016 · Quy Nhơn"
+    title: "OSV 2016, Đại số Bảng A"
+    title_en: "OSV 2016, Algebra Division A"
+    problems: 4
+    summary: "4 bài: định thức, ma trận nghịch đảo cấp 4 và bài toán số cây xanh đô thị, ma trận của ánh xạ tịnh tiến p(x) ↦ p(x + 1) và định lý Cayley–Hamilton, số nghiệm thực của đa thức nx^n − x^(n−1) − … − x − 1, đếm số hình vuông diện tích 4 và 25 trên mảng 16×16 điểm. Kèm hướng dẫn giải."
+    summary_en: "4 problems: determinant and inverse of a 4 by 4 matrix applied to an urban tree-replacement problem, matrix of the shift map p(x) ↦ p(x + 1) and the Cayley–Hamilton theorem, number of real roots of nx^n − x^(n−1) − … − x − 1, counting squares of area 4 and 25 on a 16×16 array of points. With solutions."
+  - slug: osv-2016-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2016-dai-so-bang-b/
+    year: 2016
+    badge: "Kỳ thi lần thứ 24 · 2016 · Quy Nhơn"
+    badge_en: "24th competition · 2016 · Quy Nhơn"
+    title: "OSV 2016, Đại số Bảng B"
+    title_en: "OSV 2016, Algebra Division B"
+    problems: 2
+    summary: "2 bài: tính đơn ánh, toàn ánh của đạo hàm D và toán tử nhân T trên R[x] cùng song ánh D∘T − T∘D, ma trận và dạng chuẩn Jordan của toán tử sai phân Φ(p)(x) = p(x + 1) − p(x) và đa thức thỏa mãn p(a + 1) + p(a − 1) = 2p(a). Kèm hướng dẫn giải."
+    summary_en: "2 problems: injectivity/surjectivity of differentiation D and multiplication T on R[x] and bijectivity of D∘T − T∘D, matrix and Jordan form of the forward-difference operator Φ(p)(x) = p(x + 1) − p(x) and polynomials satisfying p(a + 1) + p(a − 1) = 2p(a). With solutions."
+  - slug: osv-2016-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2016-giai-tich-bang-a/
+    year: 2016
+    badge: "Kỳ thi lần thứ 24 · 2016 · Quy Nhơn"
+    badge_en: "24th competition · 2016 · Quy Nhơn"
+    title: "OSV 2016, Giải tích Bảng A"
+    title_en: "OSV 2016, Analysis Division A"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn của dãy u_(n+1) = u_n² − u_n + 1, giới hạn lim (a{nb} + b{na}) = 0 với phần lẻ, bất đẳng thức hàm |f(x)| ≤ x²/a từ (f(ax))² ≤ a³x²f(x), dãy tăng các nghiệm của đạo hàm cấp n của hàm khả vi vô hạn, tính đồng phôi và miền giá trị của tích phân ∫_x^(x^α) dt/ln t. Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and limit of u_(n+1) = u_n² − u_n + 1, the limit lim (a{nb} + b{na}) = 0 involving fractional parts, the functional inequality |f(x)| ≤ x²/a from (f(ax))² ≤ a³x²f(x), strictly increasing zeros of the n-th derivatives of a smooth function, homeomorphism property and range of ∫_x^(x^α) dt/ln t. With solutions."
+  - slug: osv-2016-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2016-giai-tich-bang-b/
+    year: 2016
+    badge: "Kỳ thi lần thứ 24 · 2016 · Quy Nhơn"
+    badge_en: "24th competition · 2016 · Quy Nhơn"
+    title: "OSV 2016, Giải tích Bảng B"
+    title_en: "OSV 2016, Analysis Division B"
+    problems: 5
+    summary: "5 bài: sự hội tụ và giới hạn của dãy u_(n+1) = u_n + (u_n − 2016)², tính liên tục, khả vi và khả vi liên tục của hàm x^α sin(1/x), bất đẳng thức hàm |f(x)| ≤ x²/a trên (−1, 1), sự tồn tại nghiệm của f''(x) = 0 khi f(x)/x → 0, miền giá trị của tích phân ∫_√x^x dt/ln t. Kèm hướng dẫn giải."
+    summary_en: "5 problems: convergence and limit of u_(n+1) = u_n + (u_n − 2016)², continuity, differentiability, and C¹-regularity of x^α sin(1/x), the functional inequality |f(x)| ≤ x²/a with boundedness on (−1, 1), existence of a zero of f''(x) when f(x)/x → 0, range of ∫_√x^x dt/ln t. With solutions."
