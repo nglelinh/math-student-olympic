@@ -47,3 +47,47 @@ chapters:
     problems: 46
     summary: "46 bài (515–560): lý thuyết tập hợp, tôpô, không gian metric, giải tích hàm, đại số và giải tích cổ điển. Kèm 23 lời giải bài lẻ theo sách gốc."
     summary_en: "46 problems (515–560): set theory, topology, metric spaces, functional analysis, algebra, and classical analysis. With 23 odd-numbered solutions from the book."
+  - slug: ch1-graphs
+    url: /tuyen-tap/sadovnichiy/ch1-graphs/
+    year: 1978
+    badge: "Ch. I.1"
+    badge_en: "Ch. I.1"
+    title: "Chương I — Đồ thị hàm số (Bài 1–13)"
+    title_en: "Chapter I — Graphs of Functions (Problems 1–13)"
+    title_ru: "Графики"
+    problems: 13
+    summary: "13 bài (1–13): hàm giới hạn, lượng giác ngược, tích phân phụ thuộc cận và lá Descartes."
+    summary_en: "13 problems (1–13): limiting functions, inverse trig, integral-defined functions, and folium of Descartes."
+  - slug: ch1-polynomials
+    url: /tuyen-tap/sadovnichiy/ch1-polynomials/
+    year: 1978
+    badge: "Ch. I.2"
+    badge_en: "Ch. I.2"
+    title: "Chương I — Đa thức (Bài 14–39)"
+    title_en: "Chapter I — Polynomials (Problems 14–39)"
+    title_ru: "Многочлены"
+    problems: 26
+    summary: "26 bài (14–39): nghiệm bội, bổ đề Gauss, định lý Gauss–Lucas, định thức Wronski và bất đẳng thức đa thức."
+    summary_en: "26 problems (14–39): multiple roots, Gauss's lemma, Gauss–Lucas theorem, Wronskian, and polynomial bounds."
+  - slug: ch1-sequences
+    url: /tuyen-tap/sadovnichiy/ch1-sequences/
+    year: 1978
+    badge: "Ch. I.3"
+    badge_en: "Ch. I.3"
+    title: "Chương I — Dãy số và giới hạn (Bài 40–88)"
+    title_en: "Chapter I — Sequences and Limits (Problems 40–88)"
+    title_ru: "Последовательности и пределы"
+    problems: 49
+    summary: "49 bài (40–88): dãy truy hồi, tích vô hạn, AGM, bổ đề Fekete, giới hạn Riemann và tiệm cận."
+    summary_en: "49 problems (40–88): recurrences, infinite products, AGM, Fekete's lemma, Riemann sums, and asymptotics."
+  - slug: ch1-continuity
+    url: /tuyen-tap/sadovnichiy/ch1-continuity/
+    year: 1978
+    badge: "Ch. I.4"
+    badge_en: "Ch. I.4"
+    title: "Chương I — Tính liên tục (Bài 89–113)"
+    title_en: "Chapter I — Continuity (Problems 89–113)"
+    title_ru: "Непрерывность"
+    problems: 25
+    summary: "25 bài (89–113): liên tục đều, giới hạn kép, Borsuk–Ulam 1D, hàm lồi và mở rộng liên tục."
+    summary_en: "25 problems (89–113): uniform continuity, joint limits, 1D Borsuk–Ulam, convexity, and extensions."
