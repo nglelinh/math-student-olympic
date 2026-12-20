@@ -91,3 +91,36 @@ chapters:
     problems: 25
     summary: "25 bài (89–113): liên tục đều, giới hạn kép, Borsuk–Ulam 1D, hàm lồi và mở rộng liên tục."
     summary_en: "25 problems (89–113): uniform continuity, joint limits, 1D Borsuk–Ulam, convexity, and extensions."
+  - slug: ch1-differentiation
+    url: /tuyen-tap/sadovnichiy/ch1-differentiation/
+    year: 1978
+    badge: "Ch. I.5"
+    badge_en: "Ch. I.5"
+    title: "Chương I — Đạo hàm (Bài 114–161)"
+    title_en: "Chapter I — Differentiation (Problems 114–161)"
+    title_ru: "Дифференцирование"
+    problems: 48
+    summary: "48 bài (114–161): đạo hàm bậc cao, công thức Leibniz, bất đẳng thức vi phân, định lý Rolle/Lagrange/Taylor và cực trị."
+    summary_en: "48 problems (114–161): higher derivatives, Leibniz rule, differential inequalities, Rolle/Lagrange/Taylor theorems, and extrema."
+  - slug: ch1-integration
+    url: /tuyen-tap/sadovnichiy/ch1-integration/
+    year: 1978
+    badge: "Ch. I.6"
+    badge_en: "Ch. I.6"
+    title: "Chương I — Tích phân (Bài 162–213)"
+    title_en: "Chapter I — Integration (Problems 162–213)"
+    title_ru: "Интегрирование"
+    problems: 52
+    summary: "52 bài (162–213): tích phân xác định và suy rộng, bất đẳng thức tích phân, công thức Wallis/Stirling, hàm Gamma và xấp xỉ."
+    summary_en: "52 problems (162–213): definite and improper integrals, integral inequalities, Wallis/Stirling formulas, Gamma-type integrals, and estimates."
+  - slug: ch1-series
+    url: /tuyen-tap/sadovnichiy/ch1-series/
+    year: 1978
+    badge: "Ch. I.7"
+    badge_en: "Ch. I.7"
+    title: "Chương I — Chuỗi số và chuỗi hàm (Bài 214–259)"
+    title_en: "Chapter I — Numerical and Functional Series (Problems 214–259)"
+    title_ru: "Ряды"
+    problems: 46
+    summary: "46 bài (214–259): tiêu chuẩn hội tụ, chuỗi đan dấu, chuỗi lũy thừa, chuỗi Fourier và hội tụ đều."
+    summary_en: "46 problems (214–259): convergence tests, alternating series, power series, Fourier series, and uniform convergence."
