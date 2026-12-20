@@ -64,6 +64,15 @@ sections:
         url: /de-thi/olympic-sinh-vien-viet-nam/
         note: "Đề thi chính thức bậc đại học (Đại số, Giải tích, Bảng A và B) kèm hướng dẫn giải, lấy từ các cuốn kỷ yếu của kỳ thi."
         note_en: "Official university-level exams (Algebra and Analysis, Divisions A and B) with solutions, from the competition proceedings."
+      - title: "Kỳ thi Toán Sinh viên William Lowell Putnam"
+        title_en: "William Lowell Putnam Mathematical Competition"
+        source: "MAA / Putnam Archive"
+        source_en: "MAA / Putnam Archive"
+        status: "Đợt 1: Putnam 2026 (12 bài A1–D3)"
+        status_en: "Batch 1: Putnam 2026 (12 problems A1–D3)"
+        url: /de-thi/putnam/
+        note: "Kỳ thi Toán sinh viên danh giá nhất Bắc Mỹ. Phiên bản 2026 lần đầu áp dụng cấu trúc 4 buổi thi (A, B, C, D) kèm lời giải biên soạn riêng."
+        note_en: "North America's premier undergraduate math competition. The 2026 edition debuts the 4-session format (A, B, C, D) with original solution write-ups."
   - slug: tuyen-tap
     label: "Tuyển tập"
     title: "Sách tuyển tập bài toán"
