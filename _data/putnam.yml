@@ -33,3 +33,47 @@ exams:
     problems: 12
     summary: "12 bài (A1–B6): phương trình 2a^n+3b^n=4c^n, đa thức thỏa (p(x)−x)^2 | (p(p(x))−x), bảng Young 3×2024, cấp số cộng từ lũy thừa mod p, xác suất dây cung cắt đĩa, định thức Hankel, chọn ô bảng n×n, dãy tứ giác đối tác, nghiệm của tan x = x, bước đi ngẫu nhiên hướng tâm, đa thức hệ số không âm, ngưỡng tiệm cận chuỗi Gaussian. Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–B6): 2a^n+3b^n=4c^n, polynomials with (p(x)−x)^2 | (p(p(x))−x), 3×2024 standard Young tableaux, arithmetic progression of powers mod p, random chord hitting a disc, Hankel determinant, n×n grid transversal, partner quadrilaterals, roots of tan x = x, mean-reverting random walk, polynomial with nonnegative coefficients, Gaussian series threshold. With original solutions/sketches."
+  - slug: putnam-2023
+    url: /de-thi/putnam/putnam-2023/
+    year: 2023
+    edition: 84
+    badge: "Putnam lần thứ 84 · 02/12/2023"
+    badge_en: "84th Putnam · 2 Dec 2023"
+    title: "Kỳ thi Putnam lần thứ 84 (2023) — A1 đến B6"
+    title_en: "The 84th Putnam Competition (2023) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): đạo hàm cấp hai tích cos(kx), đa thức thỏa p(1/k)=k^2, chặn cặp hàm vi phân, tổ hợp nguyên đỉnh khối 20 mặt đều, tổng tam phân số phức, trò chơi hoán vị điểm bất động, đường đi trượt đồng xu, chữ số 1 nhị phân của 2023n, kỳ vọng dãy con zigzag, tối ưu hàm tăng gia tốc từng đoạn, căn bậc hai phép nhân mod n, định thức ma trận đếm phân hoạch ai+bj=n. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): second derivative of prod cos(kx), polynomial with p(1/k)=k^2, differential inequality pair, icosahedron integer span, base-3 complex sum, fixed-point game, coin-sliding lattice paths, binary weight of 2023n, expected zigzag length, piecewise quadratic acceleration optimization, square roots of multiplication mod n, determinant of ai+bj=n counts. With original solutions/sketches."
+  - slug: putnam-2022
+    url: /de-thi/putnam/putnam-2022/
+    year: 2022
+    edition: 83
+    badge: "Putnam lần thứ 83 · 03/12/2022"
+    badge_en: "83rd Putnam · 3 Dec 2022"
+    title: "Kỳ thi Putnam lần thứ 83 (2022) — A1 đến B6"
+    title_en: "The 83rd Putnam Competition (2022) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): giao điểm đường thẳng với ln(1+x^2), số hệ số âm tối đa của p(x)^2, chu kỳ dãy Lyness mod p, kỳ vọng tổng dừng đều, trò chơi domino trên hàng 2022 ô, tổng độ dài đoạn lũy thừa lẻ, tính khác 0 hệ số e^{P(x)}, tập hữu hạn đóng tích có hướng, tô màu khoảng cách trên R^+, bộ ba cấp số cộng vòng, xác suất cực đại tổng rời rạc đối xứng, phương trình hàm f(xf(y))+f(yf(x))=1+f(x+y). Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): line intersecting ln(1+x^2), max negative coefficients of p(x)^2, Lyness recurrence mod p, stopped geometric sum expectation, domino game on 2022 squares, odd-power interval lengths, nonzero coefficients of e^{P(x)}, cross-product closed sets, distance recoloring on R^+, cyclic 3-term APs, symmetric discrete sum mode, functional equation f(xf(y))+f(yf(x))=1+f(x+y). With original solutions/sketches."
+  - slug: putnam-2021
+    url: /de-thi/putnam/putnam-2021/
+    year: 2021
+    edition: 82
+    badge: "Putnam lần thứ 82 · 04/12/2021"
+    badge_en: "82nd Putnam · 4 Dec 2021"
+    title: "Kỳ thi Putnam lần thứ 82 (2021) — A1 đến B6"
+    title_en: "The 82nd Putnam Competition (2021) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): châu chấu bước dài 5 tới (2021,2021), giới hạn ((x+1)^{r+1}-x^{r+1})^{1/r}, tứ diện đều nguyên nội tiếp mặt cầu, tích phân kép đối xứng, chia hết tổng lũy thừa mod 2021, tính hợp số P(2) của đa thức 0-1, xác suất hình vuông không phủ góc lưới, cực đại chuỗi AM-GM có trọng số, tích phân yh_x-xh_y trên hình tròn, dư của prod k^k theo số Fibonacci, ma trận rất lẻ, kỳ vọng trung vị lặp 3^{2021}. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): length-5 grasshopper hops, limit of ((x+1)^{r+1}-x^{r+1})^{1/r}, integer regular tetrahedra on spheres, symmetric double integral, power sums mod 2021, compositeness of P(2) for 0-1 polynomials, square avoiding lattice corners, weighted AM-GM series, integral of yh_x-xh_y on a disk, remainder of prod k^k mod F_m, very odd matrices, iterated median lower bound. With original solutions/sketches."
+  - slug: putnam-2020
+    url: /de-thi/putnam/putnam-2020/
+    year: 2020
+    edition: 81
+    badge: "Putnam lần thứ 81 · 20/02/2021"
+    badge_en: "81st Putnam · 20 Feb 2021"
+    title: "Kỳ thi Putnam lần thứ 81 (2020) — A1 đến B6"
+    title_en: "The 81st Putnam Competition (2020) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): số toàn chữ số 1-0 chia hết cho 2020, tổng nhị thức 2^{k-j}C(k+j,j), chuỗi sum a_n^2 với a_n=sin(a_{n-1}), tô đen ô trắng ngẫu nhiên, biểu diễn tổng số Fibonacci phân biệt, chặn trên chuỗi lượng giác Fourier sóng vuông, tổng (-1)^{d(k)}k^3 mod 2020, trò chơi dịch chốt 1 chiều, kỳ vọng số lần cắt đều dưới delta, trung bình 1/(1+sum 3^{s_j}) trên đường đi Dyck, bất đẳng thức số phức đơn vị, tổng dấu phần nguyên k(sqrt(2)-1). Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): 1-0 numbers divisible by 2020, binomial sum 2^{k-j}C(k+j,j), divergence of sin iterates squared, random black-neighbor coloring, distinct Fibonacci sum representations, trigonometric Fejér-like supremum, (-1)^{d(k)}k^3 mod 2020, peg-sliding game, uniform shrinking stopping time, cyclic average of 1/(1+sum 3^{s_j}), unit-circle complex inequality, Sturmian partial sums for sqrt(2)-1. With original solutions/sketches."
