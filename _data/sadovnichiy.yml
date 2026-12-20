@@ -157,3 +157,47 @@ chapters:
     problems: 38
     summary: "38 bài (328–365): Cayley–Hamilton, lũy thừa ma trận, định thức Sylvester/Smith/Vandermonde, giao hoán tử, vết và giá trị riêng."
     summary_en: "38 problems (328–365): Cayley–Hamilton, matrix powers, Sylvester/Smith/Vandermonde determinants, commutators, trace, and eigenvalues."
+  - slug: ch1-algebra
+    url: /tuyen-tap/sadovnichiy/ch1-algebra/
+    year: 1978
+    badge: "Ch. I.11"
+    badge_en: "Ch. I.11"
+    title: "Chương I — Hệ PT, nhóm, trường và KG tuyến tính (Bài 366–375)"
+    title_en: "Chapter I — Systems, Groups, Fields & Linear Spaces (Problems 366–375)"
+    title_ru: "Системы уравнений, группы, поля, линейные пространства"
+    problems: 10
+    summary: "10 bài (366–375): hệ tuyến tính tham số, nhóm, đại số hữu hạn chiều không ước không, trường đặc số dương và vành không lũy linh."
+    summary_en: "10 problems (366–375): parametric linear systems, groups, division-like finite-dimensional algebras, positive characteristic fields, and reduced rings."
+  - slug: ch1-number-theory
+    url: /tuyen-tap/sadovnichiy/ch1-number-theory/
+    year: 1978
+    badge: "Ch. I.12"
+    badge_en: "Ch. I.12"
+    title: "Chương I — Lý thuyết số và tổ hợp (Bài 376–388)"
+    title_en: "Chapter I — Number Theory and Combinatorics (Problems 376–388)"
+    title_ru: "Теория чисел и комбинаторика"
+    problems: 13
+    summary: "13 bài (376–388): tính vô tỉ, điểm nguyên, hàm Euler/sigma, tổng năm lập phương, xích cộng và khoảng cách hoán vị."
+    summary_en: "13 problems (376–388): irrationality, lattice points, Euler/sigma functions, sums of five cubes, addition chains, and permutation metrics."
+  - slug: ch1-geometry
+    url: /tuyen-tap/sadovnichiy/ch1-geometry/
+    year: 1978
+    badge: "Ch. I.13"
+    badge_en: "Ch. I.13"
+    title: "Chương I — Hình học (Bài 389–438)"
+    title_en: "Chapter I — Geometry (Problems 389–438)"
+    title_ru: "Геометрия"
+    problems: 50
+    summary: "50 bài (389–438): cực trị hình học, đường bậc hai, tiếp tuyến, hình học vectơ, tôpô phẳng và hình học lồi."
+    summary_en: "50 problems (389–438): geometric extrema, conics, tangents, vector geometry, plane topology, and convex geometry."
+  - slug: ch1-probability
+    url: /tuyen-tap/sadovnichiy/ch1-probability/
+    year: 1978
+    badge: "Ch. I.14"
+    badge_en: "Ch. I.14"
+    title: "Chương I — Lý thuyết xác suất (Bài 439–450)"
+    title_en: "Chapter I — Probability Theory (Problems 439–450)"
+    title_ru: "Теория вероятностей"
+    problems: 12
+    summary: "12 bài (439–450): nghịch lý ngày sinh, Bayes, xích Markov giải cờ vua, chọn mẫu không hoàn lại, xác suất hình học và ma trận trên Z₂."
+    summary_en: "12 problems (439–450): birthday problem, Bayes, Markov chess tournament, hypergeometric sampling, geometric probability, and matrices over Z₂."
