@@ -242,3 +242,58 @@ exams:
     problems: 12
     summary: "12 bài (A1–B6): biểu diễn tổng 2^r 3^s không chia hết nhau, hành trình quân xe trên lưới n×3, nghiệm g'(z)=0 trên đường tròn đơn vị, ma trận con toàn 1 trong ma trận Hadamard, tích phân ln(x+1)/(x^2+1), xác suất đa giác nội tiếp có góc nhọn, đa thức triệt tiêu tại (floor(a), floor(2a)), nghiệm nguyên k_1+...+k_n=5n−4 và sum 1/k_i=1, phương trình vi phân hàm f'(a/x)=x/f(x), đối xứng f(m,n)=f(n,m) số điểm lưới L1, đa thức điều hòa chia hết cho sum x_i^2, tổng dấu hoán vị theo số điểm cố định. Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–B6): antichain 2^r 3^s sums, rook tours on an n×3 grid, unit-circle roots of g'(z)=0, all-1 submatrix in Hadamard matrices, integral of ln(x+1)/(x^2+1), acute-angle probability for random cyclic n-gon, polynomial vanishing on (floor(a), floor(2a)), integer solutions to sum k_i=5n−4 and sum 1/k_i=1, functional ODE f'(a/x)=x/f(x), symmetry f(m,n)=f(n,m) of L1 lattice points, harmonic polynomial divisible by sum x_i^2, signed fixed-point permutation sum. With original solutions/sketches."
+  - slug: putnam-2004
+    url: /de-thi/putnam/putnam-2004/
+    year: 2004
+    edition: 65
+    badge: "Putnam lần thứ 65 · 04/12/2004"
+    badge_en: "65th Putnam · 4 Dec 2004"
+    title: "Kỳ thi Putnam lần thứ 65 (2004) — A1 đến B6"
+    title_en: "The 65th Putnam Competition (2004) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): tỷ lệ ném phạt 80%, đơn điệu diện tích tam giác nhọn, định thức cấp 2 cho dãy giai thừa kép (n−1)!!, đồng nhất thức phân cực tích x_1...x_n, số miền đơn sắc bàn cờ > mn/8, bất đẳng thức phương sai tích phân hai lớp, tổng riêng nguyên của nghiệm hữu tỉ, bất đẳng thức (m+n)!/(m+n)^{m+n}, giới hạn chu vi bằng diện tích, hợp thành n phép quay quanh tâm lưới, giới hạn tích vô hạn 2/e, mật độ tiệm cận tập hiệu có khoảng cách không bị chặn. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): 80% free-throw average, acute triangle area monotonicity, 2×2 determinant giving (n−1)!!, polarization identity for x_1...x_n, checkerboard monochromatic regions > mn/8, 2D integral variance inequality, integer partial sums of rational roots, (m+n)!/(m+n)^{m+n} inequality, perimeter-equals-area limit, composition of n lattice rotations, infinite product limit 2/e, zero density from unbounded difference gaps. With original solutions/sketches."
+  - slug: putnam-2003
+    url: /de-thi/putnam/putnam-2003/
+    year: 2003
+    edition: 64
+    badge: "Putnam lần thứ 64 · 06/12/2003"
+    badge_en: "64th Putnam · 6 Dec 2003"
+    title: "Kỳ thi Putnam lần thứ 64 (2003) — A1 đến B6"
+    title_en: "The 64th Putnam Competition (2003) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): phân hoạch cân bằng thành n tổng, bất đẳng thức Minkowski trung bình nhân, cực tiểu |sin+cos+tan+cot+sec+csc| = 2√2−1, bất đẳng thức biệt thức tam thức bậc hai, song ánh đường Dyck quay về chẵn/lẻ, phân hoạch Thue–Morse r_A = r_B, đa thức hạng 3 không phân tích được 1+xy+x^2y^2, dãy trung bình láng giềng x_n < 2/n, đồng nhất thức n! qua BCNN, tích hai nghiệm hữu tỉ của đa thức bậc 4, diện tích tam giác đều trên đường tròn đơn vị, bất đẳng thức tích phân hai lớp |f(x)+f(y)|. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): n balanced partitions, geometric-mean Minkowski inequality, minimum of |sin+cos+tan+cot+sec+csc| = 2√2−1, quadratic discriminant domination, Dyck path odd-return bijection, Thue–Morse r_A = r_B partition, rank-3 non-factorability of 1+xy+x^2y^2, neighbor-averaging bound x_n < 2/n, lcm factorization of n!, rational product of two quartic roots, equilateral triangle area on unit circle, double-integral bound for |f(x)+f(y)|. With original solutions/sketches."
+  - slug: putnam-2002
+    url: /de-thi/putnam/putnam-2002/
+    year: 2002
+    edition: 63
+    badge: "Putnam lần thứ 63 · 07/12/2002"
+    badge_en: "63rd Putnam · 7 Dec 2002"
+    title: "Kỳ thi Putnam lần thứ 63 (2002) — A1 đến B6"
+    title_en: "The 63rd Putnam Competition (2002) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): đa thức đạo hàm bậc n tại x=1 bằng (−k)^n n!, 4 trong 5 điểm trên bán cầu đóng, tính chẵn của T_n − n qua phép đối hợp, trò chơi định thức 3×3 (Player 0 thắng), dãy Stern sinh mọi số hữu tỉ dương, hội tụ sum 1/f(n) khi và chỉ khi b=2, bình Pólya xác suất 1/99, trò chơi đánh dấu đỉnh đa diện bậc 3, chặn hai phía cho 1/e − (1−1/n)^n, chiến lược đoán lượt lẻ > 2/3, số đối xứng 3 chữ số trong 2002 cơ số, định thức Moore modulo p. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): n-th derivative polynomial P_n(1)=(−k)^n n!, 4 of 5 points on a closed hemisphere, parity of T_n − n via involution, Determinant Tic-Tac-Toe (Player 0 wins), Stern's diatomic sequence, convergence of sum 1/f(n) iff b=2, Pólya urn probability 1/99, cubic polyhedron signing game, tight bounds on 1/e − (1−1/n)^n, odd-turn guessing strategy > 2/3, 3-digit palindrome in 2002 bases, Moore determinant mod p. With original solutions/sketches."
+  - slug: putnam-2001
+    url: /de-thi/putnam/putnam-2001/
+    year: 2001
+    edition: 62
+    badge: "Putnam lần thứ 62 · 01/12/2001"
+    badge_en: "62nd Putnam · 1 Dec 2001"
+    title: "Kỳ thi Putnam lần thứ 62 (2001) — A1 đến B6"
+    title_en: "The 62nd Putnam Competition (2001) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): phép toán (a*b)*a=b suy ra a*(b*a)=b, xác suất số mặt ngửa lẻ n/(2n+1), khả quy của P_m(x) khi m=k^2 hoặc 2k^2, diện tích tam giác RST bằng (7−3√5)/4, nghiệm duy nhất a^{n+1}−(a+1)^n=2001 là (13,2), cung parabol độ dài >4 trong đường tròn đơn vị, bảng màu đỏ-đen có tổng hàng bằng cột, hệ (x+y)^5=3 và (x−y)^5=1, tổng hàm số nguyên gần căn nhất bằng 3, giao ảnh lặp f^{(n)}(S) rỗng, phương trình hàm liên tục g(g(x))=ag(x)+bx, bao lồi trên cho dãy a_n/n → 0. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): (a*b)*a=b implies a*(b*a)=b, odd heads probability n/(2n+1), reducibility of P_m(x) iff m=k^2 or 2k^2, triangle RST area (7−3√5)/4, unique solution (13,2) to a^{n+1}−(a+1)^n=2001, parabola arc > 4 inside unit circle, balanced red-black grid sums, system (x+y)^5=3 and (x−y)^5=1, nearest-integer-to-sqrt sum equals 3, empty nested intersection of f^{(n)}(S), continuous g(g(x))=ag(x)+bx, upper convex hull for a_n/n → 0. With original solutions/sketches."
+  - slug: putnam-2000
+    url: /de-thi/putnam/putnam-2000/
+    year: 2000
+    edition: 61
+    badge: "Putnam lần thứ 61 · 02/12/2000"
+    badge_en: "61st Putnam · 2 Dec 2000"
+    title: "Kỳ thi Putnam lần thứ 61 (2000) — A1 đến B6"
+    title_en: "The 61st Putnam Competition (2000) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): miền giá trị tổng bình phương (0, A^2), vô hạn bộ ba số liên tiếp là tổng hai số chính phương, diện tích bát giác nội tiếp cực đại 3√5, hội tụ tích phân sin(x)sin(x^2), khoảng cách điểm lưới trên đường tròn ≥ r^{1/3}, chu kỳ quỹ đạo đa thức nguyên ≤ 2, ít nhất 4N/7 tổ hợp tuyến tính lẻ, tính nguyên của (gcd(m,n)/n)C(n,m), số nghiệm đạo hàm cấp k tiến tới 2N, phương trình hàm f(2x^2−1)=2xf(x), ô tự động cộng modulo 2 trên F_2[x], tam giác đều trong siêu lập phương {±1}^n. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): range (0, A^2) of sum of squares, infinitely many consecutive 2-square triples, max inscribed octagon area 3√5, convergence of ∫sin(x)sin(x^2)dx, lattice points on a circle at distance ≥ r^{1/3}, integer polynomial orbit period ≤ 2, at least 4N/7 odd linear combinations, integrality of (gcd(m,n)/n)C(n,m), derivative zero count N_k → 2N, functional equation f(2x^2−1)=2xf(x), mod-2 cellular automaton over F_2[x], equilateral triangle in {±1}^n. With original solutions/sketches."
