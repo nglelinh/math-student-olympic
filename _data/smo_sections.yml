@@ -3,18 +3,16 @@ sections:
     label: "Tạp chí"
     title: "Tạp chí và tuyển tập định kỳ"
     url: /tap-chi/
-    summary: "Математическое просвещение (Khai sáng Toán học) và Kvant (Квант)."
+    summary: "Khai sáng Toán học (Математическое просвещение) và Kvant (Квант)."
     items:
-      - title: "Математическое просвещение (Khai sáng Toán học)"
+      - title: "Khai sáng Toán học (Математическое просвещение)"
+        title_en: "Mathematical Enlightenment (Математическое просвещение)"
         source: "Trung tâm Giáo dục Toán học Liên tục Moscow (MCCME)"
-        status: "18 bài"
         url: /tap-chi/matpros/
         note: "Có chuyên mục đăng đề thi và lời giải Olympic Toán sinh viên cấp khoa, cấp trường và toàn Nga theo từng năm."
       - title: "Kvant (Квант)"
         source: "Tạp chí Kvant"
         source_en: "Kvant magazine"
-        status: "Site riêng"
-        status_en: "Separate site"
         url: "https://math-kvant.pages.dev"
         external: true
         note: "Các chuyên đề mở rộng về Giải tích, Đại số tuyến tính và Tổ hợp cho sinh viên năm nhất, năm hai."
@@ -28,16 +26,12 @@ sections:
         title_en: "Faculty of Mechanics and Mathematics, Moscow State University (Mechmat MGU)"
         source: "Đại học Quốc gia Moscow"
         source_en: "Moscow State University"
-        status: "23 đề (6 Hình học & Tôpô, 17 Đại số 2006–2026)"
-        status_en: "23 exams (6 Geometry & Topology, 17 Algebra 2006–2026)"
         url: /de-thi/mechmat-mgu/
-        note_en: "Exams since 2001, organised by analysis, algebra, geometry and topology, differential equations and probability. Batches 1–5: Geometry and Topology 2011, 2012, 2015, 2016, 2017 and 2019, Algebra 2006, 2017, 2018, 2019, 2023, 2024, 2025 and 2026. The 2006 Geometry and Topology paper is in the journal section."
+        note_en: "Exams since 2001, organised by analysis, algebra, geometry and topology, differential equations and probability: Geometry and Topology 2011, 2012, 2015, 2016, 2017 and 2019, Algebra 2006, 2017, 2018, 2019, 2023, 2024, 2025 and 2026. The 2006 Geometry and Topology paper is in the journal section."
         note: "Đề thi từ năm 2001, chia theo Giải tích, Đại số, Hình học và Tôpô, Phương trình vi phân, Xác suất."
       - title: "Viện Vật lý và Công nghệ Moscow (MIPT)"
         title_en: "Moscow Institute of Physics and Technology (MIPT)"
         source: "MIPT"
-        status: "Hoàn tất 100% (26 đề: 2012–2026, 166 vị trí bài)"
-        status_en: "100% complete (26 exams: 2012–2026, 166 problem slots)"
         url: /de-thi/mipt/
         note: "Đề thi Olympic Toán sinh viên truyền thống của MIPT (tháng 5 và tháng 12 hằng năm) kèm lời giải chính thức."
         note_en: "Traditional MIPT student mathematics olympiad exams (May and December) with official solutions."
@@ -45,8 +39,6 @@ sections:
         title_en: "Saint Petersburg State University (SPbSU)"
         source: "SPbSU / Hội Toán học Saint Petersburg"
         source_en: "SPbSU / St. Petersburg Mathematical Society"
-        status: "Hoàn tất 100% (9 kỳ thi: 1987–2015, 160 bài)"
-        status_en: "100% complete (9 contests: 1987–2015, 160 problems)"
         url: /de-thi/spbsu/
         note: "Trọn bộ 9 cuộc thi Toán học sinh viên mang tính nghiên cứu tại nhà do Khoa Toán – Cơ SPbSU và Hội Toán học Saint Petersburg tổ chức (1987–2015)."
         note_en: "Complete archive of 9 take-home research-style student mathematics contests organised by SPbSU Math-Mech and the St. Petersburg Mathematical Society (1987–2015)."
@@ -54,8 +46,6 @@ sections:
         title_en: "International Mathematics Competition for University Students (IMC)"
         source: "Ban tổ chức IMC"
         source_en: "IMC organisers"
-        status: "Hoàn tất 100% (66 đề: 1994–2026, 354 bài)"
-        status_en: "100% complete (66 exams: 1994–2026, 354 problems)"
         url: /de-thi/imc/
         note: "Đề thi và tài liệu ôn luyện IMC."
         note_en: "IMC problems and preparation material."
@@ -63,8 +53,6 @@ sections:
         title_en: "Vietnam National Student Mathematics Olympiad"
         source: "Ban tổ chức kỳ thi"
         source_en: "Competition organisers"
-        status: "32 đề (2016–2019, 2022–2025)"
-        status_en: "32 exams (2016–2019, 2022–2025)"
         url: /de-thi/olympic-sinh-vien-viet-nam/
         note: "Đề thi chính thức bậc đại học (Đại số, Giải tích, Bảng A và B) kèm hướng dẫn giải, lấy từ các cuốn kỷ yếu của kỳ thi."
         note_en: "Official university-level exams (Algebra and Analysis, Divisions A and B) with solutions, from the competition proceedings."
@@ -72,8 +60,6 @@ sections:
         title_en: "William Lowell Putnam Mathematical Competition"
         source: "MAA / Putnam Archive"
         source_en: "MAA / Putnam Archive"
-        status: "12 kỳ (2015–2026, 144 bài)"
-        status_en: "12 editions (2015–2026, 144 problems)"
         url: /de-thi/putnam/
         note: "Kỳ thi Toán sinh viên danh giá nhất Bắc Mỹ. Phiên bản 2026 lần đầu áp dụng cấu trúc 4 buổi thi (A, B, C, D) kèm lời giải biên soạn riêng."
         note_en: "North America's premier undergraduate math competition. The 2026 edition debuts the 4-session format (A, B, C, D) with original solution write-ups."
@@ -87,8 +73,6 @@ sections:
         title_en: "Student Mathematics Olympiad Problems — SPbPU (E. A. Yanovich, 2009)"
         source: "Đại học Bách khoa Saint Petersburg (SPbPU)"
         source_en: "Saint Petersburg State Polytechnical University (SPbPU)"
-        status: "Hoàn tất 100% (đợt 1–7: 165 bài + 37 công thức & định lý)"
-        status_en: "100% complete (batches 1–7: 165 problems + 37 formulas & theorems)"
         url: /tuyen-tap/spbpu-yanovich/
         note: "Đề thi và lời giải chi tiết Olympic Toán sinh viên SPbPU và liên trường kỹ thuật Saint Petersburg (2004–2008), tập trung vào Giải tích, Đại số tuyến tính, chuỗi số và định thức."
         note_en: "Problems and detailed solutions from the SPbPU and Saint Petersburg technical university student olympiads (2004–2008), covering analysis, linear algebra, series and determinants."
@@ -96,8 +80,6 @@ sections:
         title_en: "Kazan Student Mathematics Olympiads — KFU (I. S. Grigoryeva, 2011)"
         source: "Đại học Tổng hợp Liên bang Kazan (KFU)"
         source_en: "Kazan Federal University (KFU)"
-        status: "Hoàn tất 100% (11 đề: 1999, 2001–2010, 89 bài kèm lời giải)"
-        status_en: "100% complete (11 exams: 1999, 2001–2010, 89 solved problems)"
         url: /tuyen-tap/kfu-grigoryeva/
         note: "Tuyển tập 11 năm đề thi Olympic Toán sinh viên Lobachevsky tại Kazan (1999, 2001–2010) kèm đáp số, gợi ý và lời giải."
         note_en: "Collection of 11 years of the Lobachevsky Student Mathematics Olympiads in Kazan (1999, 2001–2010) with answers, hints and solutions."
@@ -105,8 +87,6 @@ sections:
         title_en: "IMC Preparation Material — A Brief IMC Training (M. A. Daas, Leiden, 2024)"
         source: "Viện Toán học Leiden (Michael A. Daas)"
         source_en: "Mathematical Institute Leiden (Michael A. Daas)"
-        status: "Hoàn tất 100% (12 chương: 27 ví dụ + 609 bài tập & đề IMC)"
-        status_en: "100% complete (12 chapters: 27 examples + 609 exercises & IMC problems)"
         url: /tuyen-tap/imc-training/
         note: "Giáo trình ôn luyện IMC 12 chương (99 trang) gồm lý thuyết trọng tâm, 27 ví dụ giải mẫu, 362 bài tập tự luyện và 247 bài toán IMC (Giải tích, Đại số, Đại số tuyến tính, Số học, Tổ hợp)."
         note_en: "12-chapter IMC training textbook (99 pages) covering core theory, 27 worked examples, 362 exercises, and 247 curated IMC problems (Analysis, Algebra, Linear Algebra, Number Theory, Combinatorics)."
@@ -114,8 +94,6 @@ sections:
         title_en: "Student Mathematics Olympiad Problems (V. A. Sadovnichiy, A. S. Podkolzin, 1978)"
         source: "V. A. Sadovnichiy, A. S. Podkolzin (Москва, «Наука», 1978)"
         source_en: "V. A. Sadovnichiy, A. S. Podkolzin (Moscow, Nauka, 1978)"
-        status: "Hoàn tất 100% — 560/560 bài (Chương I–III)"
-        status_en: "100% complete — 560/560 problems (Chapters I–III)"
         url: /tuyen-tap/sadovnichiy/
-        note: "Đã hoàn tất 100% cả 560 bài (208 trang) song ngữ VI/EN: Chương I (bài 1–450, 14 mục), Chương II (bài 451–514, kèm lời giải đầy đủ), Chương III (bài 515–560, kèm 23 lời giải bài lẻ)."
-        note_en: "100% complete (560 problems, 208 pages, bilingual VI/EN): Chapter I (1–450, 14 sections), Chapter II (451–514, full solutions), Chapter III (515–560, 23 odd-numbered book solutions)."
+        note: "Tuyển tập 560 bài (208 trang) song ngữ VI/EN: Chương I (bài 1–450, 14 mục), Chương II (bài 451–514, kèm lời giải đầy đủ), Chương III (bài 515–560, kèm 23 lời giải bài lẻ)."
+        note_en: "560 problems (208 pages), bilingual VI/EN: Chapter I (1–450, 14 sections), Chapter II (451–514, full solutions), Chapter III (515–560, 23 odd-numbered book solutions)."

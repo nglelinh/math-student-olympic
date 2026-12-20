@@ -39,7 +39,7 @@
       {% endfor %}
       {% if site.data.matpros.articles.size > 0 %}
       <a class="sidebar-nav-item{% if page.url contains '/tap-chi/matpros/' %} active{% endif %}" href="{% if page.lang == 'en' %}{{ '/en/tap-chi/matpros/' | relative_url }}{% else %}{{ '/tap-chi/matpros/' | relative_url }}{% endif %}">
-        <span class="sidebar-nav-label">Математическое просвещение</span>
+        <span class="sidebar-nav-label">{% if page.lang == 'en' %}Mathematical Enlightenment{% else %}Khai sáng Toán học{% endif %}</span>
       </a>
       {% endif %}
       <a class="sidebar-nav-item{% if page.url == '/nguon/' %} active{% endif %}" href="{{ '/nguon/' | relative_url }}">

@@ -11,9 +11,9 @@ permalink: /tuyen-tap/sadovnichiy/
 
 Cuốn *Задачи студенческих олимпиад по математике* của **V. A. Sadovnichiy** và **A. S. Podkolzin** (Москва, «Наука», 1978, 208 trang, 560 bài toán) là một trong những tuyển tập kinh điển về đề thi Olympic Toán sinh viên Liên Xô.
 
-- **Chương I** (bài 1–450): Đề thi Olympic sinh viên tại các trường đại học (vòng I) — **đã hoàn tất 100% (450 bài, 14 chủ đề)**.
-- **Chương II** (bài 451–514): Đề thi Olympic Toán sinh viên Toàn Liên Xô (vòng II, 1975–1977) — **đã hoàn tất 100% (64 bài, toàn bộ có lời giải đầy đủ)**.
-- **Chương III** (bài 515–560): Bài toán các cuộc thi sinh viên và các bài toán khác — **đã hoàn tất 100% (46 bài, 23 lời giải bài lẻ theo sách gốc)**.
+- **Chương I** (bài 1–450): Đề thi Olympic sinh viên tại các trường đại học (vòng I).
+- **Chương II** (bài 451–514): Đề thi Olympic Toán sinh viên Toàn Liên Xô (vòng II, 1975–1977).
+- **Chương III** (bài 515–560): Bài toán các cuộc thi sinh viên và các bài toán khác.
 
 ## Toàn bộ 560 bài
 
