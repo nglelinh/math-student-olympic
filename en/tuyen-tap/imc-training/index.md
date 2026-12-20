@@ -9,7 +9,7 @@ permalink: /en/tuyen-tap/imc-training/
   <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/en/tuyen-tap/' | relative_url }}">Collections</a> / <strong>IMC Training</strong>
 </nav>
 
-*A Brief IMC Training* by **Michael A. Daas** (Mathematical Institute Leiden, December 11, 2024, 99 pages) is a structured preparation textbook for the **International Mathematics Competition for University Students (IMC)**, adapted from the Dutch university training syllabi in Amsterdam, Utrecht, and Leiden. All **12 chapters**—covering concise theory notes, **27 worked examples**, **362 exercises**, and **247 curated IMC problems** (**609 problems** in total)—are 100% digitized in Vietnamese and English with verified LaTeX.
+*A Brief IMC Training* by **Michael A. Daas** (Mathematical Institute Leiden, December 11, 2024, 99 pages) is a structured preparation textbook for the **International Mathematics Competition for University Students (IMC)**, adapted from the Dutch university training syllabi in Amsterdam, Utrecht, and Leiden. All **12 chapters**—covering concise theory notes, **27 worked examples**, **362 exercises**, and **247 curated IMC problems** (**609 problems** in total)—are available in full in Vietnamese and English.
 
 ## All 12 chapters
 

@@ -12,7 +12,7 @@ permalink: /en/de-thi/
 <p>Exams of Russian universities, the International Mathematics Competition for University Students (IMC) and the Vietnam Student Mathematics Olympiad.</p>
   
 
-This section is being digitized. The first batch of the archive of the Faculty of Mechanics and Mathematics of Moscow State University (Mechmat MGU) is available; the other sources are being prepared.
+This section is being expanded. The first batch of the archive of the Faculty of Mechanics and Mathematics of Moscow State University (Mechmat MGU) is available; the other sources are being prepared.
 
 <div class="thtt-issue-grid">
 {% assign sec = site.data.smo_sections.sections | where: "slug", "de-thi" | first %}

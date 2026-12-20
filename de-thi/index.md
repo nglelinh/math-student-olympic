@@ -12,7 +12,7 @@ permalink: /de-thi/
 <p>Đề thi của các đại học Nga, Olympic Toán Sinh viên Quốc tế (IMC) và Olympic Toán Sinh viên toàn quốc Việt Nam.</p>
   
 
-Mục này đang được số hóa. Kho đề của Khoa Toán – Cơ, Đại học Quốc gia Moskva (Mechmat MGU) đã có đợt đầu; các nguồn khác đang được chuẩn bị.
+Mục này đang được bổ sung. Kho đề của Khoa Toán – Cơ, Đại học Quốc gia Moskva (Mechmat MGU) đã có đợt đầu; các nguồn khác đang được chuẩn bị.
 
 <div class="thtt-issue-grid">
 {% assign sec = site.data.smo_sections.sections | where: "slug", "de-thi" | first %}

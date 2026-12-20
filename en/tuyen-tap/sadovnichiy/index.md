@@ -15,7 +15,7 @@ permalink: /en/tuyen-tap/sadovnichiy/
 - **Chapter II** (problems 451–514): All-Union Student Mathematics Olympiads (Round II, 1975–1977) — **100% complete (64 problems, all with full solutions)**.
 - **Chapter III** (problems 515–560): Student contest problems and miscellaneous problems — **100% complete (46 problems, 23 odd-numbered solutions from the book)**.
 
-## All 560 digitized problems
+## All 560 problems
 
 <div class="thtt-issue-grid">
 {% for a in site.data.sadovnichiy.chapters %}
@@ -30,4 +30,4 @@ permalink: /en/tuyen-tap/sadovnichiy/
 {% endfor %}
 </div>
 
-Each exam page requires signing in. All **560 problems** (Chapters I–III) are presented bilingually in Vietnamese and English with LaTeX typesetting. Chapter II includes full solutions for all 64 problems (with step-by-step derivations added for problems 493, 507, and 513), and Chapter III includes all 23 odd-numbered book solutions.
+All **560 problems** (Chapters I–III) are presented bilingually in Vietnamese and English. Chapter II includes full solutions for all 64 problems (with step-by-step derivations added for problems 493, 507, and 513), and Chapter III includes all 23 odd-numbered book solutions.

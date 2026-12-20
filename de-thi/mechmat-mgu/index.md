@@ -11,7 +11,7 @@ permalink: /de-thi/mechmat-mgu/
 
 Khoa Toán – Cơ của Đại học Quốc gia Moskva tổ chức Olympic Toán sinh viên toàn khoa và các Olympic theo bộ môn, trong đó có Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng (cho sinh viên năm thứ nhất và năm thứ hai) và Olympic Đại số sinh viên của Bộ môn Đại số cao cấp. Một số đề Olympic toàn khoa các năm 2001 và 2006–2011 đã được đăng trong tạp chí *Математическое просвещение* và đã có trong [mục tạp chí]({{ '/tap-chi/matpros/' | relative_url }}). Mục này dành cho các đề lấy từ trang của khoa và của các bộ môn.
 
-## Đề đã số hóa
+## Các đề
 
 ### Olympic Hình học và Tôpô (Bộ môn Hình học vi phân và ứng dụng)
 

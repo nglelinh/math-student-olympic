@@ -11,7 +11,7 @@ permalink: /de-thi/imc/
 
 Olympic Toán Sinh viên Quốc tế (International Mathematics Competition for University Students, IMC) là kỳ thi dành cho sinh viên đại học, tổ chức hằng năm từ năm 1994. Mỗi kỳ thi gồm hai ngày thi, mỗi ngày có 5 bài, với các chủ đề đại số, giải tích, tổ hợp và hình học. Ban tổ chức công bố đề thi và lời giải chính thức bằng tiếng Anh trên trang lưu trữ của IMC (imc-math.org.uk). Mục này đăng bản dịch tiếng Việt và bản tiếng Anh của các đề đó.
 
-## Đề đã số hóa
+## Các đề
 
 <div class="thtt-issue-grid">
 {% for a in site.data.imc.exams %}

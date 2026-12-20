@@ -11,7 +11,7 @@ permalink: /en/de-thi/imc/
 
 The International Mathematics Competition for University Students (IMC) is a competition for university students, held every year since 1994. Each competition has two competition days with 5 problems each, covering algebra, analysis, combinatorics and geometry. The organisers publish the problems and official solutions in English in the IMC archive (imc-math.org.uk). This section gives a Vietnamese translation and the English text of those papers.
 
-## Digitized exams
+## Exams
 
 <div class="thtt-issue-grid">
 {% for a in site.data.imc.exams %}

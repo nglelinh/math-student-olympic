@@ -11,7 +11,7 @@ permalink: /de-thi/putnam/
 
 **William Lowell Putnam Mathematical Competition** (gọi tắt là **Putnam**) là kỳ thi Toán sinh viên danh giá bậc nhất Bắc Mỹ do Hiệp hội Toán học Hoa Kỳ (MAA) tổ chức hằng năm. Mục này giới thiệu đề bài chính thức song ngữ Việt – Anh cùng lời giải/phác thảo chứng minh biên soạn riêng và dẫn nguồn tới [Putnam Archive của Kiran Kedlaya](https://kskedlaya.org/putnam-archive/) cho phần lời giải tham khảo đầy đủ.
 
-## Đề đã số hóa
+## Các đề
 
 <div class="thtt-issue-grid">
 {% for a in site.data.putnam.exams %}

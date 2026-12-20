@@ -9,9 +9,9 @@ permalink: /de-thi/spbsu/
   <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/de-thi/' | relative_url }}">Đề thi</a> / <strong>SPbSU</strong>
 </nav>
 
-Các cuộc thi Toán học Sinh viên tại Khoa Toán – Cơ, Đại học Tổng hợp Saint Petersburg (СПбГУ — SPbSU) được tổ chức dưới sự bảo trợ của Hội Toán học Saint Petersburg (`mathsoc.spb.ru/konkurs/`). Khác với kỳ thi tại phòng kéo dài vài giờ, đây là cuộc thi giải toán tại nhà mang tính nghiên cứu sâu — nhiều bài toán do các nhà toán học hàng đầu như A. M. Vershik, F. V. Petrov, K. P. Kokhas, A. A. Lodkin, A. I. Khrabrov đề xuất, nên không có tập lời giải chính thức. Mục này số hóa trọn bộ **9 kỳ thi chính thức giai đoạn 1987–2015** (160 bài toán song ngữ Việt – Anh).
+Các cuộc thi Toán học Sinh viên tại Khoa Toán – Cơ, Đại học Tổng hợp Saint Petersburg (СПбГУ — SPbSU) được tổ chức dưới sự bảo trợ của Hội Toán học Saint Petersburg (`mathsoc.spb.ru/konkurs/`). Khác với kỳ thi tại phòng kéo dài vài giờ, đây là cuộc thi giải toán tại nhà mang tính nghiên cứu sâu — nhiều bài toán do các nhà toán học hàng đầu như A. M. Vershik, F. V. Petrov, K. P. Kokhas, A. A. Lodkin, A. I. Khrabrov đề xuất, nên không có tập lời giải chính thức. Mục này giới thiệu trọn bộ **9 kỳ thi chính thức giai đoạn 1987–2015** (160 bài toán song ngữ Việt – Anh).
 
-## Các kỳ thi đã số hóa
+## Các kỳ thi
 
 <div class="thtt-issue-grid">
 {% for a in site.data.spbsu.exams %}

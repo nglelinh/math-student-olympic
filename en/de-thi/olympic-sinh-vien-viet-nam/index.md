@@ -11,7 +11,7 @@ permalink: /en/de-thi/olympic-sinh-vien-viet-nam/
 
 The Vietnam Student Mathematics Olympiad was initiated by the Vietnam Mathematical Society and is open to students of universities, colleges and academies across the country. At university level, each contestant sits one subject, Algebra or Analysis, and is placed in Division A or Division B according to the group of institutions. Each year the organisers publish proceedings containing the official exams, solutions and problems proposed by the participating institutions. This section gives the Vietnamese text and an English translation of the official university exams and their solutions.
 
-## Digitized exams
+## Exams
 
 <div class="thtt-issue-grid">
 {% for a in site.data.osv_vn.exams %}

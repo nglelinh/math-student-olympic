@@ -11,7 +11,7 @@ permalink: /en/de-thi/mechmat-mgu/
 
 The Faculty of Mechanics and Mathematics of Moscow State University holds an all-faculty student mathematics olympiad and olympiads organised by its departments, among them the Geometry and Topology Olympiad of the Department of Differential Geometry and Applications (for first- and second-year students) and the Student Algebra Olympiad of the Department of Higher Algebra. Some all-faculty olympiad papers from 2001 and 2006–2011 were published in the journal *Математическое просвещение* and are available in the [journal section]({{ '/en/tap-chi/matpros/' | relative_url }}). This section is for the exams taken from the pages of the faculty and its departments.
 
-## Digitized exams
+## Exams
 
 ### Geometry and Topology Olympiad (Department of Differential Geometry and Applications)
 

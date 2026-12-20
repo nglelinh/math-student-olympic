@@ -15,7 +15,7 @@ Cuốn *Задачи студенческих олимпиад по матема
 - **Chương II** (bài 451–514): Đề thi Olympic Toán sinh viên Toàn Liên Xô (vòng II, 1975–1977) — **đã hoàn tất 100% (64 bài, toàn bộ có lời giải đầy đủ)**.
 - **Chương III** (bài 515–560): Bài toán các cuộc thi sinh viên và các bài toán khác — **đã hoàn tất 100% (46 bài, 23 lời giải bài lẻ theo sách gốc)**.
 
-## Toàn bộ 560 bài đã số hóa
+## Toàn bộ 560 bài
 
 <div class="thtt-issue-grid">
 {% for a in site.data.sadovnichiy.chapters %}
@@ -30,4 +30,4 @@ Cuốn *Задачи студенческих олимпиад по матема
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Toàn bộ **560 bài toán** (Chương I–III) đã được số hóa song ngữ Việt–Anh và trình bày bằng công thức LaTeX chuẩn. Đối với Chương II, toàn bộ 64 bài đều kèm lời giải chi tiết (bổ sung đầy đủ lời giải cho bài 493, 507, 513 vốn chỉ có gợi ý/đáp số trong sách gốc); Chương III kèm 23 lời giải bài lẻ theo sách gốc.
+Toàn bộ **560 bài toán** (Chương I–III) được trình bày song ngữ Việt–Anh. Đối với Chương II, toàn bộ 64 bài đều kèm lời giải chi tiết (bổ sung đầy đủ lời giải cho bài 493, 507, 513 vốn chỉ có gợi ý/đáp số trong sách gốc); Chương III kèm 23 lời giải bài lẻ theo sách gốc.

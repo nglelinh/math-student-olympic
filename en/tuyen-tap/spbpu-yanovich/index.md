@@ -9,9 +9,9 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
   <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/en/tuyen-tap/' | relative_url }}">Collections</a> / <strong>SPbPU (Yanovich, 2009)</strong>
 </nav>
 
-*Задачи студенческих математических олимпиад* by E. A. Yanovich (Saint Petersburg State Polytechnical University — SPbPU, 2009, 96 pages) collects the problems and detailed solutions from the SPbPU student mathematics olympiads of 2004–2008 (Part 1), the Saint Petersburg inter-university technical student olympiads of 2004–2008 (Part 2), selected special formulas and theorems (Part 3), and self-study problems (Part 4). This section provides Vietnamese and English editions typeset in LaTeX.
+*Задачи студенческих математических олимпиад* by E. A. Yanovich (Saint Petersburg State Polytechnical University — SPbPU, 2009, 96 pages) collects the problems and detailed solutions from the SPbPU student mathematics olympiads of 2004–2008 (Part 1), the Saint Petersburg inter-university technical student olympiads of 2004–2008 (Part 2), selected special formulas and theorems (Part 3), and self-study problems (Part 4). This section provides Vietnamese and English editions.
 
-## Digitized chapters
+## Chapters
 
 <div class="thtt-issue-grid">
 {% for a in site.data.spbpu_yanovich.chapters %}
@@ -26,4 +26,4 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
 {% endfor %}
 </div>
 
-Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are now digitized: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). **100% of Yanovich (2009) is now digitized:** Parts 1–2 (10 exams, 103 solved problems, 2 SVG figures), Part 3 (37 formulas & theorems), and Part 4 (22 self-study + 40 problems from the 2009 All-Russian Internet Olympiad).
+Each chapter page requires signing in. All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are available: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). **100% of Yanovich (2009) is now available:** Parts 1–2 (10 exams, 103 solved problems, 2 SVG figures), Part 3 (37 formulas & theorems), and Part 4 (22 self-study + 40 problems from the 2009 All-Russian Internet Olympiad).

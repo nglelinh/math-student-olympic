@@ -11,7 +11,7 @@ permalink: /de-thi/olympic-sinh-vien-viet-nam/
 
 Kỳ thi Olympic Toán học Sinh viên Việt Nam do Hội Toán học Việt Nam khởi xướng, dành cho sinh viên các trường đại học, cao đẳng và học viện trong cả nước. Ở bậc đại học, thí sinh thi một môn: Đại số hoặc Giải tích, và được chia thành Bảng A và Bảng B theo nhóm trường. Mỗi năm ban tổ chức phát hành một cuốn kỷ yếu gồm đề thi chính thức, hướng dẫn giải và các bài đề xuất của các trường tham dự. Mục này đăng bản tiếng Việt và bản tiếng Anh của các đề thi chính thức bậc đại học cùng hướng dẫn giải.
 
-## Đề đã số hóa
+## Các đề
 
 <div class="thtt-issue-grid">
 {% for a in site.data.osv_vn.exams %}

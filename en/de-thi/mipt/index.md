@@ -11,7 +11,7 @@ permalink: /en/de-thi/mipt/
 
 The Moscow Institute of Physics and Technology (MIPT / МФТИ) holds traditional student mathematics olympiads twice a year (May and December) in Dolgoprudny, featuring deep problems in real and complex analysis, linear algebra, convex geometry, combinatorics, and topology. This section presents bilingual Vietnamese and English editions of the official problem sets and solutions from the MIPT organisers' archive (`rkarasev.ru`).
 
-## Digitized exams
+## Exams
 
 <div class="thtt-issue-grid">
 {% for a in site.data.mipt.exams %}

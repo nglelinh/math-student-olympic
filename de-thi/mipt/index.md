@@ -9,9 +9,9 @@ permalink: /de-thi/mipt/
   <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/de-thi/' | relative_url }}">Đề thi</a> / <strong>MIPT</strong>
 </nav>
 
-Viện Vật lý và Công nghệ Moskva (МФТИ — MIPT) tổ chức Olympic Toán sinh viên truyền thống hai đợt mỗi năm (tháng 5 và tháng 12) tại Dolgoprudny, với các bài toán giàu chiều sâu về giải tích thực và phức, đại số tuyến tính, hình học lồi, tổ hợp và tôpô. Mục này số hóa song ngữ Việt – Anh các đề thi và lời giải chính thức từ kho lưu trữ của ban tổ chức MIPT (`rkarasev.ru`).
+Viện Vật lý và Công nghệ Moskva (МФТИ — MIPT) tổ chức Olympic Toán sinh viên truyền thống hai đợt mỗi năm (tháng 5 và tháng 12) tại Dolgoprudny, với các bài toán giàu chiều sâu về giải tích thực và phức, đại số tuyến tính, hình học lồi, tổ hợp và tôpô. Mục này giới thiệu song ngữ Việt – Anh các đề thi và lời giải chính thức từ kho lưu trữ của ban tổ chức MIPT (`rkarasev.ru`).
 
-## Đề đã số hóa
+## Các đề
 
 <div class="thtt-issue-grid">
 {% for a in site.data.mipt.exams %}

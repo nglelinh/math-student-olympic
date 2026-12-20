@@ -11,7 +11,7 @@ permalink: /en/de-thi/putnam/
 
 The **William Lowell Putnam Mathematical Competition** is the premier annual undergraduate mathematics competition in North America, administered by the Mathematical Association of America (MAA). This section presents bilingual statements with concise original solutions/sketches, crediting the MAA for problem statements and linking to [Kiran Kedlaya's Putnam Archive](https://kskedlaya.org/putnam-archive/) for unofficial reference solutions.
 
-## Digitized exams
+## Exams
 
 <div class="thtt-issue-grid">
 {% for a in site.data.putnam.exams %}

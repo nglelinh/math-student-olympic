@@ -5,7 +5,7 @@ lang: vi
 permalink: /nguon/
 ---
 
-Danh sách các nguồn dự kiến số hóa cho trang Olympic Toán Sinh viên. Trang chỉ ghi lại tên nguồn; các liên kết đầy đủ được lưu trong tài liệu nội bộ của kho.
+Danh sách các nguồn tài liệu tham khảo cho trang Olympic Toán Sinh viên.
 
 ## Tạp chí và tuyển tập định kỳ
 

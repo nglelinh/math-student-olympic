@@ -9,9 +9,9 @@ permalink: /en/de-thi/spbsu/
   <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/en/de-thi/' | relative_url }}">Exams</a> / <strong>SPbSU</strong>
 </nav>
 
-The Student Mathematics Contests at the Faculty of Mathematics and Mechanics, Saint Petersburg State University (SPbSU / СПбГУ), are held under the auspices of the St. Petersburg Mathematical Society (`mathsoc.spb.ru/konkurs/`). Unlike timed in-person olympiads, these are take-home research-style competitions whose problems—proposed by leading mathematicians such as A. M. Vershik, F. V. Petrov, K. P. Kokhas, A. A. Lodkin, and A. I. Khrabrov—do not come with an official solutions booklet. This section digitizes the complete archive of **9 official contests (1987–2015)** (160 problems in bilingual Vietnamese and English).
+The Student Mathematics Contests at the Faculty of Mathematics and Mechanics, Saint Petersburg State University (SPbSU / СПбГУ), are held under the auspices of the St. Petersburg Mathematical Society (`mathsoc.spb.ru/konkurs/`). Unlike timed in-person olympiads, these are take-home research-style competitions whose problems—proposed by leading mathematicians such as A. M. Vershik, F. V. Petrov, K. P. Kokhas, A. A. Lodkin, and A. I. Khrabrov—do not come with an official solutions booklet. This section presents the complete archive of **9 official contests (1987–2015)** (160 problems in bilingual Vietnamese and English).
 
-## Digitized contests
+## Contests
 
 <div class="thtt-issue-grid">
 {% for a in site.data.spbsu.exams %}
