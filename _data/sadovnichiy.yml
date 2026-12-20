@@ -36,3 +36,14 @@ chapters:
     problems: 26
     summary: "26 bài (489–514): hàm hằng ngoại trừ hữu hạn điểm, nội suy Lagrange, dạng song tuyến tính, hàm sinh Fubini, dạng toàn phương nhị nguyên, đạo hàm thứ k của cos³x, vết ma trận, tiêu chuẩn cực đại, công thức Jacobi cho định thức và bài toán giải tích tiệm cận. Kèm lời giải đầy đủ."
     summary_en: "26 problems (489–514): almost-constant functions, Lagrange interpolation, bilinear forms, Fubini generating function, binary quadratic forms, k-th derivative of cos³x, matrix trace, cubic root bounds, Jacobi determinant derivative, and asymptotic integrals. With full solutions."
+  - slug: ch3-contests
+    url: /tuyen-tap/sadovnichiy/ch3-contests/
+    year: 1978
+    badge: "Ch. III"
+    badge_en: "Ch. III"
+    title: "Chương III — Các cuộc thi sinh viên và bài toán khác (Bài 515–560)"
+    title_en: "Chapter III — Student Contests and Miscellaneous (Problems 515–560)"
+    title_ru: "Задачи студенческих конкурсов и другие задачи"
+    problems: 46
+    summary: "46 bài (515–560): lý thuyết tập hợp, tôpô, không gian metric, giải tích hàm, đại số và giải tích cổ điển. Kèm 23 lời giải bài lẻ theo sách gốc."
+    summary_en: "46 problems (515–560): set theory, topology, metric spaces, functional analysis, algebra, and classical analysis. With 23 odd-numbered solutions from the book."

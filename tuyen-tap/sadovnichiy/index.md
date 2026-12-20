@@ -13,9 +13,9 @@ Cuốn *Задачи студенческих олимпиад по матема
 
 - **Chương I** (bài 1–450): Đề thi Olympic sinh viên tại các trường đại học (vòng I) — *chưa số hóa*.
 - **Chương II** (bài 451–514): Đề thi Olympic Toán sinh viên Toàn Liên Xô (vòng II, 1975–1977) — **đã hoàn tất 100% (64 bài, toàn bộ có lời giải đầy đủ)**.
-- **Chương III** (bài 515–560): Bài toán các cuộc thi sinh viên và các bài toán khác — *chưa số hóa*.
+- **Chương III** (bài 515–560): Bài toán các cuộc thi sinh viên và các bài toán khác — **đã hoàn tất 100% (46 bài, 23 lời giải bài lẻ theo sách gốc)**.
 
-## Chương II — Các kỳ Olympic Toàn Liên Xô (1975–1977)
+## Các phần đã số hóa
 
 <div class="thtt-issue-grid">
 {% for a in site.data.sadovnichiy.chapters %}

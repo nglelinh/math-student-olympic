@@ -13,9 +13,9 @@ permalink: /en/tuyen-tap/sadovnichiy/
 
 - **Chapter I** (problems 1–450): University-level student olympiads (Round I) — *not yet digitized*.
 - **Chapter II** (problems 451–514): All-Union Student Mathematics Olympiads (Round II, 1975–1977) — **100% complete (64 problems, all with full solutions)**.
-- **Chapter III** (problems 515–560): Student contest problems and miscellaneous problems — *not yet digitized*.
+- **Chapter III** (problems 515–560): Student contest problems and miscellaneous problems — **100% complete (46 problems, 23 odd-numbered solutions from the book)**.
 
-## Chapter II — All-Union Olympiads (1975–1977)
+## Digitized sections
 
 <div class="thtt-issue-grid">
 {% for a in site.data.sadovnichiy.chapters %}
