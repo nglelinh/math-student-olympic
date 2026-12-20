@@ -1,0 +1,38 @@
+# Tuyển tập Sadovnichiy & Podkolzin (1978)
+# В. А. Садовничий, А. С. Подколзин — «Задачи студенческих олимпиад по математике»
+# Москва, «Наука», 1978 (208 trang, 560 bài).
+# Đợt 1: Chương II — Задачи Всесоюзных студенческих олимпиад (II тур), 64 bài (1975–1977).
+chapters:
+  - slug: all-union-1975
+    url: /tuyen-tap/sadovnichiy/all-union-1975/
+    year: 1975
+    badge: "1975"
+    badge_en: "1975"
+    title: "Olympic Toán sinh viên Toàn Liên Xô 1975 (Bài 451–465)"
+    title_en: "All-Union Student Mathematics Olympiad 1975 (Problems 451–465)"
+    title_ru: "Олимпиада 1975 года"
+    problems: 15
+    summary: "15 bài (451–465): khoảng cách tới parabol, số không điểm của tổ hợp hàm mũ, bất đẳng thức AM–GM, tính hội tụ đều, tích phân gần đúng, hàm Fresnel, trọng tâm nửa hình cầu và phương trình vi phân dy/dx = sin y. Kèm lời giải đầy đủ."
+    summary_en: "15 problems (451–465): distance to a parabola, zeros of exponential sums, AM–GM inequality, uniform convergence, asymptotic integral estimate, Fresnel integral, hemisphere centroid, and the ODE dy/dx = sin y. With full solutions."
+  - slug: all-union-1976
+    url: /tuyen-tap/sadovnichiy/all-union-1976/
+    year: 1976
+    badge: "1976"
+    badge_en: "1976"
+    title: "Olympic Toán sinh viên Toàn Liên Xô 1976 (Bài 466–488)"
+    title_en: "All-Union Student Mathematics Olympiad 1976 (Problems 466–488)"
+    title_ru: "Олимпиада 1976 года"
+    problems: 23
+    summary: "23 bài (466–488): song ánh bảo toàn đường tròn, ma trận E − AB khả nghịch, bất đẳng thức lượng giác, định lý Tauberian, giao hoán tử lũy linh, khai triển Abel, phương trình hàm Lagrange, giả nghịch đảo ABA = A và bài toán chia đôi thể tích. Kèm lời giải đầy đủ."
+    summary_en: "23 problems (466–488): circle-preserving bijections, invertibility of E − AB, trigonometric inequalities, Tauberian-type limits, nilpotent commutators, Abel summation, Lagrange mean-value functional equation, generalized inverse ABA = A, and volume bisection. With full solutions."
+  - slug: all-union-1977
+    url: /tuyen-tap/sadovnichiy/all-union-1977/
+    year: 1977
+    badge: "1977"
+    badge_en: "1977"
+    title: "Olympic Toán sinh viên Toàn Liên Xô 1977 (Bài 489–514)"
+    title_en: "All-Union Student Mathematics Olympiad 1977 (Problems 489–514)"
+    title_ru: "Олимпиада 1977 года"
+    problems: 26
+    summary: "26 bài (489–514): hàm hằng ngoại trừ hữu hạn điểm, nội suy Lagrange, dạng song tuyến tính, hàm sinh Fubini, dạng toàn phương nhị nguyên, đạo hàm thứ k của cos³x, vết ma trận, tiêu chuẩn cực đại, công thức Jacobi cho định thức và bài toán giải tích tiệm cận. Kèm lời giải đầy đủ."
+    summary_en: "26 problems (489–514): almost-constant functions, Lagrange interpolation, bilinear forms, Fubini generating function, binary quadratic forms, k-th derivative of cos³x, matrix trace, cubic root bounds, Jacobi determinant derivative, and asymptotic integrals. With full solutions."
