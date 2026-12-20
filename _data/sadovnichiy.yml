@@ -124,3 +124,36 @@ chapters:
     problems: 46
     summary: "46 bài (214–259): tiêu chuẩn hội tụ, chuỗi đan dấu, chuỗi lũy thừa, chuỗi Fourier và hội tụ đều."
     summary_en: "46 problems (214–259): convergence tests, alternating series, power series, Fourier series, and uniform convergence."
+  - slug: ch1-ode
+    url: /tuyen-tap/sadovnichiy/ch1-ode/
+    year: 1978
+    badge: "Ch. I.8"
+    badge_en: "Ch. I.8"
+    title: "Chương I — Phương trình vi phân (Bài 260–282)"
+    title_en: "Chapter I — Differential Equations (Problems 260–282)"
+    title_ru: "Дифференциальные уравнения"
+    problems: 23
+    summary: "23 bài (260–282): đường cong tích phân, duy nhất nghiệm, tính bị chặn, Wronskian, nghiệm tuần hoàn và chu trình giới hạn."
+    summary_en: "23 problems (260–282): integral curves, uniqueness, boundedness, Wronskian, periodic solutions, and closed integral curves."
+  - slug: ch1-equations
+    url: /tuyen-tap/sadovnichiy/ch1-equations/
+    year: 1978
+    badge: "Ch. I.9"
+    badge_en: "Ch. I.9"
+    title: "Chương I — Phương trình và bất đẳng thức (Bài 283–327)"
+    title_en: "Chapter I — Equations and Inequalities (Problems 283–327)"
+    title_ru: "Уравнения и неравенства"
+    problems: 45
+    summary: "45 bài (283–327): đếm nghiệm thực, phương trình hàm, bất đẳng thức giải tích, tích phân và cực trị."
+    summary_en: "45 problems (283–327): counting real roots, functional equations, analytic and integral inequalities, and extrema."
+  - slug: ch1-matrices
+    url: /tuyen-tap/sadovnichiy/ch1-matrices/
+    year: 1978
+    badge: "Ch. I.10"
+    badge_en: "Ch. I.10"
+    title: "Chương I — Ma trận và định thức (Bài 328–365)"
+    title_en: "Chapter I — Matrices and Determinants (Problems 328–365)"
+    title_ru: "Матрицы и определители"
+    problems: 38
+    summary: "38 bài (328–365): Cayley–Hamilton, lũy thừa ma trận, định thức Sylvester/Smith/Vandermonde, giao hoán tử, vết và giá trị riêng."
+    summary_en: "38 problems (328–365): Cayley–Hamilton, matrix powers, Sylvester/Smith/Vandermonde determinants, commutators, trace, and eigenvalues."
