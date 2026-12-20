@@ -187,3 +187,58 @@ exams:
     problems: 12
     summary: "12 bài (A1–B6): chia {1..n} thành k hộp tổng bằng nhau, phương trình f'(x)=(f(x+n)−f(x))/n, phương trình đạo hàm riêng h=ah_x+bh_y bị chặn, tính hợp số của 10^{10^{10^n}}+10^{10^n}+10^n−1, nhóm trong R^3 với tích có hướng, tính phân kỳ tích phân (f(x)−f(x+1))/f(x), dãy tổng lũy thừa sum a_i^m = m, cạnh AB nhỏ nhất của tam giác nguyên, bài toán chuyển bóng 2010 hộp, phương trình đa thức p(x)q(x+1)−p(x+1)q(x)=1, hàm tăng f'(x)=f(f(x)), ma trận thỏa A^k=A^{[k]} theo Cayley–Hamilton. Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–B6): partitioning {1..n} into k equal-sum boxes, f'(x)=(f(x+n)−f(x))/n, bounded solutions of h=ah_x+bh_y, compositeness of 10^{10^{10^n}}+10^{10^n}+10^n−1, group in R^3 compatible with cross product, divergence of integral (f(x)−f(x+1))/f(x), power sum sequence sum a_i^m = m, smallest side of an integer lattice triangle, 2010-box ball redistribution, polynomial identity p(x)q(x+1)−p(x+1)q(x)=1, strictly increasing f'(x)=f(f(x)), entrywise powers A^k=A^{[k]} via Cayley–Hamilton. With original solutions/sketches."
+  - slug: putnam-2009
+    url: /de-thi/putnam/putnam-2009/
+    year: 2009
+    edition: 70
+    badge: "Putnam lần thứ 70 · 05/12/2009"
+    badge_en: "70th Putnam · 5 Dec 2009"
+    title: "Kỳ thi Putnam lần thứ 70 (2009) — A1 đến B6"
+    title_en: "The 70th Putnam Competition (2009) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): hàm tổng bằng 0 trên mọi hình vuông, hệ ODE cho f(x), giới hạn định thức cos(1..n^2), tính đóng của tập hữu tỉ với 1/(x(x−1)), tích cấp phần tử nhóm giao hoán 2^{2009}, phản ví dụ đạo hàm riêng trung bình trên [0,1]^2, thương giai thừa nguyên tố, tổng chi phí nhảy b^3−ab^2, tập con trung hòa A(n), số chiều đa thức cân bằng bậc <=2009, giới hạn vô cùng phương trình vi phân, dãy 2009 bước với +2^k và mod. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): zero-sum function on squares, ODE system for f(x), limit of cos(1..n^2) determinant, rational closure under 1/(x(x−1)), product of element orders 2^{2009}, counterexample for averaged partials on [0,1]^2, quotients of prime factorials, jump cost b^3−ab^2, mediocre subsets A(n), dimension of balanced polynomials of degree <=2009, ODE divergence to infinity, 2009-step sequence via +2^k and mod. With original solutions/sketches."
+  - slug: putnam-2008
+    url: /de-thi/putnam/putnam-2008/
+    year: 2008
+    edition: 69
+    badge: "Putnam lần thứ 69 · 06/12/2008"
+    badge_en: "69th Putnam · 6 Dec 2008"
+    title: "Kỳ thi Putnam lần thứ 69 (2008) — A1 đến B6"
+    title_en: "The 69th Putnam Competition (2008) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): phương trình hàm f(x,y)+f(y,z)+f(z,x)=0, trò chơi định thức 2008×2008, biến đổi (gcd, lcm) dừng duy nhất, tính phân kỳ chuỗi 1/f(n) lặp logarit, bậc đa thức qua đỉnh đa giác đều, dãy con phủ nhóm hữu hạn độ dài O(ln|G|), số điểm hữu tỉ trên đường tròn tâm vô tỉ, giới hạn n!F_n(1)/ln n, bán kính đường tròn lớn nhất trong siêu lập phương 4D, đa thức song ánh mod p^2 suy ra mod p^3, hàm C^1 bảo toàn mẫu số hữu tỉ, tính lẻ hoán vị k-giới hạn. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): functional equation f(x,y)+f(y,z)+f(z,x)=0, 2008×2008 determinant game, gcd/lcm sorting termination, divergence of iterated-log series 1/f(n), polynomial degree for regular n-gon, O(ln|G|) covering sequence in finite groups, rational points on circles with irrational center, limit of n!F_n(1)/ln n, largest circle in 4D hypercube, mod p^2 to mod p^3 polynomial lifting, denominator-preserving C^1 functions, parity of k-limited permutations. With original solutions/sketches."
+  - slug: putnam-2007
+    url: /de-thi/putnam/putnam-2007/
+    year: 2007
+    edition: 68
+    badge: "Putnam lần thứ 68 · 01/12/2007"
+    badge_en: "68th Putnam · 1 Dec 2007"
+    title: "Kỳ thi Putnam lần thứ 68 (2007) — A1 đến B6"
+    title_en: "The 68th Putnam Competition (2007) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): hai parabol tiếp xúc, diện tích cực tiểu tập lồi cắt xy=±1, xác suất hoán vị không có tổng đầu chia hết 3, đa thức bảo toàn số repunit, số phần tử cấp nguyên tố p trong nhóm hữu hạn, chặn số tam giác của tam giác phân bậc >=6, chia hết f(n)|f(f(n)+1), bất đẳng thức tích phân <= (1/8) max|f'|, công thức đóng x_{2007} với floor(x_n sqrt(5)), số cặp đa thức P^2+Q^2=X^{2n}+1, đa thức biểu diễn floor(n/k)^k, tiệm cận số cách đổi n! xu mệnh giá k!. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): tangent parabolas, min-area convex set meeting xy=±1, permutation with no prefix sum divisible by 3, polynomials preserving repunits, elements of prime order p, bounded admissible triangulations, divisibility f(n)|f(f(n)+1), integral bound (1/8)max|f'|, closed form for x_{2007} with floor(x_n sqrt(5)), pairs with P^2+Q^2=X^{2n}+1, polynomial identity for floor(n/k)^k, asymptotics of factorial coin partitions. With original solutions/sketches."
+  - slug: putnam-2006
+    url: /de-thi/putnam/putnam-2006/
+    year: 2006
+    edition: 67
+    badge: "Putnam lần thứ 67 · 02/12/2006"
+    badge_en: "67th Putnam · 2 Dec 2006"
+    title: "Kỳ thi Putnam lần thứ 67 (2006) — A1 đến B6"
+    title_en: "The 67th Putnam Competition (2006) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): thể tích hình xuyến 6π^2, trò chơi bốc p−1 viên đá, 2005 số hạng liên tiếp chia hết 2006, số cực đại địa phương trung bình của hoán vị, tỉ số tổng/tích tan(θ+kπ/n), bài toán Sylvester 4 điểm trong hình tròn, tam giác đều duy nhất trên x^3+3xy+y^3=1, xấp xỉ tổng tập con <= 1/(n+1), số phân hoạch tuyến tính tối đa, số đỉnh {0,1}^n trong không gian con k chiều, cực đại I(f)−J(f), giới hạn a_n^{k+1}/n^k. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): solid torus volume 6π^2, prime-minus-1 stone game, 2005 consecutive multiples of 2006, average local maxima of a permutation, sum/product of tan(θ+kπ/n), Sylvester's 4-point disk problem, unique equilateral triangle on x^3+3xy+y^3=1, subset sum within 1/(n+1) of an integer, max linear partitions, hypercube vertices in a k-subspace, maximizing I(f)−J(f), limit of a_n^{k+1}/n^k. With original solutions/sketches."
+  - slug: putnam-2005
+    url: /de-thi/putnam/putnam-2005/
+    year: 2005
+    edition: 66
+    badge: "Putnam lần thứ 66 · 03/12/2005"
+    badge_en: "66th Putnam · 3 Dec 2005"
+    title: "Kỳ thi Putnam lần thứ 66 (2005) — A1 đến B6"
+    title_en: "The 66th Putnam Competition (2005) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): biểu diễn tổng 2^r 3^s không chia hết nhau, hành trình quân xe trên lưới n×3, nghiệm g'(z)=0 trên đường tròn đơn vị, ma trận con toàn 1 trong ma trận Hadamard, tích phân ln(x+1)/(x^2+1), xác suất đa giác nội tiếp có góc nhọn, đa thức triệt tiêu tại (floor(a), floor(2a)), nghiệm nguyên k_1+...+k_n=5n−4 và sum 1/k_i=1, phương trình vi phân hàm f'(a/x)=x/f(x), đối xứng f(m,n)=f(n,m) số điểm lưới L1, đa thức điều hòa chia hết cho sum x_i^2, tổng dấu hoán vị theo số điểm cố định. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): antichain 2^r 3^s sums, rook tours on an n×3 grid, unit-circle roots of g'(z)=0, all-1 submatrix in Hadamard matrices, integral of ln(x+1)/(x^2+1), acute-angle probability for random cyclic n-gon, polynomial vanishing on (floor(a), floor(2a)), integer solutions to sum k_i=5n−4 and sum 1/k_i=1, functional ODE f'(a/x)=x/f(x), symmetry f(m,n)=f(n,m) of L1 lattice points, harmonic polynomial divisible by sum x_i^2, signed fixed-point permutation sum. With original solutions/sketches."
