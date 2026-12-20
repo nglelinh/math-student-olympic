@@ -11,3 +11,25 @@ exams:
     problems: 12
     summary: "12 bài (A1–D3): hiệu số trong tập (3a−1)(3b−1), dấu của bộ 11 số thực, bất đẳng thức tích phân hàm mũ, xác suất số mặt ngửa chia hết cho 4, chia hết dãy truy hồi, họ tập con giao nhỏ, đếm bộ ngũ thừa số giai thừa, dãy sin(e^{r_i x}), đường đi đơn sắc trên lưới tam giác, chuỗi hình vuông dưới hyperbol xy = 1, ước chung lớn nhất số cách biểu diễn tổng k bình phương, trò chơi ngẫu nhiên trên đồ thị có hướng. Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–D3): differences of (3a−1)(3b−1), sign patterns of 11-tuples, exponential integral inequality, probability of 4|heads, divisibility of recurrences, set families with bounded intersections, factorial product quintuples, ordering sin(e^{r_i x}), monochromatic path on a triangular grid, squares under xy = 1, gcd of sums of k squares, random DAG game. With original solutions/sketches."
+  - slug: putnam-2025
+    url: /de-thi/putnam/putnam-2025/
+    year: 2025
+    edition: 86
+    badge: "Putnam lần thứ 86 · 06/12/2025"
+    badge_en: "86th Putnam · 6 Dec 2025"
+    title: "Kỳ thi Putnam lần thứ 86 (2025) — A1 đến B6"
+    title_en: "The 86th Putnam Competition (2025) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): ước chung (2m_k+1, 2n_k+1), chặn sin x bằng x(π−x), trò chơi xâu tam phân, đồ thị giao hoán ma trận C_2025, dãy dấu cực đại hóa số hoán vị, định giá 2-adic của b_{2^{k+1}}−2b_{2^k}, tô màu mặt phẳng theo tâm ngoại tiếp, trọng tâm khối tròn xoay, ước của 2025^n−15^n, ma trận đơn điệu, nghịch đảo modulo p, bất đẳng thức tốc độ tăng hàm g. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): gcd(2m_k+1, 2n_k+1), bounding sin x by x(π−x), ternary string game, matrix commutation graph C_2025, alternating sign patterns, 2-adic valuation of b_{2^{k+1}}−2b_{2^k}, circumcenter coloring, centroids of solids of revolution, divisors of 2025^n−15^n, monotone matrices, modular inverses, function growth inequality. With original solutions/sketches."
+  - slug: putnam-2024
+    url: /de-thi/putnam/putnam-2024/
+    year: 2024
+    edition: 85
+    badge: "Putnam lần thứ 85 · 07/12/2024"
+    badge_en: "85th Putnam · 7 Dec 2024"
+    title: "Kỳ thi Putnam lần thứ 85 (2024) — A1 đến B6"
+    title_en: "The 85th Putnam Competition (2024) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): phương trình 2a^n+3b^n=4c^n, đa thức thỏa (p(x)−x)^2 | (p(p(x))−x), bảng Young 3×2024, cấp số cộng từ lũy thừa mod p, xác suất dây cung cắt đĩa, định thức Hankel, chọn ô bảng n×n, dãy tứ giác đối tác, nghiệm của tan x = x, bước đi ngẫu nhiên hướng tâm, đa thức hệ số không âm, ngưỡng tiệm cận chuỗi Gaussian. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): 2a^n+3b^n=4c^n, polynomials with (p(x)−x)^2 | (p(p(x))−x), 3×2024 standard Young tableaux, arithmetic progression of powers mod p, random chord hitting a disc, Hankel determinant, n×n grid transversal, partner quadrilaterals, roots of tan x = x, mean-reverting random walk, polynomial with nonnegative coefficients, Gaussian series threshold. With original solutions/sketches."
