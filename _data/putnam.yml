@@ -1,0 +1,13 @@
+# Đề thi William Lowell Putnam Mathematical Competition đã số hóa trong mục /de-thi/putnam/.
+exams:
+  - slug: putnam-2026
+    url: /de-thi/putnam/putnam-2026/
+    year: 2026
+    edition: 87
+    badge: "Putnam lần thứ 87 · 05/12/2026"
+    badge_en: "87th Putnam · 5 Dec 2026"
+    title: "Kỳ thi Putnam lần thứ 87 (2026) — 4 buổi thi (A, B, C, D)"
+    title_en: "The 87th Putnam Competition (2026) — Sessions A, B, C, D"
+    problems: 12
+    summary: "12 bài (A1–D3): hiệu số trong tập (3a−1)(3b−1), dấu của bộ 11 số thực, bất đẳng thức tích phân hàm mũ, xác suất số mặt ngửa chia hết cho 4, chia hết dãy truy hồi, họ tập con giao nhỏ, đếm bộ ngũ thừa số giai thừa, dãy sin(e^{r_i x}), đường đi đơn sắc trên lưới tam giác, chuỗi hình vuông dưới hyperbol xy = 1, ước chung lớn nhất số cách biểu diễn tổng k bình phương, trò chơi ngẫu nhiên trên đồ thị có hướng. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–D3): differences of (3a−1)(3b−1), sign patterns of 11-tuples, exponential integral inequality, probability of 4|heads, divisibility of recurrences, set families with bounded intersections, factorial product quintuples, ordering sin(e^{r_i x}), monochromatic path on a triangular grid, squares under xy = 1, gcd of sums of k squares, random DAG game. With original solutions/sketches."
