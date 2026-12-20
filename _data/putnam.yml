@@ -132,3 +132,58 @@ exams:
     problems: 12
     summary: "12 bài (A1–B6): diện tích cung hyperbol xy=1, ước nguyên tố lẻ của a_{2015}, tích kép căn đơn vị bậc 2015, cực tiểu sum 2^{-n} theo phần nguyên chẵn, tính lẻ N_q, đẳng thức det(A-MX)=det(B-XM), định lý Rolle cho f+6f'+12f''+8f''', dãy tổng gạch 3 số nhỏ nhất, ma trận cấp số cộng có lũy thừa cùng dạng, tổng 2^a/(3^b 5^c) trên tam giác, hoán vị bước nhảy <=2, chuỗi (-1)^{k-1}A(k)/k. Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–B6): equal hyperbola chord areas, odd prime factor of a_{2015}, root-of-unity double product, minimum binary sum over even floors, parity of N_q, det(A-MX)=det(B-XM), Rolle's theorem differential operator, triple-sum crossing-off sequence, AP matrices closed under powers, triangle sum 2^a/(3^b 5^c), jump-2 permutations, alternating odd-divisor series. With original solutions/sketches."
+  - slug: putnam-2014
+    url: /de-thi/putnam/putnam-2014/
+    year: 2014
+    edition: 75
+    badge: "Putnam lần thứ 75 · 06/12/2014"
+    badge_en: "75th Putnam · 6 Dec 2014"
+    title: "Kỳ thi Putnam lần thứ 75 (2014) — A1 đến B6"
+    title_en: "The 75th Putnam Competition (2014) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): hệ số Taylor (1−x+x^2)e^x, định thức 1/min(i,j), tích vô hạn a_k=a_{k-1}^2−2, cực tiểu P(X=0) theo mômen, tính nguyên tố cùng nhau của P_j(x) và P_k(x), ma trận tích M_iN_j có 0 trên đường chéo, biểu diễn dư cơ số 10, cực đại tích phân f(x)/x trên [1,3], hạng ma trận chứa m+n số nguyên tố, đa thức 2^{k(n-k)}x^k có toàn nghiệm thực, trò chơi giao hoán trên GL_n(F_p), hàm Lipschitz từng đoạn tuyến tính. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): Taylor coefficients of (1−x+x^2)e^x, determinant of 1/min(i,j), infinite product for a_k=a_{k-1}^2−2, minimizing P(X=0) from moments, coprimality of P_j(x) and P_k(x), diagonal-zero matrix products M_iN_j, base-10 over-expansions, maximizing integral f(x)/x on [1,3], rank of matrices with m+n primes, real-rootedness of 2^{k(n-k)}x^k, commuting game in GL_n(F_p), piecewise-linear Lipschitz functions. With original solutions/sketches."
+  - slug: putnam-2013
+    url: /de-thi/putnam/putnam-2013/
+    year: 2013
+    edition: 74
+    badge: "Putnam lần thứ 74 · 07/12/2013"
+    badge_en: "74th Putnam · 7 Dec 2013"
+    title: "Kỳ thi Putnam lần thứ 74 (2013) — A1 đến B6"
+    title_en: "The 74th Putnam Competition (2013) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): đánh số 20 mặt khối 20 mặt đều, hàm f(n) theo tập tăng tích chính phương, tổng 1/(1−a_i x) với tổng a_i=0, chuỗi nhị phân vòng 0-1, diện tích tam giác cầu trên S^2, trọng số ô lưới -2/4/-1 trên bàn cờ, tổng hiệu c(2n+1)−c(2n) từ c(2n)=c(n), cực đại C(0) đa thức lượng giác không âm, hàm trên tập con đóng f(S)+f(T)=f(S∪T)+f(S∩T), bất đẳng thức phương sai Var(fg), đếm hàm từ {1..n} vào chính nó không giảm, bước đi ngẫu nhiên trên đường tròn. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): icosahedron face labeling, maximal integer via square-product sequences, sum a_i/(1−a_i x) with sum a_i=0, circular binary string counts, spherical triangle area sum, signed grid weights on Z^2, binary recurrence c(2n+1)−c(2n), maximizing C(0) for nonnegative trig polynomials, modular set function inequality, product variance inequality Var(fg), counting functions with bounded orbits, random walk hitting probability on a cycle. With original solutions/sketches."
+  - slug: putnam-2012
+    url: /de-thi/putnam/putnam-2012/
+    year: 2012
+    edition: 73
+    badge: "Putnam lần thứ 73 · 01/12/2012"
+    badge_en: "73rd Putnam · 1 Dec 2012"
+    title: "Kỳ thi Putnam lần thứ 73 (2012) — A1 đến B6"
+    title_en: "The 73rd Putnam Competition (2012) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): tam giác nhọn từ 12 số trong (1,12), luật giản ước phép toán giao hoán kết hợp, phương trình hàm f(x)=((2-x^2)/2)f(x^2/(2-x^2)), tập điểm nguyên cắt cấp số cộng, chu trình ánh xạ afin trên F_p^n, hàm liên tục tích phân bằng 0 trên mọi hình chữ nhật diện tích 1, tính đóng phép nhân của lớp hàm S, chặn số hình cầu phủ đa diện, chọn đội thắng giải vòng tròn theo định lý Hall, giới hạn a_n−ln n với a_{n+1}=a_n+e^{-a_n}, biểu diễn cực đại tuyến tính hàm lồi, dấu hoán vị x^3 mod p. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): acute triangle from 12 numbers in (1,12), cancellation in commutative associative operations, functional equation f(x)=((2-x^2)/2)f(x^2/(2-x^2)), lattice arithmetic progression intersection, full-period affine maps on F_p^n, zero integrals over area-1 rectangles, closure under multiplication of function class S, balls covering a polyhedron, round-robin winners via Hall's theorem, limit of a_n−ln n, convex supporting-line representation, sign of x^3 mod p. With original solutions/sketches."
+  - slug: putnam-2011
+    url: /de-thi/putnam/putnam-2011/
+    year: 2011
+    edition: 72
+    badge: "Putnam lần thứ 72 · 03/12/2011"
+    badge_en: "72nd Putnam · 3 Dec 2011"
+    title: "Kỳ thi Putnam lần thứ 72 (2011) — A1 đến B6"
+    title_en: "The 72nd Putnam Competition (2011) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): điểm không đạt được của đường xoắn ốc tăng, chuỗi 1/(a_1...a_n) với b_n=b_{n-1}a_n−2, giới hạn tỉ số tích phân x^r sin x và x^r cos x, ma trận nguyên tích vô hướng chẵn/lẻ, chặn min |F(x_i,x_j)| <= C/n, tốc độ hội tụ bước đi ngẫu nhiên trên nhóm giao hoán, xấp xỉ |h sqrt(m) − k sqrt(n)|, số nguyên tố xuất hiện >=7 lần trong bộ (p,q,r) có nghiệm hữu tỉ, tính khả vi của f từ fg và f/g, chia hết det(T+iW) cho 2^{2010}, bất đẳng thức Cauchy–Schwarz cho tổng 1+(a_i-a_j)^2, số giá trị n để p không chia hết sum k!n^k. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): unreachable points of a growing spiral, series 1/(a_1...a_n) with b_n=b_{n-1}a_n−2, ratio limit of x^r sin x and x^r cos x integrals, integer matrix with even/odd row dot products, min |F(x_i,x_j)| <= C/n, random walk convergence rate on abelian groups, approximating |h sqrt(m) − k sqrt(n)|, primes in >=7 rational-root triples (p,q,r), differentiability of f from fg and f/g, divisibility of det(T+iW) by 2^{2010}, integral-sum Cauchy–Schwarz inequality, non-roots of sum k!n^k mod p. With original solutions/sketches."
+  - slug: putnam-2010
+    url: /de-thi/putnam/putnam-2010/
+    year: 2010
+    edition: 71
+    badge: "Putnam lần thứ 71 · 04/12/2010"
+    badge_en: "71st Putnam · 4 Dec 2010"
+    title: "Kỳ thi Putnam lần thứ 71 (2010) — A1 đến B6"
+    title_en: "The 71st Putnam Competition (2010) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): chia {1..n} thành k hộp tổng bằng nhau, phương trình f'(x)=(f(x+n)−f(x))/n, phương trình đạo hàm riêng h=ah_x+bh_y bị chặn, tính hợp số của 10^{10^{10^n}}+10^{10^n}+10^n−1, nhóm trong R^3 với tích có hướng, tính phân kỳ tích phân (f(x)−f(x+1))/f(x), dãy tổng lũy thừa sum a_i^m = m, cạnh AB nhỏ nhất của tam giác nguyên, bài toán chuyển bóng 2010 hộp, phương trình đa thức p(x)q(x+1)−p(x+1)q(x)=1, hàm tăng f'(x)=f(f(x)), ma trận thỏa A^k=A^{[k]} theo Cayley–Hamilton. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): partitioning {1..n} into k equal-sum boxes, f'(x)=(f(x+n)−f(x))/n, bounded solutions of h=ah_x+bh_y, compositeness of 10^{10^{10^n}}+10^{10^n}+10^n−1, group in R^3 compatible with cross product, divergence of integral (f(x)−f(x+1))/f(x), power sum sequence sum a_i^m = m, smallest side of an integer lattice triangle, 2010-box ball redistribution, polynomial identity p(x)q(x+1)−p(x+1)q(x)=1, strictly increasing f'(x)=f(f(x)), entrywise powers A^k=A^{[k]} via Cayley–Hamilton. With original solutions/sketches."
