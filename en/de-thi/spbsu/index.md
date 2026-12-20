@@ -27,4 +27,4 @@ The Student Mathematics Contests at the Faculty of Mathematics and Mechanics, Sa
 {% endfor %}
 </div>
 
-Each contest page requires signing in.
+

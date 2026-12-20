@@ -26,4 +26,4 @@ permalink: /en/tuyen-tap/kfu-grigoryeva/
 {% endfor %}
 </div>
 
-Each exam page requires signing in. All 11 years (89 problems) have been mathematically verified with source typos documented and corrected.
+All 11 years (89 problems) have been mathematically verified with source typos documented and corrected.

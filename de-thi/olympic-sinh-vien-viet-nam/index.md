@@ -26,4 +26,4 @@ Kỳ thi Olympic Toán học Sinh viên Việt Nam do Hội Toán học Việt N
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Các môn, các bảng và các năm khác sẽ được bổ sung ở các đợt sau.
+Các môn, các bảng và các năm khác sẽ được bổ sung ở các đợt sau.

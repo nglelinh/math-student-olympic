@@ -27,4 +27,4 @@ permalink: /en/tap-chi/matpros/
 {% endfor %}
 </div>
 
-The articles are ordered by journal issue. Each article page requires signing in.
+The articles are ordered by journal issue.

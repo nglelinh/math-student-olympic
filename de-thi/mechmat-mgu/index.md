@@ -47,4 +47,4 @@ Khoa Toán – Cơ của Đại học Quốc gia Moskva tổ chức Olympic Toá
 {% endif %}{% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Các kỳ thi khác của các bộ môn sẽ được bổ sung ở các đợt sau.
+Các kỳ thi khác của các bộ môn sẽ được bổ sung ở các đợt sau.

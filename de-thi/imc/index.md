@@ -26,4 +26,4 @@ Olympic Toán Sinh viên Quốc tế (International Mathematics Competition for 
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Kho hiện đã hoàn tất **100% toàn bộ 33 kỳ thi IMC từ năm 1994 đến năm 2026** (66 đề thi, 354 bài toán kèm lời giải chính thức).
+Kho hiện đã hoàn tất **100% toàn bộ 33 kỳ thi IMC từ năm 1994 đến năm 2026** (66 đề thi, 354 bài toán kèm lời giải chính thức).

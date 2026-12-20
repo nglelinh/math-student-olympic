@@ -27,4 +27,4 @@ The Moscow Institute of Physics and Technology (MIPT / МФТИ) holds tradition
 {% endfor %}
 </div>
 
-Each exam page requires signing in. This section now covers all 26 official editions from 2012 to 2026.
+This section now covers all 26 official editions from 2012 to 2026.

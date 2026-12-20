@@ -26,4 +26,4 @@ Cuốn *Задачи студенческих математических ол�
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Đã hoàn tất 100% Phần 1 và Phần 2 gồm 10 đề (103 bài kèm lời giải, 2 hình SVG): SPbPU 2004–2008 (43 bài) và liên trường kỹ thuật Saint Petersburg 2004–2008 (60 bài). **Đã hoàn tất 100% cuốn sách Yanovich (2009):** Phần 1–2 (10 đề, 103 bài kèm lời giải, 2 hình SVG), Phần 3 (37 công thức & định lý) và Phần 4 (22 bài tự luyện + 40 bài Olympic Internet toàn Nga 2009).
+Đã hoàn tất 100% Phần 1 và Phần 2 gồm 10 đề (103 bài kèm lời giải, 2 hình SVG): SPbPU 2004–2008 (43 bài) và liên trường kỹ thuật Saint Petersburg 2004–2008 (60 bài). **Đã hoàn tất 100% cuốn sách Yanovich (2009):** Phần 1–2 (10 đề, 103 bài kèm lời giải, 2 hình SVG), Phần 3 (37 công thức & định lý) và Phần 4 (22 bài tự luyện + 40 bài Olympic Internet toàn Nga 2009).

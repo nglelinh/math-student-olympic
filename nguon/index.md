@@ -10,7 +10,7 @@ Danh sách các nguồn tài liệu tham khảo cho trang Olympic Toán Sinh vi�
 ## Tạp chí và tuyển tập định kỳ
 
 - **Математическое просвещение** (Khai sáng Toán học), do Trung tâm Giáo dục Toán học Liên tục Moscow (MCCME) phát hành. Có chuyên mục đăng đề thi và lời giải Olympic Toán sinh viên cấp khoa, cấp trường và toàn Nga theo từng năm.
-- **Kvant** (Квант). Có các chuyên đề mở rộng về Giải tích, Đại số tuyến tính và Tổ hợp cho sinh viên năm nhất, năm hai.
+- **[Kvant](https://math-kvant.pages.dev)** (Квант). Có các chuyên đề mở rộng về Giải tích, Đại số tuyến tính và Tổ hợp cho sinh viên năm nhất, năm hai.
 
 ## Kho đề thi của các đại học
 

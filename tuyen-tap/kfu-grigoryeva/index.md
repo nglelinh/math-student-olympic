@@ -26,4 +26,4 @@ Cuốn *Казанские студенческие олимпиады по ма
 {% endfor %}
 </div>
 
-Mỗi trang đề cần đăng nhập. Toàn bộ 11 năm (89 bài toán) đã được đối chiếu và hiệu đính các lỗi in gốc trong sách.
+Toàn bộ 11 năm (89 bài toán) đã được đối chiếu và hiệu đính các lỗi in gốc trong sách.

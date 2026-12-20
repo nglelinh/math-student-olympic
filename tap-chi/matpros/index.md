@@ -27,4 +27,4 @@ permalink: /tap-chi/matpros/
 {% endfor %}
 </div>
 
-Các bài được xếp theo số tạp chí. Mỗi trang bài cần đăng nhập.
+Các bài được xếp theo số tạp chí.

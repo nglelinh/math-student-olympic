@@ -26,4 +26,4 @@ The Vietnam Student Mathematics Olympiad was initiated by the Vietnam Mathematic
 {% endfor %}
 </div>
 
-Each exam page requires signing in. Other subjects, divisions and years will be added in later batches.
+Other subjects, divisions and years will be added in later batches.

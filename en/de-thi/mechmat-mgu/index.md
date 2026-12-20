@@ -47,4 +47,4 @@ The Geometry and Topology Olympiad of 13 April 2006 (file olimpiada-v2006.pdf on
 {% endif %}{% endfor %}
 </div>
 
-Each exam page requires signing in. Other department olympiads will be added in later batches.
+Other department olympiads will be added in later batches.
