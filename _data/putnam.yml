@@ -77,3 +77,58 @@ exams:
     problems: 12
     summary: "12 bài (A1–B6): số toàn chữ số 1-0 chia hết cho 2020, tổng nhị thức 2^{k-j}C(k+j,j), chuỗi sum a_n^2 với a_n=sin(a_{n-1}), tô đen ô trắng ngẫu nhiên, biểu diễn tổng số Fibonacci phân biệt, chặn trên chuỗi lượng giác Fourier sóng vuông, tổng (-1)^{d(k)}k^3 mod 2020, trò chơi dịch chốt 1 chiều, kỳ vọng số lần cắt đều dưới delta, trung bình 1/(1+sum 3^{s_j}) trên đường đi Dyck, bất đẳng thức số phức đơn vị, tổng dấu phần nguyên k(sqrt(2)-1). Kèm lời giải/gợi ý."
     summary_en: "12 problems (A1–B6): 1-0 numbers divisible by 2020, binomial sum 2^{k-j}C(k+j,j), divergence of sin iterates squared, random black-neighbor coloring, distinct Fibonacci sum representations, trigonometric Fejér-like supremum, (-1)^{d(k)}k^3 mod 2020, peg-sliding game, uniform shrinking stopping time, cyclic average of 1/(1+sum 3^{s_j}), unit-circle complex inequality, Sturmian partial sums for sqrt(2)-1. With original solutions/sketches."
+  - slug: putnam-2019
+    url: /de-thi/putnam/putnam-2019/
+    year: 2019
+    edition: 80
+    badge: "Putnam lần thứ 80 · 07/12/2019"
+    badge_en: "80th Putnam · 7 Dec 2019"
+    title: "Kỳ thi Putnam lần thứ 80 (2019) — A1 đến B6"
+    title_en: "The 80th Putnam Competition (2019) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): giá trị A^3+B^3+C^3-3ABC, tam giác IG song song AB, trung bình môđun nghiệm đa thức, tích phân mặt cầu đơn vị, bội nghiệm (x-1)^n trên F_p, giới hạn đạo hàm cấp hai, đếm hình vuông trên P_n, tổng lượng giác viễn vọng, giá trị riêng phản xạ PQ, hệ PDE tính m(f), nội suy Fibonacci F_{2n+1}, tập thống trị hoàn hảo trên Z^n. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): values of A^3+B^3+C^3-3ABC, triangle with IG||AB, average root modulus, unit-sphere surface integrals, multiplicity of 1 over F_p, second-derivative limsup, squares in P_n, telescoping trig sum, eigenvalue 1 of PQ, PDE minimum m(f), Fibonacci polynomial interpolation, dominating set in Z^n. With original solutions/sketches."
+  - slug: putnam-2018
+    url: /de-thi/putnam/putnam-2018/
+    year: 2018
+    edition: 79
+    badge: "Putnam lần thứ 79 · 01/12/2018"
+    badge_en: "79th Putnam · 1 Dec 2018"
+    title: "Kỳ thi Putnam lần thứ 79 (2018) — A1 đến B6"
+    title_en: "The 79th Putnam Competition (2018) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): 1/a+1/b=3/2018, định thức ma trận giao tập con, cực đại sum cos(3x_i), từ giao hoán trong nhóm, đạo hàm âm của hàm khả vi vô hạn không âm, tỉ số diện tích tứ giác bình phương cạnh hữu tỉ, chia đôi tập vectơ nguyên, nghiệm đa thức n+(n-1)z+...+z^{n-1}, chia hết đồng thời 2^n, tuần hoàn dãy x_{n+1}=2x_nx_{n-1}-x_{n-2}, đơn ánh trên R^2, chặn số dãy tổng 3860. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): 1/a+1/b=3/2018, subset intersection determinant, max sum cos(3x_i), group commutation word, negative higher derivative, rational area ratio, balanced lattice partition, roots outside unit disk, simultaneous divisibility of 2^n, periodic nonlinear recurrence, injectivity on R^2, counting sequences summing to 3860. With original solutions/sketches."
+  - slug: putnam-2017
+    url: /de-thi/putnam/putnam-2017/
+    year: 2017
+    edition: 78
+    badge: "Putnam lần thứ 78 · 02/12/2017"
+    badge_en: "78th Putnam · 2 Dec 2017"
+    title: "Kỳ thi Putnam lần thứ 78 (2017) — A1 đến B6"
+    title_en: "The 78th Putnam Competition (2017) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): tập đóng với căn và (n+5)^2, tính nguyên đa thức truy hồi Q_n, tính tăng tích phân f^{n+1}/g^n, chia đôi lớp điểm trung bình 7.4, trò chơi rút bài 3 người, tô màu 30 cạnh khối 20 mặt đều, phép vị tự qua hai đường thẳng, tổng 2017 số liên tiếp duy nhất, tính vô tỉ f(1/2), chuỗi ln(n)/n, tam giác có đúng 2 đường chia đều, đếm bộ 64 số mod 2017. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): closure under sqrt and (n+5)^2, integrality of rational recurrence Q_n, increasing integral f^{n+1}/g^n, splitting class average 7.4, 3-player card game, 3-coloring icosahedron edges, homothety criterion for intersecting lines, unique 2017-term consecutive sum, irrationality of f(1/2), Dirichlet log series, triangle with 2 equalizers, 64-tuples mod 2017. With original solutions/sketches."
+  - slug: putnam-2016
+    url: /de-thi/putnam/putnam-2016/
+    year: 2016
+    edition: 77
+    badge: "Putnam lần thứ 77 · 03/12/2016"
+    badge_en: "77th Putnam · 3 Dec 2016"
+    title: "Kỳ thi Putnam lần thứ 77 (2016) — A1 đến B6"
+    title_en: "The 77th Putnam Competition (2016) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): đạo hàm cấp j chia hết 2016, giới hạn M(n)/n của hệ số nhị thức, phương trình hàm arctan, lát gạch L-tromino & Z-tetromino, biểu diễn phần tử nhóm cấp lẻ, chặn tích phân đa thức bậc 3, chuỗi x_{n+1}=ln(e^{x_n}-x_n), mật độ số gần chính phương, tam giác diện tích 4 phủ tập điểm, kỳ vọng det(A-A^t), phương trình bất đẳng thức hàm x^2<=y<=x^3, chuỗi kép sum (-1)^{k-1}/k sum 1/(k2^n+1). Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): j-th derivative divisible by 2016, binomial ratio limit, arctan functional equation, tiling with L-tromino and Z-tetromino, odd-order group generator words, cubic L1/Linf constant, telescoping log recurrence, density of squarish numbers, area-4 covering triangle, E[det(A-A^t)], monotone power-interval functional inequality, double series evaluating to 1. With original solutions/sketches."
+  - slug: putnam-2015
+    url: /de-thi/putnam/putnam-2015/
+    year: 2015
+    edition: 76
+    badge: "Putnam lần thứ 76 · 05/12/2015"
+    badge_en: "76th Putnam · 5 Dec 2015"
+    title: "Kỳ thi Putnam lần thứ 76 (2015) — A1 đến B6"
+    title_en: "The 76th Putnam Competition (2015) — A1 to B6"
+    problems: 12
+    summary: "12 bài (A1–B6): diện tích cung hyperbol xy=1, ước nguyên tố lẻ của a_{2015}, tích kép căn đơn vị bậc 2015, cực tiểu sum 2^{-n} theo phần nguyên chẵn, tính lẻ N_q, đẳng thức det(A-MX)=det(B-XM), định lý Rolle cho f+6f'+12f''+8f''', dãy tổng gạch 3 số nhỏ nhất, ma trận cấp số cộng có lũy thừa cùng dạng, tổng 2^a/(3^b 5^c) trên tam giác, hoán vị bước nhảy <=2, chuỗi (-1)^{k-1}A(k)/k. Kèm lời giải/gợi ý."
+    summary_en: "12 problems (A1–B6): equal hyperbola chord areas, odd prime factor of a_{2015}, root-of-unity double product, minimum binary sum over even floors, parity of N_q, det(A-MX)=det(B-XM), Rolle's theorem differential operator, triple-sum crossing-off sequence, AP matrices closed under powers, triangle sum 2^a/(3^b 5^c), jump-2 permutations, alternating odd-divisor series. With original solutions/sketches."
