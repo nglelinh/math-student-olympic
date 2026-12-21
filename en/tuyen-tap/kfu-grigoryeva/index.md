@@ -9,7 +9,7 @@ permalink: /en/tuyen-tap/kfu-grigoryeva/
   <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/en/tuyen-tap/' | relative_url }}">Collections</a> / <strong>KFU Kazan (Grigoryeva, 2011)</strong>
 </nav>
 
-*Казанские студенческие олимпиады по математике* by I. S. Grigoryeva (Kazan Federal University — KFU, 2011, 48 pages) collects 11 years of the Lobachevsky Student Mathematics Olympiads (1999 and 2001–2010, 89 problems total) with answers, hints, and full solutions. This section is 100% complete in Vietnamese and English.
+*Казанские студенческие олимпиады по математике* by I. S. Grigoryeva (Kazan Federal University — KFU, 2011, 48 pages) collects 11 years of the Lobachevsky Student Mathematics Olympiads (1999 and 2001–2010, 89 problems total) with answers, hints, and full solutions. Available in Vietnamese and English.
 
 ## Years
 

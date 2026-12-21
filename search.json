@@ -1,38 +1,45 @@
 ---
 layout: null
 ---
-{%- assign lessons = "" | split: "" -%}
-{%- for post in site.posts -%}
-  {%- assign ch = post.chapter | append: "" -%}
-  {%- if ch == "" -%}
-    {%- assign cats = post.categories | join: " " -%}
-    {%- assign parts = cats | split: "chapter" -%}
-    {%- if parts.size > 1 -%}
-      {%- assign ch = parts[1] | split: " " | first -%}
+{%- comment -%}
+  Search index for math-student-olympic. All content lives in site.pages (no _posts),
+  so this indexes pages under /de-thi/, /tap-chi/, /tuyen-tap/, /nguon/ (VI) and /en/... (EN).
+  "chapter" holds a section key; public/js/course-search.js maps keys to readable labels.
+{%- endcomment -%}
+{%- assign keys = "de-thi|imc|mechmat-mgu|mipt|olympic-sinh-vien-viet-nam|putnam|spbsu|tap-chi|matpros|tuyen-tap|imc-training|kfu-grigoryeva|sadovnichiy|spbpu-yanovich|nguon" | split: "|" -%}
+[
+{%- assign first = true -%}
+{%- for p in site.pages -%}
+  {%- assign u = p.url | append: "" -%}
+  {%- assign lay = p.layout | append: "" -%}
+  {%- assign ok = false -%}
+  {%- if lay != "" and lay != "null" and p.title -%}
+    {%- if u contains "/de-thi/" or u contains "/tap-chi/" or u contains "/tuyen-tap/" or u contains "/nguon/" -%}
+      {%- assign ok = true -%}
     {%- endif -%}
   {%- endif -%}
-  {%- unless post.url contains "/reference/" -%}
-  {%- if ch != "" and ch != "home" and post.layout == "post" -%}
-    {%- assign lessons = lessons | push: post -%}
-  {%- endif -%}
-  {%- endunless -%}
-{%- endfor -%}
-[
-{%- for post in lessons %}
-  {%- assign ch = post.chapter | append: "" -%}
-  {%- if ch == "" -%}
-    {%- assign cats = post.categories | join: " " -%}
-    {%- assign parts = cats | split: "chapter" -%}
-    {%- assign ch = parts[1] | split: " " | first -%}
-  {%- endif %}
+  {%- if u contains ".json" or u contains ".xml" or u contains ".txt" or u contains "/login" or u contains "404" -%}{%- assign ok = false -%}{%- endif -%}
+  {%- if ok -%}
+    {%- assign lang = p.lang | append: "" -%}
+    {%- if lang == "" -%}{%- if u contains "/en/" -%}{%- assign lang = "en" -%}{%- else -%}{%- assign lang = "vi" -%}{%- endif -%}{%- endif -%}
+    {%- assign lang = lang | slice: 0, 2 -%}
+    {%- assign parts = u | split: "/" -%}
+    {%- assign sec = "" -%}
+    {%- for part in parts -%}
+      {%- if keys contains part -%}{%- assign sec = part -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if sec == "" -%}{%- assign sec = "khac" -%}{%- endif -%}
+    {%- unless first %},{% endunless %}{% assign first = false %}
   {
-    "title": {{ post.title | jsonify }},
-    "url": {{ post.url | relative_url | jsonify }},
-    "chapter": {{ ch | jsonify }},
-    "order": {{ post.order | default: 0 | jsonify }},
-    "lang": {{ post.lang | default: site.default_lang | default: "vi" | jsonify }},
-    "excerpt": {{ post.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }},
-    "content": {{ post.content | strip_html | strip_newlines | truncate: 1200 | jsonify }}
-  }{% unless forloop.last %},{% endunless %}
+    "title": {{ p.title | jsonify }},
+    "url": {{ u | relative_url | jsonify }},
+    "chapter": {{ sec | jsonify }},
+    "order": {{ p.order | default: 0 | jsonify }},
+    "lang": {{ lang | jsonify }},
+    "excerpt": {{ p.excerpt | replace: "&middot;", "·" | replace: "&nbsp;", " " | replace: "&amp;", "&" | strip_html | normalize_whitespace | truncate: 160 | jsonify }},
+    "content": {{ p.content | replace: "&middot;", "·" | replace: "&nbsp;", " " | replace: "&amp;", "&" | strip_html | normalize_whitespace | truncate: 1200 | jsonify }}
+  }
+  {%- endif -%}
 {%- endfor %}
 ]
+

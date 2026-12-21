@@ -13,7 +13,7 @@
   var T = VI ? {
     open: 'Tìm kiếm', openTitle: 'Tìm kiếm bài viết (phím / hoặc Ctrl+K)', btnLabel: 'Tìm kiếm',
     sidebar: 'Tìm kiếm bài viết...', placeholder: 'Tìm bài viết, khái niệm, từ khoá...',
-    clear: 'Xóa', close: 'Đóng', all: 'Tất cả', filterLabel: 'Lọc theo chương', chapter: 'Chương',
+    clear: 'Xóa', close: 'Đóng', all: 'Tất cả', filterLabel: 'Lọc theo mục', chapter: 'Mục',
     hint: 'Gõ không dấu đều được', nav: 'chọn', openKey: 'mở', closeKey: 'đóng',
     found: function (n) { return 'Tìm thấy ' + n + ' bài viết'; },
     quick: function (n) { return 'Danh sách nhanh (' + n + ' bài viết)'; },
@@ -21,7 +21,7 @@
   } : {
     open: 'Search', openTitle: 'Search articles (press / or Ctrl+K)', btnLabel: 'Search',
     sidebar: 'Search articles...', placeholder: 'Search articles, concepts, keywords...',
-    clear: 'Clear', close: 'Close', all: 'All', filterLabel: 'Filter by chapter', chapter: 'Chapter',
+    clear: 'Clear', close: 'Close', all: 'All', filterLabel: 'Filter by section', chapter: 'Section',
     hint: 'Accents are ignored', nav: 'select', openKey: 'open', closeKey: 'close',
     found: function (n) { return n + ' article' + (n === 1 ? '' : 's') + ' found'; },
     quick: function (n) { return 'Quick list (' + n + ' articles)'; },
@@ -41,7 +41,28 @@
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
+  // Section keys emitted by search.json on this site (content lives in pages, grouped by section).
+  var SECTION_LABELS = {
+    'de-thi': { vi: 'Đề thi', en: 'Exams' },
+    'imc': { vi: 'IMC', en: 'IMC' },
+    'mechmat-mgu': { vi: 'Mechmat MGU', en: 'Mechmat MGU' },
+    'mipt': { vi: 'MIPT', en: 'MIPT' },
+    'olympic-sinh-vien-viet-nam': { vi: 'Olympic SV Việt Nam', en: 'Vietnam Student Olympiad' },
+    'putnam': { vi: 'Putnam', en: 'Putnam' },
+    'spbsu': { vi: 'SPbSU', en: 'SPbSU' },
+    'tap-chi': { vi: 'Tạp chí', en: 'Journals' },
+    'matpros': { vi: 'Khai sáng Toán học', en: 'Mathematical Enlightenment' },
+    'tuyen-tap': { vi: 'Tuyển tập', en: 'Collections' },
+    'imc-training': { vi: 'Ôn luyện IMC', en: 'IMC Training' },
+    'kfu-grigoryeva': { vi: 'KFU (Grigoryeva)', en: 'KFU (Grigoryeva)' },
+    'sadovnichiy': { vi: 'Sadovnichiy', en: 'Sadovnichiy' },
+    'spbpu-yanovich': { vi: 'SPbPU (Yanovich)', en: 'SPbPU (Yanovich)' },
+    'nguon': { vi: 'Nguồn tài liệu', en: 'Sources' }
+  };
+
   function chapterLabel(ch) {
+    var sec = SECTION_LABELS[String(ch)];
+    if (sec) return VI ? sec.vi : sec.en;
     var n = parseInt(ch, 10);
     return isNaN(n) ? String(ch) : 'Ch.' + n;
   }
@@ -96,7 +117,7 @@
     var chapters = Object.keys(seen).sort();
     var html = '<button type="button" class="course-filter-pill active" data-chapter="all">' + T.all + '</button>';
     chapters.forEach(function (c) {
-      html += '<button type="button" class="course-filter-pill" data-chapter="' + escapeHtml(c) + '" title="' + T.chapter + ' ' + parseInt(c, 10) + '">' + escapeHtml(chapterLabel(c)) + '</button>';
+      html += '<button type="button" class="course-filter-pill" data-chapter="' + escapeHtml(c) + '" title="' + (SECTION_LABELS[String(c)] ? chapterLabel(c) : T.chapter + ' ' + parseInt(c, 10)) + '">' + escapeHtml(chapterLabel(c)) + '</button>';
     });
     box.innerHTML = html;
     box.hidden = chapters.length < 2;

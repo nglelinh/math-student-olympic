@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Математическое просвещение (Khai sáng Toán học)"
+title: "Khai sáng Toán học (Математическое просвещение)"
 lang: vi
 permalink: /tap-chi/matpros/
 ---
 
 <nav class="thtt-breadcrumb">
-  <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/tap-chi/' | relative_url }}">Tạp chí</a> / <strong>Математическое просвещение</strong>
+  <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/tap-chi/' | relative_url }}">Tạp chí</a> / <strong>Khai sáng Toán học</strong>
 </nav>
 
 *Математическое просвещение* (Khai sáng Toán học) là tuyển tập định kỳ do Trung tâm Giáo dục Toán học Liên tục Moscow (MCCME) phát hành. Loạt thứ ba ra từ năm 1997 và có chuyên mục "Конкурсы и олимпиады" (Các cuộc thi và Olympic), trong đó có các bài đăng đề và lời giải Olympic Toán sinh viên của Khoa Toán – Cơ MGU, của MIPT và của các kỳ thi sinh viên khác. Các bài dưới đây được dịch sang tiếng Việt.

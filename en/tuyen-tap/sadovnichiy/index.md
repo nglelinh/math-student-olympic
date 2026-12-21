@@ -11,9 +11,9 @@ permalink: /en/tuyen-tap/sadovnichiy/
 
 *Задачи студенческих олимпиад по математике* by **V. A. Sadovnichiy** and **A. S. Podkolzin** (Moscow, Nauka, 1978, 208 pages, 560 problems) is a classic compendium of Soviet university student mathematics olympiads.
 
-- **Chapter I** (problems 1–450): University-level student olympiads (Round I) — **100% complete (450 problems, 14 topic sections)**.
-- **Chapter II** (problems 451–514): All-Union Student Mathematics Olympiads (Round II, 1975–1977) — **100% complete (64 problems, all with full solutions)**.
-- **Chapter III** (problems 515–560): Student contest problems and miscellaneous problems — **100% complete (46 problems, 23 odd-numbered solutions from the book)**.
+- **Chapter I** (problems 1–450): University-level student olympiads (Round I).
+- **Chapter II** (problems 451–514): All-Union Student Mathematics Olympiads (Round II, 1975–1977).
+- **Chapter III** (problems 515–560): Student contest problems and miscellaneous problems.
 
 ## All 560 problems
 

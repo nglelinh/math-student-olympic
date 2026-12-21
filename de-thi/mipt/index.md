@@ -27,4 +27,3 @@ Viện Vật lý và Công nghệ Moskva (МФТИ — MIPT) tổ chức Olympic
 {% endfor %}
 </div>
 
-Chuyên mục đã hoàn tất toàn bộ 26 kỳ thi chính thức giai đoạn 2012–2026.
