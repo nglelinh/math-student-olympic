@@ -1,5 +1,28 @@
 # Bài đã số hóa từ Математическое просвещение (loạt 3). Thứ tự ở đây là thứ tự bài trước / bài sau.
 articles:
+  - slug: mp05-putnam
+    url: /tap-chi/matpros/mp05-putnam/
+    title: "Kỳ thi Toán Sinh viên mang tên William Lowell Putnam"
+    title_en: "The William Lowell Putnam Mathematical Competition"
+    title_ru: "Математические соревнования имени Уильяма Лоуэлла Путнама"
+    authors: "E. M. Bronstein"
+    issue: 5
+    year: 2001
+    pages: "192–204"
+    summary: "Lịch sử, thể lệ kỳ thi Putnam và 25 bài toán tuyển chọn (1985–1992) kèm lời giải chi tiết."
+    summary_en: "History and format of the Putnam Competition plus 25 curated problems (1985–1992) with full solutions."
+  - slug: mp07-linear-algebra-contest
+    url: /tap-chi/matpros/mp07-linear-algebra-contest/
+    title: "Cuộc thi giải toán Đại số tuyến tính"
+    title_en: "Linear algebra problem contest"
+    title_ru: "Конкурс задач по линейной алгебре"
+    authors: "Ban biên tập (các bài toán của E. B. Vinberg)"
+    authors_en: "Editorial (problems by E. B. Vinberg)"
+    issue: 7
+    year: 2003
+    pages: "175–176"
+    summary: "7 bài toán Đại số tuyến tính kinh điển (phần lớn do E. B. Vinberg đề xuất tại NMU 1993): định lý Schur, bộ ba không gian con, đa thức hai biến, toán tử Hermite, ma trận suy biến cấp 3."
+    summary_en: "7 classic linear algebra contest problems (mostly posed by E. B. Vinberg at IUM 1993): Schur's theorem, subspace triples, bivariate polynomials, Hermitian operators, singular 3×3 matrix triples."
   - slug: mp07-spb-2001-2002
     url: /tap-chi/matpros/mp07-spb-2001-2002/
     title: "Cuộc thi giải bài dành cho sinh viên tại Saint Petersburg, 2001–2002"
@@ -101,6 +124,17 @@ articles:
     pages: "214–227"
     summary: "Vòng chung kết năm 2010 (5 bài), năm 2011 (5 bài) và trận đấu toán năm 2010 (8 bài), kèm lời giải và nhận xét."
     summary_en: "The 2010 final (5 problems), the 2011 final (5 problems) and the 2010 mathematical battle (8 problems), with solutions and remarks."
+  - slug: mp21-mipt-discrete-analysis
+    url: /tap-chi/matpros/mp21-mipt-discrete-analysis/
+    title: "Các bài toán chọn lọc từ kỳ thi vấn đáp Giải tích rời rạc (MIPT)"
+    title_en: "Selected problems from the Discrete Analysis oral exam (MIPT)"
+    title_ru: "Избранные задачи экзамена по дискретному анализу"
+    authors: "A. A. Polyanskii, P. B. Tarasov"
+    issue: 21
+    year: 2017
+    pages: "205–209"
+    summary: "14 bài toán thi vấn đáp Giải tích rời rạc MIPT (tháng 6/2015) về cây, số Ramsey, công thức Cayley, dãy de Bruijn, đồ thị phẳng, Erdős–Ko–Rado, độ lệch siêu đồ thị và chặn dưới Frankl–Wilson, kèm 14 gợi ý và đáp số."
+    summary_en: "14 MIPT Discrete Analysis oral exam problems (June 2015) on trees, Ramsey numbers, Cayley's formula, de Bruijn sequences, planar graphs, Erdős–Ko–Rado, hypergraph discrepancy, and Frankl–Wilson lower bounds, with 14 hints and answers."
   - slug: mp23-codes-and-olympiads
     url: /tap-chi/matpros/mp23-codes-and-olympiads/
     title: "Mã sửa lỗi và các kỳ Olympic"
