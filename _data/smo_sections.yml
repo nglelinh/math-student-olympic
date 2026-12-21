@@ -28,8 +28,8 @@ sections:
         title_en: "Faculty of Mechanics and Mathematics, Moscow State University (Mechmat MGU)"
         source: "Đại học Quốc gia Moscow"
         source_en: "Moscow State University"
-        status: "23 đề (6 Hình học & Tôpô, 17 Đại số 2006–2026)"
-        status_en: "23 exams (6 Geometry & Topology, 17 Algebra 2006–2026)"
+        status: "24 đề (7 Hình học & Tôpô, 17 Đại số 2006–2026)"
+        status_en: "24 exams (7 Geometry & Topology, 17 Algebra 2006–2026)"
         url: /de-thi/mechmat-mgu/
         note_en: "Exams since 2001, organised by analysis, algebra, geometry and topology, differential equations and probability. Batches 1–5: Geometry and Topology 2011, 2012, 2015, 2016, 2017 and 2019, Algebra 2006, 2017, 2018, 2019, 2023, 2024, 2025 and 2026. The 2006 Geometry and Topology paper is in the journal section."
         note: "Đề thi từ năm 2001, chia theo Giải tích, Đại số, Hình học và Tôpô, Phương trình vi phân, Xác suất."
@@ -63,8 +63,8 @@ sections:
         title_en: "Vietnam National Student Mathematics Olympiad"
         source: "Ban tổ chức kỳ thi"
         source_en: "Competition organisers"
-        status: "32 đề (2016–2019, 2022–2025)"
-        status_en: "32 exams (2016–2019, 2022–2025)"
+        status: "36 đề (2015–2019, 2022–2025)"
+        status_en: "36 exams (2015–2019, 2022–2025)"
         url: /de-thi/olympic-sinh-vien-viet-nam/
         note: "Đề thi chính thức bậc đại học (Đại số, Giải tích, Bảng A và B) kèm hướng dẫn giải, lấy từ các cuốn kỷ yếu của kỳ thi."
         note_en: "Official university-level exams (Algebra and Analysis, Divisions A and B) with solutions, from the competition proceedings."
@@ -72,8 +72,8 @@ sections:
         title_en: "William Lowell Putnam Mathematical Competition"
         source: "MAA / Putnam Archive"
         source_en: "MAA / Putnam Archive"
-        status: "17 kỳ (2010–2026, 204 bài)"
-        status_en: "17 editions (2010–2026, 204 problems)"
+        status: "Hoàn tất 100% (42 kỳ: 1985–2026, 504 bài)"
+        status_en: "100% complete (42 editions: 1985–2026, 504 problems)"
         url: /de-thi/putnam/
         note: "Kỳ thi Toán sinh viên danh giá nhất Bắc Mỹ. Phiên bản 2026 lần đầu áp dụng cấu trúc 4 buổi thi (A, B, C, D) kèm lời giải biên soạn riêng."
         note_en: "North America's premier undergraduate math competition. The 2026 edition debuts the 4-session format (A, B, C, D) with original solution write-ups."

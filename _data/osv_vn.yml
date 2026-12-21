@@ -320,3 +320,43 @@ exams:
     problems: 5
     summary: "5 bài: sự hội tụ và giới hạn của dãy u_(n+1) = u_n + (u_n − 2016)², tính liên tục, khả vi và khả vi liên tục của hàm x^α sin(1/x), bất đẳng thức hàm |f(x)| ≤ x²/a trên (−1, 1), sự tồn tại nghiệm của f''(x) = 0 khi f(x)/x → 0, miền giá trị của tích phân ∫_√x^x dt/ln t. Kèm hướng dẫn giải."
     summary_en: "5 problems: convergence and limit of u_(n+1) = u_n + (u_n − 2016)², continuity, differentiability, and C¹-regularity of x^α sin(1/x), the functional inequality |f(x)| ≤ x²/a with boundedness on (−1, 1), existence of a zero of f''(x) when f(x)/x → 0, range of ∫_√x^x dt/ln t. With solutions."
+  - slug: osv-2015-dai-so-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2015-dai-so-bang-a/
+    year: 2015
+    badge: "Kỳ thi lần thứ 23 · 2015 · Huế"
+    badge_en: "23rd competition · 2015 · Huế"
+    title: "OSV 2015, Đại số Bảng A"
+    title_en: "OSV 2015, Algebra Division A"
+    problems: 5
+    summary: "5 bài (Bài 3–7 đề chung): không tồn tại căn bậc hai tuyến tính của toán tử đạo hàm trên R[X], tô màu 2 màu mặt phẳng luôn có hình chữ nhật đồng màu, cơ sở nhị thức C(x, k) và dãy bị triệt tiêu bởi sai phân cấp 2015, bài toán 7 chú lùn chia 3 lít sữa (6/7 đến 0), bài toán Odd-town về số câu lạc bộ tối đa m <= n qua det(AA^t) lẻ. Kèm hướng dẫn giải."
+    summary_en: "5 problems (unified problems 3–7): nonexistence of a linear square root of differentiation on R[X], monochromatic rectangle in any 2-coloring of the plane, binomial basis C(x, k) and sequences annihilated by the 2015th difference operator, seven dwarfs redistributing 3 L of milk (6/7 down to 0), Odd-town club bound m <= n via odd det(AA^t). With solutions."
+  - slug: osv-2015-dai-so-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2015-dai-so-bang-b/
+    year: 2015
+    badge: "Kỳ thi lần thứ 23 · 2015 · Huế"
+    badge_en: "23rd competition · 2015 · Huế"
+    title: "OSV 2015, Đại số Bảng B"
+    title_en: "OSV 2015, Algebra Division B"
+    problems: 5
+    summary: "5 bài (Bài 1–5 đề chung): hạng ma trận tuần hoàn cấp 3 từ nghiệm của x^3 − 2015x + 4 = 0 bằng 2, tồn tại cơ sở của R^2015 rời siêu phẳng W, không tồn tại d^2 = D trên R[X], hình chữ nhật đồng màu trên mặt phẳng tô 2 màu, khai triển đa thức theo cơ sở nhị thức và dãy bị triệt tiêu bởi sai phân cấp 2015. Kèm hướng dẫn giải."
+    summary_en: "5 problems (unified problems 1–5): rank 2 of a 3×3 circulant matrix of roots of x^3 − 2015x + 4 = 0, basis of R^2015 disjoint from a hyperplane W, nonexistence of d^2 = D on R[X], monochromatic rectangle in a 2-colored plane, binomial basis expansion and sequences annihilated by the 2015th difference operator. With solutions."
+  - slug: osv-2015-giai-tich-bang-a
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2015-giai-tich-bang-a/
+    year: 2015
+    badge: "Kỳ thi lần thứ 23 · 2015 · Huế"
+    badge_en: "23rd competition · 2015 · Huế"
+    title: "OSV 2015, Giải tích Bảng A"
+    title_en: "OSV 2015, Analysis Division A"
+    problems: 5
+    summary: "5 bài: dãy truy hồi 2a_{n+1} − 2a_n + a_n^2 = 0 và giới hạn lim n a_n = 2, phương trình hàm f(αx) = f(βx) + x^2 liên tục tại 0, đẳng thức giá trị trung bình f(x_1)/(4x_1) + f(x_2)/(6x_2^2) = f(x_3), giới hạn lim x^{1/3} f(x) = (a/3)^{1/3}, sự hội tụ chuỗi ∑ n(a_n − a_{n+1}). Kèm hướng dẫn giải."
+    summary_en: "5 problems: recurrence 2a_{n+1} − 2a_n + a_n^2 = 0 and limit lim n a_n = 2, functional equation f(αx) = f(βx) + x^2 continuous at 0, mean-value identity f(x_1)/(4x_1) + f(x_2)/(6x_2^2) = f(x_3), limit lim x^{1/3} f(x) = (a/3)^{1/3}, convergence of ∑ n(a_n − a_{n+1}). With solutions."
+  - slug: osv-2015-giai-tich-bang-b
+    url: /de-thi/olympic-sinh-vien-viet-nam/osv-2015-giai-tich-bang-b/
+    year: 2015
+    badge: "Kỳ thi lần thứ 23 · 2015 · Huế"
+    badge_en: "23rd competition · 2015 · Huế"
+    title: "OSV 2015, Giải tích Bảng B"
+    title_en: "OSV 2015, Analysis Division B"
+    problems: 5
+    summary: "5 bài: dãy truy hồi 2a_{n+1} − 2a_n + a_n^2 = 0 và giới hạn lim n a_n, phương trình hàm f(αx) = f(x) + x^2 liên tục tại 0, đẳng thức giá trị trung bình cho đạo hàm f', bất đẳng thức tích phân ∫_0^1 f(x)^3 dx <= 1/4 khi f <= 1 và ∫_0^1 f = 0, tính không bị chặn của f(x)^{1/3} ∫_0^x dt/f(t). Kèm hướng dẫn giải."
+    summary_en: "5 problems: recurrence 2a_{n+1} − 2a_n + a_n^2 = 0 and limit lim n a_n, functional equation f(αx) = f(x) + x^2 continuous at 0, derivative mean-value identity, integral inequality ∫_0^1 f(x)^3 dx <= 1/4 for f <= 1 with ∫_0^1 f = 0, unboundedness of f(x)^{1/3} ∫_0^x dt/f(t). With solutions."

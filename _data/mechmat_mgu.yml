@@ -76,6 +76,19 @@ exams:
     problems: 5
     summary: "5 bài: nhúng đồ thị K5 vào mặt cầu có hai quai, số chiều của một không gian ma trận, nhúng đồ thị với khoảng cách bằng độ dài đường đi, lăn khối mười hai mặt đều, hai mặt vô hạn có đồng phôi hay không. Chỉ có đề."
     summary_en: "5 problems: embedding the graph K5 into a sphere with two handles, the dimension of a space of matrices, embedding graphs with distances equal to path lengths, rolling a dodecahedron, whether two infinite surfaces are homeomorphic. Problems only."
+  - slug: dfgm-2025
+    url: /de-thi/mechmat-mgu/dfgm-2025/
+    series: dfgm
+    year: 2025
+    solutions: true
+    badge: "Hình học và Tôpô · 28/2/2025"
+    badge_en: "Geometry and Topology · 28 February 2025"
+    title: "Olympic Hình học và Tôpô của Bộ môn Hình học vi phân và ứng dụng, 28/2/2025"
+    title_en: "Geometry and Topology Olympiad of the Department of Differential Geometry and Applications, 28 February 2025"
+    title_ru: "Олимпиада по геометрии и топологии кафедры дифференциальной геометрии и приложений, 28 февраля 2025"
+    problems: 7
+    summary: "7 bài: dựng tiêu điểm elip bằng thước và compa, thiết diện tròn của elipxoit, định lý điểm bất động trên cây sao K_{1,3}, nhúng đồ thị đầy đủ K_4 vào mặt phẳng xạ ảnh thực RP^2, tam giác chu vi lớn nhất nội tiếp elip ngoại tiếp elip đồng tiêu, không gian tôpô bỏ A hoặc B còn R, tính liên thông đường của không gian tôpô hữu hạn liên thông. Kèm gợi ý lời giải."
+    summary_en: "7 problems: compass-and-straightedge construction of ellipse foci, circular sections of an ellipsoid, fixed-point theorem on the star tree K_{1,3}, embeddings of K_4 into RP^2, maximum-perimeter inscribed triangle tangent to a confocal ellipse, spaces yielding R after deleting A or B, path-connectedness of finite connected topological spaces. With solution sketches."
   - slug: algebra-2006
     url: /de-thi/mechmat-mgu/algebra-2006/
     series: algebra
