@@ -9,7 +9,7 @@ permalink: /tuyen-tap/imc-training/
   <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/tuyen-tap/' | relative_url }}">Tuyển tập</a> / <strong>Tài liệu ôn luyện IMC</strong>
 </nav>
 
-Giáo trình *A Brief IMC Training* của **Michael A. Daas** (Viện Toán học Leiden, ngày 11/12/2024, 99 trang) là tài liệu ôn luyện chuyên sâu chuẩn bị cho kỳ thi **Olympic Toán Sinh viên Quốc tế (IMC)**, tổng hợp từ giáo trình huấn luyện đội tuyển Hà Lan (Amsterdam, Utrecht, Leiden). Toàn bộ **12 chương** gồm phần tóm tắt lý thuyết, **27 ví dụ giải mẫu**, **362 bài tập tự luyện** và **247 bài toán tuyển chọn từ IMC** (tổng cộng **609 bài toán**) đã có đầy đủ song ngữ Việt–Anh.
+Giáo trình *A Brief IMC Training* của **Michael A. Daas** (Viện Toán học Leiden, ngày 11/12/2024, 99 trang) là tài liệu ôn luyện chuyên sâu chuẩn bị cho kỳ thi **Olympic Toán Sinh viên Quốc tế (IMC)**, tổng hợp từ giáo trình huấn luyện đội tuyển Hà Lan (Amsterdam, Utrecht, Leiden). Toàn bộ **12 chương** gồm phần tóm tắt lý thuyết, **27 ví dụ giải mẫu**, **362 bài tập tự luyện** và **247 bài toán tuyển chọn từ IMC** (tổng cộng **609 bài toán**) có bản song ngữ Việt–Anh.
 
 ## Danh sách 12 chương
 

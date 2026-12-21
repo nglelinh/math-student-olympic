@@ -9,7 +9,7 @@ permalink: /tuyen-tap/kfu-grigoryeva/
   <a href="{{ '/' | relative_url }}">Olympic Toán Sinh viên</a> / <a href="{{ '/tuyen-tap/' | relative_url }}">Tuyển tập</a> / <strong>KFU Kazan (Grigoryeva, 2011)</strong>
 </nav>
 
-Cuốn *Казанские студенческие олимпиады по математике* của I. S. Grigoryeva (Đại học Tổng hợp Liên bang Kazan — KFU, 2011, 48 trang) tổng hợp 11 năm đề thi Olympic Toán sinh viên Lobachevsky giai đoạn 1999 và 2001–2010 (tổng cộng 89 bài toán), kèm đáp số, gợi ý và lời giải chi tiết. Mục này đã hoàn tất 100% song ngữ Việt–Anh.
+Cuốn *Казанские студенческие олимпиады по математике* của I. S. Grigoryeva (Đại học Tổng hợp Liên bang Kazan — KFU, 2011, 48 trang) tổng hợp 11 năm đề thi Olympic Toán sinh viên Lobachevsky giai đoạn 1999 và 2001–2010 (tổng cộng 89 bài toán), kèm đáp số, gợi ý và lời giải chi tiết. Bản song ngữ Việt–Anh.
 
 ## Các năm
 

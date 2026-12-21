@@ -26,4 +26,3 @@ The International Mathematics Competition for University Students (IMC) is a com
 {% endfor %}
 </div>
 
-This archive now covers **100% of all 33 IMC editions from 1994 through 2026** (66 papers, 354 problems with official solutions).

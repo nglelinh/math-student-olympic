@@ -47,4 +47,3 @@ The Geometry and Topology Olympiad of 13 April 2006 (file olimpiada-v2006.pdf on
 {% endif %}{% endfor %}
 </div>
 
-Other department olympiads will be added in later batches.

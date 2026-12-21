@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Математическое просвещение (Mathematical Enlightenment)"
+title: "Mathematical Enlightenment (Математическое просвещение)"
 lang: en
 permalink: /en/tap-chi/matpros/
 ---
 
 <nav class="thtt-breadcrumb">
-  <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/tap-chi/' | relative_url }}">Journals</a> / <strong>Математическое просвещение</strong>
+  <a href="{{ '/' | relative_url }}">Student Mathematics Olympiad</a> / <a href="{{ '/tap-chi/' | relative_url }}">Journals</a> / <strong>Mathematical Enlightenment</strong>
 </nav>
 
 *Математическое просвещение* (Mathematical Enlightenment) is a periodical collection published by the Moscow Center for Continuous Mathematical Education (MCCME). The third series has appeared since 1997 and has a section "Конкурсы и олимпиады" (Contests and olympiads), which includes articles with the problems and solutions of student mathematics olympiads of the Faculty of Mechanics and Mathematics of MGU, of MIPT and of other student competitions. The articles below are translated into English.

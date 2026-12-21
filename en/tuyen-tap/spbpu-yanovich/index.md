@@ -26,4 +26,3 @@ permalink: /en/tuyen-tap/spbpu-yanovich/
 {% endfor %}
 </div>
 
-All 10 exams of Parts 1 and 2 (103 problems with solutions, 2 SVG figures) are available: SPbPU 2004–2008 (43 problems) and Saint Petersburg technical universities 2004–2008 (60 problems). **100% of Yanovich (2009) is now available:** Parts 1–2 (10 exams, 103 solved problems, 2 SVG figures), Part 3 (37 formulas & theorems), and Part 4 (22 self-study + 40 problems from the 2009 All-Russian Internet Olympiad).
