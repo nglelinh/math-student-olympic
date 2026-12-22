@@ -70,10 +70,6 @@
 
 /* Issue landing page */
 .thtt-issue-header {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 28px;
-  align-items: start;
   margin-bottom: 28px;
   padding-bottom: 22px;
   border-bottom: 2px solid #be123c;
@@ -239,7 +235,6 @@
   color: #be123c;
 }
 @media (max-width: 768px) {
-  .thtt-issue-header,
   .thtt-portrait-row {
     grid-template-columns: 1fr;
   }
